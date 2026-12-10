@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark scroll-smooth">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الأدوات الأمنية | MAX TECH</title>
+<meta name="description" content="أدوات أمنية مجانية تعمل داخل المتصفح: كلمات المرور، فحص الروابط، التشفير، QR وغيرها.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://xx7xx-exe.github.io/maxtech/tools.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="الأدوات الأمنية | MAX TECH">
+<meta property="og:description" content="أدوات أمنية مجانية تعمل داخل المتصفح: كلمات المرور، فحص الروابط، التشفير، وQR.">
+<meta property="og:url" content="https://xx7xx-exe.github.io/maxtech/tools.html">
+<meta property="og:site_name" content="MAX TECH">
+<meta property="og:image" content="https://xx7xx-exe.github.io/maxtech/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="الأدوات الأمنية | MAX TECH">
+<meta name="twitter:description" content="أدوات أمنية مجانية تعمل داخل المتصفح: كلمات المرور، فحص الروابط، التشفير، وQR.">
+<meta name="twitter:image" content="https://xx7xx-exe.github.io/maxtech/og-image.png">
+<script>
+    try { if (localStorage.getItem("theme") === "light") { document.documentElement.classList.remove("dark"); document.documentElement.classList.add("light"); } } catch (e) {}
+  </script>
+<script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Cairo, IBM Plex Sans Arabic, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"IBM Plex Sans Arabic"', '"Cairo"', 'sans-serif'],
+            display: ['"Cairo"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            cyber: {
+              bg: '#060913',
+              card: '#0c1222',
+              border: '#1a253c',
+              green: '#00ff9d',
+              cyan: '#38bdf8',
+              purple: '#a855f7',
+              danger: '#ff3b5c'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --cyber-green: #00ff9d;
+      --cyber-cyan: #38bdf8;
+      --cyber-bg: #060913;
+    }
+
+    body {
+      background-color: var(--cyber-bg);
+      color: #e2e8f0;
+      overflow-x: hidden;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #060913;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1e293b;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #00ff9d;
+    }
+
+    /* Subtle Matrix / Grid Background */
+    .cyber-grid {
+      background-size: 40px 40px;
+      background-image: 
+        linear-gradient(to right, rgba(0, 255, 157, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(56, 189, 248, 0.03) 1px, transparent 1px);
+    }
+
+    /* Glowing Effects */
+    .glow-green {
+      box-shadow: 0 0 25px rgba(0, 255, 157, 0.15);
+    }
+    .glow-green-hover:hover {
+      box-shadow: 0 0 30px rgba(0, 255, 157, 0.25);
+      border-color: rgba(0, 255, 157, 0.5);
+    }
+    .text-glow {
+      text-shadow: 0 0 18px rgba(0, 255, 157, 0.45);
+    }
+
+    /* Blinking Cursor */
+    .cursor-blink {
+      display: inline-block;
+      width: 8px;
+      height: 1.1em;
+      background-color: #00ff9d;
+      vertical-align: middle;
+      animation: blink 1s step-end infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    /* Scanner line animation on profile picture */
+    .scan-line {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #00ff9d, transparent);
+      animation: scan 3.5s linear infinite;
+      pointer-events: none;
+    }
+
+    @keyframes scan {
+      0% { top: 0%; opacity: 0; }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.9; }
+      100% { top: 100%; opacity: 0; }
+    }
+
+    /* Glass Card */
+    .glass-panel {
+      background: rgba(12, 18, 34, 0.78);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+
+    /* ===== Light Theme ===== */
+    html.light { color-scheme: light; }
+    html.light body { background-color: #f1f5f9; color: #1e293b; }
+    html.light .cyber-grid { background-image: linear-gradient(to right, rgba(15,23,42,0.045) 1px, transparent 1px), linear-gradient(to bottom, rgba(15,23,42,0.045) 1px, transparent 1px); }
+    html.light ::-webkit-scrollbar-track { background: #e2e8f0; }
+    html.light ::-webkit-scrollbar-thumb { background: #94a3b8; }
+    html.light ::-webkit-scrollbar-thumb:hover { background: #059669; }
+    html.light .glass-panel { background: rgba(255,255,255,0.82); border: 1px solid rgba(15,23,42,0.10); box-shadow: 0 1px 3px rgba(15,23,42,0.06); }
+    html.light .glow-green { box-shadow: 0 4px 24px rgba(5,150,105,0.12); }
+    html.light .glow-green-hover:hover { box-shadow: 0 6px 26px rgba(5,150,105,0.18); border-color: rgba(5,150,105,0.5); }
+    html.light .text-glow { text-shadow: none; }
+    html.light #matrixCanvas { opacity: 0.5; filter: brightness(0.5) saturate(1.6); }
+    html.light #cursorGlow { opacity: 0.12; }
+    html.light .cursor-blink { background-color: #059669; }
+    html.light .text-white { color: #0f172a; }
+    html.light .text-slate-100 { color: #0f172a; }
+    html.light .text-slate-200 { color: #1e293b; }
+    html.light .text-slate-300 { color: #334155; }
+    html.light .text-slate-400 { color: #475569; }
+    html.light .text-slate-500 { color: #64748b; }
+    html.light .text-slate-600 { color: #64748b; }
+    html.light .text-cyber-green { color: #047857; }
+    html.light .text-cyber-cyan { color: #0369a1; }
+    html.light .text-emerald-400 { color: #047857; }
+    html.light .text-rose-400 { color: #e11d48; }
+    html.light .text-rose-300 { color: #e11d48; }
+    html.light .text-amber-400 { color: #b45309; }
+    html.light .text-purple-400 { color: #7e22ce; }
+    html.light .text-blue-400 { color: #2563eb; }
+    html.light .text-blue-300 { color: #2563eb; }
+    html.light .text-pink-400 { color: #db2777; }
+    html.light .text-sky-400 { color: #0369a1; }
+    html.light .text-sky-300 { color: #0369a1; }
+    html.light .text-red-400 { color: #dc2626; }
+    html.light .text-orange-400 { color: #c2410c; }
+    html.light .text-orange-300 { color: #c2410c; }
+    html.light .text-cyan-400 { color: #0e7490; }
+    html.light .text-cyan-300 { color: #0e7490; }
+    html.light .bg-slate-900 { background-color: #eef2f7; }
+    html.light .bg-slate-800 { background-color: #e2e8f0; }
+    html.light .bg-slate-900\/95 { background-color: rgba(238,242,247,.95); }
+    html.light .bg-slate-900\/90 { background-color: rgba(238,242,247,.9); }
+    html.light .bg-slate-900\/80 { background-color: rgba(238,242,247,.9); }
+    html.light .bg-slate-900\/50 { background-color: rgba(238,242,247,.7); }
+    html.light .bg-slate-800\/90 { background-color: rgba(226,232,240,.95); }
+    html.light .bg-slate-800\/80 { background-color: rgba(226,232,240,.9); }
+    html.light .bg-slate-700\/30 { background-color: rgba(100,116,139,.12); }
+    html.light .bg-slate-950\/90 { background-color: rgba(255,255,255,.92); }
+    html.light .bg-slate-950\/75 { background-color: rgba(255,255,255,.85); }
+    html.light .bg-slate-950\/70 { background-color: rgba(248,250,252,.85); }
+    html.light .bg-cyber-card\/95 { background-color: rgba(255,255,255,.97); }
+    html.light .border-slate-700 { border-color: #cbd5e1; }
+    html.light .border-slate-800 { border-color: #e2e8f0; }
+    html.light .border-slate-700\/90 { border-color: rgba(203,213,225,.95); }
+    html.light .border-slate-700\/80 { border-color: rgba(203,213,225,.9); }
+    html.light .border-slate-800\/90 { border-color: rgba(226,232,240,.95); }
+    html.light .border-slate-800\/80 { border-color: rgba(226,232,240,.9); }
+    html.light .hover\:bg-slate-800\/60:hover { background-color: rgba(226,232,240,.85); }
+    html.light .hover\:bg-slate-700:hover, html.light .group:hover .group-hover\:bg-slate-700 { background-color: #cbd5e1; }
+    html.light .hover\:text-cyber-green:hover { color: #047857; }
+    html.light .hover\:text-cyber-bg:hover { color: #060913; }
+    html.light .hover\:text-white:hover { color: #0f172a; }
+    html.light .hover\:text-rose-400:hover { color: #e11d48; }
+    html.light .group:hover .group-hover\:text-white { color: #ffffff; }
+    html.light .group:hover .group-hover\:text-cyber-bg { color: #060913; }
+    html.light .group:hover .group-hover\:text-slate-950 { color: #020617; }
+    html.light .hover\:bg-cyber-green:hover, html.light .group:hover .group-hover\:bg-cyber-green { background-color: #00ff9d; }
+    html.light .hover\:bg-cyber-green:hover.text-cyber-green { color: #060913; }
+    /* keep-dark areas */
+    html.light .keep-dark { color-scheme: dark; }
+    html.light .keep-dark .text-white, html.light .keep-dark.text-white { color: #ffffff; }
+    html.light .keep-dark .text-slate-100, html.light .keep-dark.text-slate-100 { color: #f1f5f9; }
+    html.light .keep-dark .text-slate-200, html.light .keep-dark.text-slate-200 { color: #e2e8f0; }
+    html.light .keep-dark .text-slate-300, html.light .keep-dark.text-slate-300 { color: #cbd5e1; }
+    html.light .keep-dark .text-slate-400, html.light .keep-dark.text-slate-400 { color: #94a3b8; }
+    html.light .keep-dark .text-slate-500, html.light .keep-dark.text-slate-500 { color: #64748b; }
+    html.light .keep-dark .text-slate-600, html.light .keep-dark.text-slate-600 { color: #475569; }
+    html.light .keep-dark .text-cyber-green, html.light .keep-dark.text-cyber-green { color: #00ff9d; }
+    html.light .keep-dark .text-cyber-cyan, html.light .keep-dark.text-cyber-cyan { color: #38bdf8; }
+    html.light .keep-dark .text-emerald-400, html.light .keep-dark.text-emerald-400 { color: #34d399; }
+    html.light .keep-dark .text-rose-400, html.light .keep-dark.text-rose-400 { color: #fb7185; }
+    html.light .keep-dark .text-rose-300, html.light .keep-dark.text-rose-300 { color: #fda4af; }
+    html.light .keep-dark .text-amber-400, html.light .keep-dark.text-amber-400 { color: #fbbf24; }
+    html.light .keep-dark .text-purple-400, html.light .keep-dark.text-purple-400 { color: #c084fc; }
+    html.light .keep-dark .text-blue-400, html.light .keep-dark.text-blue-400 { color: #60a5fa; }
+    html.light .keep-dark .text-blue-300, html.light .keep-dark.text-blue-300 { color: #93c5fd; }
+    html.light .keep-dark .text-pink-400, html.light .keep-dark.text-pink-400 { color: #f472b6; }
+    html.light .keep-dark .text-sky-400, html.light .keep-dark.text-sky-400 { color: #38bdf8; }
+    html.light .keep-dark .text-sky-300, html.light .keep-dark.text-sky-300 { color: #7dd3fc; }
+    html.light .keep-dark .text-red-400, html.light .keep-dark.text-red-400 { color: #f87171; }
+    html.light .keep-dark .text-orange-400, html.light .keep-dark.text-orange-400 { color: #fb923c; }
+    html.light .keep-dark .text-orange-300, html.light .keep-dark.text-orange-300 { color: #fdba74; }
+    html.light .keep-dark .text-cyan-400, html.light .keep-dark.text-cyan-400 { color: #22d3ee; }
+    html.light .keep-dark .text-cyan-300, html.light .keep-dark.text-cyan-300 { color: #67e8f9; }
+    html.light .keep-dark .bg-slate-900, html.light .keep-dark.bg-slate-900 { background-color: #0f172a; }
+    html.light .keep-dark .bg-slate-800, html.light .keep-dark.bg-slate-800 { background-color: #1e293b; }
+    html.light .keep-dark .bg-slate-900\/95, html.light .keep-dark.bg-slate-900\/95 { background-color: rgba(15,23,42,.95); }
+    html.light .keep-dark .bg-slate-900\/90, html.light .keep-dark.bg-slate-900\/90 { background-color: rgba(15,23,42,.9); }
+    html.light .keep-dark .bg-slate-900\/80, html.light .keep-dark.bg-slate-900\/80 { background-color: rgba(15,23,42,.8); }
+    html.light .keep-dark .bg-slate-900\/50, html.light .keep-dark.bg-slate-900\/50 { background-color: rgba(15,23,42,.5); }
+    html.light .keep-dark .bg-slate-800\/90, html.light .keep-dark.bg-slate-800\/90 { background-color: rgba(30,41,59,.9); }
+    html.light .keep-dark .bg-slate-800\/80, html.light .keep-dark.bg-slate-800\/80 { background-color: rgba(30,41,59,.8); }
+    html.light .keep-dark .bg-slate-700\/30, html.light .keep-dark.bg-slate-700\/30 { background-color: rgba(51,65,85,.3); }
+    html.light .keep-dark .bg-slate-950\/90, html.light .keep-dark.bg-slate-950\/90 { background-color: rgba(2,6,23,.9); }
+    html.light .keep-dark .bg-slate-950\/75, html.light .keep-dark.bg-slate-950\/75 { background-color: rgba(2,6,23,.75); }
+    html.light .keep-dark .bg-slate-950\/70, html.light .keep-dark.bg-slate-950\/70 { background-color: rgba(2,6,23,.7); }
+    html.light .keep-dark .bg-cyber-card\/95, html.light .keep-dark.bg-cyber-card\/95 { background-color: rgba(12,18,34,.95); }
+    html.light .keep-dark .border-slate-700, html.light .keep-dark.border-slate-700 { border-color: #334155; }
+    html.light .keep-dark .border-slate-800, html.light .keep-dark.border-slate-800 { border-color: #1e293b; }
+    html.light .keep-dark .border-slate-700\/90, html.light .keep-dark.border-slate-700\/90 { border-color: rgba(51,65,85,.9); }
+    html.light .keep-dark .border-slate-700\/80, html.light .keep-dark.border-slate-700\/80 { border-color: rgba(51,65,85,.8); }
+    html.light .keep-dark .border-slate-800\/90, html.light .keep-dark.border-slate-800\/90 { border-color: rgba(30,41,59,.9); }
+    html.light .keep-dark .border-slate-800\/80, html.light .keep-dark.border-slate-800\/80 { border-color: rgba(30,41,59,.8); }
+    html.light .keep-dark .hover\:text-cyber-green:hover { color: #00ff9d; }
+    html.light .keep-dark .hover\:text-white:hover { color: #ffffff; }
+    html.light .keep-dark .glass-panel { background: rgba(12,18,34,0.78); border: 1px solid rgba(255,255,255,0.07); }
+
+    /* ===== Extra features ===== */
+    html.js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
+    html.js .reveal.in { opacity: 1; transform: none; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq[open] summary i { transform: rotate(180deg); }
+    .faq[open] { border-color: rgba(0,255,157,.35); }
+    html.light .pw-seg { background-color: #cbd5e1; }
+  </style>
+<style>
+:root{--green:#00ff9d}html.light{--green:#047857}
+main details{background:rgba(12,18,34,.82);backdrop-filter:blur(10px);border:1px solid #1a253c;border-radius:14px;padding:14px 18px;margin:12px 0;transition:border-color .2s,box-shadow .2s}
+main details:hover,main details[open]{border-color:rgba(0,255,157,.5)}main details[open]{box-shadow:0 0 24px rgba(0,255,157,.07)}
+summary{cursor:pointer;font-weight:700;color:#fff;font-family:Cairo,sans-serif}main details>*+*{margin-top:10px}
+main button,main input,main textarea,main select{font:inherit;color:#e2e8f0;background:#0a1020;border:1px solid #1a253c;border-radius:10px;padding:8px 12px;max-width:100%}
+main input:not([type=checkbox]):not([type=range]):not([type=file]),main textarea,main select{width:100%}
+main button{cursor:pointer;white-space:nowrap;transition:all .2s;margin:2px 0}main button:hover{border-color:#00ff9d;color:#00ff9d;background:rgba(0,255,157,.1)}
+main button[aria-selected=true]{background:#00ff9d;color:#060913;border-color:#00ff9d;font-weight:700}
+main input:focus,main textarea:focus,main select:focus{outline:none;border-color:#00ff9d}
+#tabs{display:flex;gap:8px;overflow-x:auto;padding:10px 0}#bar i{flex:1;height:6px;border-radius:4px;background:#1a253c}
+.ltr{direction:ltr;text-align:left;word-break:break-all;font-family:"JetBrains Mono",monospace}.mute{color:#94a3b8;font-size:13px}
+main a{color:#38bdf8}
+html.light main details{background:rgba(255,255,255,.92);border-color:#cbd5e1}html.light summary{color:#0f172a}
+html.light main button,html.light main input,html.light main textarea,html.light main select{background:#fff;color:#0f172a;border-color:#cbd5e1}
+html.light main button[aria-selected=true]{color:#fff;background:#047857;border-color:#047857}html.light #bar i{background:#cbd5e1}
+</style>
+<style id="light-pro">
+/* ===== Light theme refresh (affects light mode only) ===== */
+html.light body{background-color:#f4f7fb;color:#0f172a}
+html.light .cyber-grid{background-image:linear-gradient(to right,rgba(4,120,87,.055) 1px,transparent 1px),linear-gradient(to bottom,rgba(3,105,161,.045) 1px,transparent 1px),radial-gradient(900px 520px at 88% -8%,rgba(4,120,87,.09),transparent 62%),radial-gradient(760px 460px at 0% 22%,rgba(3,105,161,.07),transparent 60%);background-size:40px 40px,40px 40px,auto,auto;background-attachment:scroll,scroll,fixed,fixed}
+html.light #matrixCanvas{opacity:.4;filter:brightness(.55) saturate(1.5)}
+html.light ::selection{background:rgba(4,120,87,.22)!important;color:#0f172a!important}
+html.light ::-webkit-scrollbar-thumb{background:#a7b4c6}
+html.light ::-webkit-scrollbar-thumb:hover{background:#047857}
+
+/* البطاقات والهيدر */
+html.light .glass-panel:not(.keep-dark *){background:#fff;border:1px solid #dde5ef;box-shadow:0 1px 2px rgba(15,23,42,.04),0 12px 32px -20px rgba(15,23,42,.22)}
+html.light header.glass-panel{background:rgba(255,255,255,.88);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border:0;border-bottom:1px solid #dde5ef;box-shadow:0 1px 0 rgba(15,23,42,.03),0 8px 24px -18px rgba(15,23,42,.25)}
+html.light .glow-green-hover:hover:not(.keep-dark *){border-color:rgba(4,120,87,.5);box-shadow:0 14px 34px -16px rgba(4,120,87,.32)}
+html.light .faq[open]{border-color:rgba(4,120,87,.4)}
+
+/* الأزرار والشارات الخضراء */
+html.light .bg-cyber-green\/10:not(.keep-dark *){background-color:rgba(4,120,87,.08)}
+html.light .bg-cyber-green\/15:not(.keep-dark *){background-color:rgba(4,120,87,.10)}
+html.light .bg-cyber-green\/20:not(.keep-dark *){background-color:rgba(4,120,87,.13)}
+html.light .border-cyber-green\/30:not(.keep-dark *){border-color:rgba(4,120,87,.28)}
+html.light .border-cyber-green\/40:not(.keep-dark *){border-color:rgba(4,120,87,.36)}
+html.light .bg-cyber-green:not(.keep-dark *){background-color:#047857}
+html.light .bg-cyber-green.text-cyber-bg:not(.keep-dark *){color:#fff}
+html.light .hover\:bg-cyber-green:hover:not(.keep-dark *),html.light .group:hover .group-hover\:bg-cyber-green:not(.keep-dark *){background-color:#047857;border-color:#047857}
+html.light .hover\:text-cyber-bg:hover:not(.keep-dark *),html.light .group:hover .group-hover\:text-cyber-bg:not(.keep-dark *),html.light .hover\:bg-cyber-green:hover.text-cyber-green:not(.keep-dark *){color:#fff}
+html.light .bg-cyber-cyan\/10:not(.keep-dark *){background-color:rgba(3,105,161,.08)}
+html.light .hover\:bg-cyber-cyan\/15:hover:not(.keep-dark *){background-color:rgba(3,105,161,.12)}
+html.light .bg-slate-800\/90:not(.keep-dark *){background-color:#fff;border-color:#d3dce8}
+
+/* ===== صفحة الأدوات ===== */
+html.light main details{background:#fff;border:1px solid #dde5ef;box-shadow:0 1px 2px rgba(15,23,42,.04),0 12px 30px -22px rgba(15,23,42,.22)}
+html.light main details:hover,html.light main details[open]{border-color:rgba(4,120,87,.5);box-shadow:0 14px 34px -18px rgba(4,120,87,.3)}
+html.light summary{color:#0f172a}
+html.light main button,html.light main input,html.light main textarea,html.light main select{background:#f8fafc;color:#0f172a;border:1px solid #cdd7e4}
+html.light main button:hover{background:rgba(4,120,87,.08);border-color:#047857;color:#047857}
+html.light main input:focus,html.light main textarea:focus,html.light main select:focus{background:#fff;border-color:#047857;box-shadow:0 0 0 3px rgba(4,120,87,.14)}
+html.light main button[aria-selected=true]{background:#047857;border-color:#047857;color:#fff;box-shadow:0 6px 16px -8px rgba(4,120,87,.6)}
+html.light .mute{color:#64748b}
+html.light main a{color:#0369a1}
+html.light #bar i{background:#dbe3ee}
+</style>
+<style>body{padding-bottom:80px}</style>
+<style>
+main{display:grid;grid-template-columns:minmax(0,1fr);column-gap:24px;align-items:start;align-content:start}
+main>*{grid-column:1/-1;min-width:0}
+@media(min-width:1024px){main{grid-template-columns:repeat(2,minmax(0,1fr))}main>details{grid-column:auto}}
+main details{border-radius:16px;padding:20px;margin:0 0 16px}
+main details:hover{box-shadow:0 0 24px rgba(0,255,157,.14)}
+main summary{display:flex;align-items:center;gap:10px;list-style:none}
+main summary::-webkit-details-marker{display:none}
+main summary>i{width:18px;text-align:center;color:#38bdf8}
+main summary::after{content:"\f078";font-family:"Font Awesome 6 Free";font-weight:900;font-size:12px;margin-inline-start:auto;transition:transform .25s}
+main details[open]>summary::after{transform:rotate(180deg)}
+main button{border-radius:12px;padding:10px 16px;font-size:14px;font-weight:600}
+main input:not([type=checkbox]):not([type=range]),main textarea,main select{border-radius:12px;padding:10px 14px}
+#tabs button{border-radius:999px}
+</style>
+<style>
+main{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:8px;grid-auto-flow:row dense}
+main>*{grid-column:1/-1}
+main>details{grid-column:auto;margin:0 0 8px;padding:0}
+main>details:not([open]){align-self:stretch}
+main>details:not([open])>summary{flex-direction:column;justify-content:center;text-align:center;min-height:100px;height:100%;padding:10px 6px;gap:8px;font-size:12px;line-height:1.5}
+main>details:not([open])>summary::after{display:none}
+main>details>summary>i{font-size:22px;width:auto}
+main>details[open]{grid-column:1/-1;padding:16px}
+@media(min-width:768px){main{grid-template-columns:repeat(6,minmax(0,1fr))}main>details{grid-column:auto}main>details[open]{grid-column:1/-1}}
+</style>
+<style>
+#tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;overflow:visible}
+@media(min-width:768px){#tabs{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}}
+#tabs button{display:flex;flex-direction:column;align-items:center;gap:6px;margin:0;border-radius:16px;padding:14px 8px;white-space:normal}
+#tabs button i{font-size:20px}
+#tabs button small{font-size:11px;opacity:.7}
+</style>
+<style>
+#waFab{position:fixed;z-index:60;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:7px;padding:5px;padding-inline-start:12px;border-radius:999px;background:rgba(12,18,34,.92);backdrop-filter:blur(10px);border:1px solid rgba(0,255,157,.45);box-shadow:0 6px 20px rgba(0,0,0,.35);color:#e2e8f0;font-size:12px;font-weight:700;transition:transform .2s,box-shadow .2s}
+#waFab i{display:grid;place-items:center;width:28px;height:28px;order:2;border-radius:50%;background:#10b981;color:#020617;font-size:16px}
+#waFab:hover{transform:translateY(-2px);box-shadow:0 0 18px rgba(0,255,157,.35)}
+html.light #waFab{background:#fff;color:#0f172a;border-color:#047857}
+</style>
+<style>
+main>details>summary>i{display:grid;place-items:center;flex:0 0 40px;width:40px;height:40px;border-radius:12px;font-size:16px;color:var(--c);background:color-mix(in srgb,var(--c) 10%,transparent);border:1px solid color-mix(in srgb,var(--c) 32%,transparent);transition:transform .2s}
+main>details:hover>summary>i{transform:scale(1.1)}
+html.light main>details>summary>i{color:color-mix(in srgb,var(--c) 60%,#000)}
+</style>
+<style>
+main>details>summary>i{display:block!important;box-sizing:border-box;padding:0;margin:0;text-align:center;line-height:38px!important}
+main>details>summary>i::before{display:block;width:100%;height:38px;line-height:38px;text-align:center}
+</style>
+</head>
+<body class="cyber-grid font-sans min-h-screen relative selection:bg-cyber-green selection:text-cyber-bg">
+<canvas id="matrixCanvas" class="fixed inset-0 pointer-events-none opacity-45 z-0"></canvas>
+<div id="cursorGlow" class="fixed w-96 h-96 rounded-full pointer-events-none z-0 opacity-20 blur-3xl transition-transform duration-200 hidden md:block"
+       style="background: radial-gradient(circle, rgba(0,255,157,0.35) 0%, rgba(56,189,248,0.1) 50%, transparent 70%); transform: translate(-50%, -50%);"></div>
+<header class="sticky top-0 z-40 glass-panel border-b border-slate-800/80">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
+<a href="index.html" class="flex items-center gap-2.5 group shrink-0">
+        <div class="w-9 h-9 rounded-lg bg-cyber-green/10 border border-cyber-green/40 flex items-center justify-center text-cyber-green group-hover:bg-cyber-green group-hover:text-cyber-bg transition-all duration-300">
+          <i class="fa-solid fa-terminal text-sm"></i>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-mono font-bold text-white tracking-wider text-base sm:text-lg leading-none" dir="ltr">
+            MAX<span class="text-cyber-green">_</span>TECH
+          </span>
+          <span class="font-mono text-[10px] text-slate-400 tracking-widest mt-0.5" dir="ltr">SEC // OPS</span>
+        </div>
+      </a>
+<div class="flex items-center gap-2">
+<button id="langToggleBtn" type="button" aria-label="تبديل اللغة" class="h-10 px-3 rounded-lg bg-slate-800/90 hover:bg-cyber-cyan/15 text-cyber-cyan border border-slate-700 hover:border-cyber-cyan/50 font-mono text-xs font-bold transition-all duration-300 flex items-center gap-1.5">
+          <i class="fa-solid fa-globe text-xs"></i>
+          <span id="langToggleLabel">EN</span>
+        </button>
+<button id="themeToggleBtn" type="button" aria-label="تبديل الوضع الفاتح / الداكن" title="Light / Dark" class="w-10 h-10 rounded-lg bg-slate-800/90 hover:bg-cyber-cyan/15 text-cyber-cyan border border-slate-700 hover:border-cyber-cyan/50 transition-all duration-300 flex items-center justify-center">
+          <i id="themeToggleIcon" class="fa-solid fa-sun text-sm"></i>
+        </button>
+<a href="index.html" id="homeBtn" aria-label="الرئيسية" title="الرئيسية" class="h-10 px-3 sm:px-4 inline-flex items-center justify-center gap-2 rounded-lg bg-cyber-green/10 hover:bg-cyber-green text-cyber-green hover:text-cyber-bg border border-cyber-green/40 text-xs font-semibold transition-all shrink-0"><i class="fa-solid fa-house text-sm"></i><span class="hidden sm:inline">الرئيسية</span></a>
+</div></div></header>
+<main class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-12">
+<span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr" style="justify-self:start">// SECURITY TOOLKIT</span>
+<h1 class="font-display font-extrabold text-2xl sm:text-3xl text-white mb-1"><i class="fa-solid fa-toolbox text-cyber-green ml-2"></i>الأدوات الأمنية</h1>
+<p class="font-mono text-cyber-cyan text-xs mb-4" dir="ltr">// 32 tools · runs in your browser</p>
+<a href="https://wa.me/963934668557" target="_blank" rel="noopener" id="waFab"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>تواصل مع MAX TECH</span></a>
+<input id="q" type="search" placeholder="ابحث عن أداة" aria-label="بحث">
+<nav id="tabs"></nav>
+
+<details id="gen" data-tab="الحسابات"><summary>مولّد كلمات المرور</summary>
+<input id="genOut" class="ltr" readonly aria-label="كلمة المرور">
+<label>الطول <span id="lenVal">16</span> <input id="len" type="range" min="8" max="32" value="16"></label>
+<div><label><input type="checkbox" class="opt" value="ABCDEFGHJKLMNPQRSTUVWXYZ" checked> أحرف كبيرة</label>
+<label><input type="checkbox" class="opt" value="abcdefghijkmnopqrstuvwxyz" checked> أحرف صغيرة</label>
+<label><input type="checkbox" class="opt" value="23456789" checked> أرقام</label>
+<label><input type="checkbox" class="opt" value="!@#$%^&amp;*()-_=+[]{};:,.?" checked> رموز</label></div>
+<div><button id="genBtn">توليد كلمة جديدة</button> <button data-copy="genOut">نسخ</button></div></details>
+
+<details id="strength" data-tab="الحسابات"><summary>فاحص قوة كلمة المرور</summary>
+<input id="pw" type="password" class="ltr" autocomplete="off" spellcheck="false" aria-label="كلمة للفحص">
+<button id="eye">إظهار</button>
+<div id="bar" dir="ltr" style="display:flex;gap:6px"><i></i><i></i><i></i><i></i></div>
+<p id="pwRes" aria-live="polite"></p>
+<ul id="rules"><li>12 حرفاً أو أكثر</li><li>أحرف كبيرة وصغيرة</li><li>أرقام</li><li>رموز خاصة</li></ul>
+<p class="mute">يعمل داخل المتصفح. تقييم تقريبي، والأفضل تجربة كلمة مشابهة بدل كلمتك الحقيقية.</p></details>
+
+<details id="link" data-tab="الاحتيال والابتزاز"><summary>فاحص الروابط المشبوهة</summary>
+<input id="url" class="ltr" placeholder="https://" aria-label="الرابط">
+<button id="urlBtn">افحص الرابط</button><div id="urlRes" aria-live="polite"></div>
+<p class="mute">يفحص شكل الرابط فقط. عدم وجود ملاحظات لا يعني أنه آمن.</p></details>
+
+<details id="clean" data-tab="الخصوصية"><summary>منظّف روابط التتبع</summary>
+<input id="dirty" class="ltr" placeholder="https://" aria-label="الرابط الأصلي">
+<button id="cleanBtn">نظّف الرابط</button>
+<input id="cleanOut" class="ltr" readonly aria-label="الرابط النظيف"><button data-copy="cleanOut">نسخ</button></details>
+
+<details id="exif" data-tab="الخصوصية"><summary>مسح بيانات الصور</summary>
+<input id="img" type="file" accept="image/jpeg,image/png,image/webp" aria-label="اختر صورة">
+<div id="imgRes" aria-live="polite"></div>
+<p class="mute">يعيد رسم الصورة داخل متصفحك فتخرج نسخة بدون الموقع ومعلومات الجهاز.</p></details>
+<details id="sextortion" data-tab="الاحتيال والابتزاز"><summary>مساعد حالات الابتزاز</summary>
+<p>ما الذنب ذنبك. اختر ما ينطبق عليك:</p>
+<div><button data-age="adult">عمري 18 أو أكثر</button> <button data-age="minor">عمري أقل من 18</button></div>
+<div id="helpRes" aria-live="polite"></div></details>
+
+<details id="quiz" data-tab="الاحتيال والابتزاز"><summary>اختبار التصيّد</summary>
+<p id="qText"></p><div><button id="qScam">احتيال</button> <button id="qSafe">طبيعية</button></div>
+<p id="qRes" aria-live="polite"></p><button id="qNext" hidden>التالي</button></details>
+
+<details id="hash" data-tab="الملفات والتشفير"><summary>بصمة الملف (SHA-256)</summary>
+<input id="file" type="file" aria-label="اختر ملفاً">
+<input id="hashOut" class="ltr" readonly aria-label="البصمة"><button data-copy="hashOut">نسخ</button>
+<input id="expected" class="ltr" placeholder="الصق البصمة الأصلية للمقارنة" aria-label="البصمة الأصلية">
+<p id="hashRes" aria-live="polite"></p></details>
+<details id="phrase" data-tab="الحسابات"><summary>مولّد عبارات المرور</summary>
+<input id="phOut" class="ltr" readonly aria-label="العبارة">
+<button id="phBtn">توليد عبارة</button> <button data-copy="phOut">نسخ</button>
+<p class="mute">خمس كلمات وهمية عشوائية يمكن نطقها.</p></details>
+
+<details id="scamtext" data-tab="الاحتيال والابتزاز"><summary>محلل رسائل النصب</summary>
+<textarea id="msg" rows="4" aria-label="نص الرسالة" placeholder="الصق الرسالة هنا"></textarea>
+<button id="msgBtn">حلّل الرسالة</button><p id="msgRes" aria-live="polite" style="white-space:pre-line"></p>
+<p class="mute">يبحث عن عبارات معروفة فقط. عدم وجود علامات لا يعني أن الرسالة آمنة.</p></details>
+
+<details id="encrypt" data-tab="الملفات والتشفير"><summary>تشفير وفك تشفير النصوص</summary>
+<textarea id="plain" rows="4" aria-label="النص" placeholder="النص، أو النص المشفّر لفكه"></textarea>
+<input id="key" type="password" aria-label="كلمة السر" placeholder="كلمة السر">
+<div><button id="encBtn">شفّر</button> <button id="decBtn">فك التشفير</button></div>
+<textarea id="cipher" rows="4" readonly aria-label="النتيجة"></textarea><button data-copy="cipher">نسخ</button>
+<p class="mute">إذا نسيت كلمة السر لا يمكن استرجاع النص.</p></details>
+<details id="codec" data-tab="الملفات والتشفير"><summary>ترميز وفك الترميز</summary><input id="cIn" class="ltr" aria-label="النص"><div><button data-c="b">Base64</button> <button data-c="bd">فك Base64</button> <button data-c="u">URL</button> <button data-c="ud">فك URL</button> <button data-c="h">Hex</button> <button data-c="hd">فك Hex</button></div><p id="cOut" class="ltr"></p></details>
+<details id="filetype" data-tab="الملفات والتشفير"><summary>نوع الملف الحقيقي</summary><input id="tyIn" type="file" aria-label="ملف"><p id="tyOut"></p></details>
+<details id="chars" data-tab="الاحتيال والابتزاز"><summary>كاشف الأحرف المخادعة</summary><input id="chIn" class="ltr" placeholder="اسم حساب أو دومين" aria-label="إدخال"><button id="chBtn">افحص</button><p id="chOut" aria-live="polite" style="white-space:pre-line"></p></details>
+<details id="browser" data-tab="الخصوصية"><summary>ماذا يعرف متصفحك عنك</summary><p id="brOut" class="ltr" style="white-space:pre-line"></p></details>
+<details id="subnet" data-tab="للتقنيين"><summary>حاسبة Subnet</summary><input id="snIn" class="ltr" placeholder="192.168.1.10/24" aria-label="إدخال"><button id="snBtn">احسب</button><p id="snOut" aria-live="polite" style="white-space:pre-line"></p></details>
+<details id="jwt" data-tab="للتقنيين"><summary>قارئ JWT</summary><input id="jwIn" class="ltr" placeholder="eyJ..." aria-label="إدخال"><button id="jwBtn">اقرأ</button><p id="jwOut" aria-live="polite" style="white-space:pre-line"></p><p class="mute">لا يتحقق من التوقيع.</p></details>
+<details id="ports" data-tab="للتقنيين"><summary>دليل المنافذ</summary><input id="ptIn" aria-label="بحث" placeholder="رقم المنفذ أو اسم الخدمة"><ul id="portList" class="ltr"></ul></details>
+<details id="chmod" data-tab="للتقنيين"><summary>محوّل chmod</summary><input id="cmIn" class="ltr" placeholder="755" aria-label="إدخال"><button id="cmBtn">حوّل</button><p id="cmOut" aria-live="polite" style="white-space:pre-line"></p></details>
+<details id="daily" data-tab="تعلّم"><summary>سؤال اليوم</summary><p id="dq"></p><details><summary>الجواب</summary><p id="da"></p></details></details>
+<details id="glossary" data-tab="تعلّم"><summary>القاموس الأمني</summary><input id="glIn" aria-label="بحث" placeholder="ابحث عن مصطلح"><ul id="glList"></ul></details>
+<details id="lost" data-tab="تعلّم"><summary>ضاع موبايلك؟</summary><ol><li>حدّد موقعه أو اقفله: Find Hub لأندرويد، أو Find My لآيفون.</li><li>اتصل بشركة الاتصالات لإيقاف الشريحة.</li><li>غيّر كلمات مرور الإيميل والحسابات المهمة.</li><li>أبلغ البنك والشرطة، ولا تذهب وحدك لاسترجاعه.</li></ol></details>
+<details id="pwned" data-tab="الحسابات"><summary>فاحص تسريب كلمة المرور</summary><input id="lk" type="password" class="ltr" aria-label="كلمة المرور"><button id="lkBtn">افحص</button><p id="lkOut" aria-live="polite" style="white-space:pre-line"></p><p class="mute">يرسل أول 5 خانات من بصمة الكلمة إلى خدمة Have I Been Pwned، وليس الكلمة نفسها.</p></details>
+<details id="audit" data-tab="الحسابات"><summary>فحص أمان حساباتك</summary><div id="audit1"></div><p id="audit1Out" aria-live="polite" style="white-space:pre-line"></p></details>
+<details id="apps" data-tab="الحسابات"><summary>قوائم تأمين التطبيقات</summary><select id="appSel" aria-label="التطبيق"></select><div id="audit2"></div><p id="audit2Out" aria-live="polite" style="white-space:pre-line"></p></details>
+<details id="sim" data-tab="الاحتيال والابتزاز"><summary>محاكي الاحتيال</summary><p id="simText"></p><div id="simBtns"></div></details>
+<details id="headers" data-tab="الاحتيال والابتزاز"><summary>محلل ترويسة الإيميل</summary><textarea id="hd" class="ltr" rows="5" aria-label="الترويسة"></textarea><button id="hdBtn">حلّل</button><p id="hdOut" aria-live="polite" style="white-space:pre-line"></p><p class="mute">يعرض ما كُتب في الترويسة ولا يتحقق منه، وقد تكون أسطر منها مزيفة.</p></details>
+<details id="blur" data-tab="الخصوصية"><summary>تمويه الصور</summary><input id="blIn" type="file" accept="image/*" aria-label="صورة"><p class="mute">اسحب فوق الجزء المراد تغطيته بمربع أسود.</p><canvas id="blC" style="max-width:100%;touch-action:none"></canvas><button id="blSave">تنزيل</button></details>
+<details id="mark" data-tab="الخصوصية"><summary>علامة مائية</summary><input id="wmIn" type="file" accept="image/*" aria-label="صورة"><input id="wmText" aria-label="نص العلامة" placeholder="نسخة لغرض ... بتاريخ ..."><button id="wmBtn">أضف العلامة</button><canvas id="wmC" style="max-width:100%;touch-action:none"></canvas><button id="wmSave">تنزيل</button></details>
+<details id="perms" data-tab="الخصوصية"><summary>صلاحيات التطبيقات</summary><div id="audit3"></div><p id="audit3Out" aria-live="polite" style="white-space:pre-line"></p></details>
+<details id="qrmake" data-tab="الملفات والتشفير"><summary>مولّد QR</summary><input id="qrIn" aria-label="النص أو الرابط"><button id="qrBtn">أنشئ</button><div id="qrOut" style="background:#fff;width:fit-content"></div></details>
+<details id="qrread" data-tab="الملفات والتشفير"><summary>قارئ QR من صورة</summary><input id="qrFile" type="file" accept="image/*" aria-label="صورة"><p id="qrText" aria-live="polite" style="white-space:pre-line"></p></details>
+
+<footer class="relative z-10 text-center py-8"><a href="index.html" class="font-mono text-sm text-cyber-cyan">&larr; MAX_TECH</a><span class="mx-3 text-slate-600">|</span><a href="privacy.html" class="font-mono text-sm text-cyber-cyan">سياسة الخصوصية</a></footer>
+</main>
+<script>
+(function () {
+      const root = document.documentElement;
+      const btn = document.getElementById('themeToggleBtn');
+      const icon = document.getElementById('themeToggleIcon');
+      function render() {
+        const isLight = root.classList.contains('light');
+        icon.className = isLight ? 'fa-solid fa-moon text-sm' : 'fa-solid fa-sun text-sm';
+      }
+      btn.addEventListener('click', () => {
+        const toLight = !root.classList.contains('light');
+        root.classList.toggle('light', toLight);
+        root.classList.toggle('dark', !toLight);
+        try { localStorage.setItem('theme', toLight ? 'light' : 'dark'); } catch (e) {}
+        render();
+      });
+      render();
+    })();
+// 9. Ambient Cursor Glow
+    const cursorGlow = document.getElementById('cursorGlow');
+    const pointerPos = { x: -1000, y: -1000 };
+    document.addEventListener('mousemove', (e) => {
+      pointerPos.x = e.clientX;
+      pointerPos.y = e.clientY;
+      if (cursorGlow) {
+        cursorGlow.style.left = `${e.clientX}px`;
+        cursorGlow.style.top = `${e.clientY}px`;
+      }
+    });
+    document.addEventListener('touchmove', (e) => {
+      if (e.touches && e.touches[0]) {
+        pointerPos.x = e.touches[0].clientX;
+        pointerPos.y = e.touches[0].clientY;
+      }
+    }, { passive: true });
+
+    // 10. Modern Cyber Neural Mesh & Encrypted Data Packets Background
+    window.onload = function () {
+      const canvas = document.getElementById('matrixCanvas');
+      const ctx = canvas.getContext('2d');
+
+      let width = 0;
+      let height = 0;
+      let nodes = [];
+      let packets = [];
+      let codeStreams = [];
+      let radarAngle = 0;
+      const hexTags = ['0x7F', 'SYN', 'ACK', 'TLS1.3', 'SHA256', 'ROOT', '0x90', 'AES', 'SEC'];
+      const cyberSnippets = [
+        '0x48 0x89 0xe5 sub rsp,0x40',
+        'nmap -sS -sV -O -p- 10.10.14.37',
+        'msf6 > exploit/multi/handler',
+        '0x7ffdf4a100: jmp rax',
+        'objdump -d -M intel target.elf',
+        'PAYLOAD_SHA256: 9f86d081884c',
+        'wireshark: tcp.flags.syn==1',
+        'ghidra.decompile(0x00401120)',
+        'ssh -i id_ed25519 root@kali',
+        '0xdeadbeef -> shell_exec()'
+      ];
+
+      function initScene() {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+
+        const nodeCount = Math.min(Math.floor((width * height) / 18000), 65);
+        nodes = [];
+        for (let i = 0; i < nodeCount; i++) {
+          const isCyan = Math.random() > 0.55;
+          nodes.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            vx: (Math.random() - 0.5) * 0.55,
+            vy: (Math.random() - 0.5) * 0.55,
+            radius: Math.random() * 1.8 + 1.2,
+            color: isCyan ? '#38bdf8' : '#00ff9d',
+            hasTag: Math.random() > 0.78,
+            tag: hexTags[Math.floor(Math.random() * hexTags.length)]
+          });
+        }
+
+        packets = [];
+        const packetCount = Math.max(8, Math.floor(nodeCount / 5));
+        for (let i = 0; i < packetCount; i++) {
+          packets.push({
+            fromIdx: Math.floor(Math.random() * nodes.length),
+            toIdx: Math.floor(Math.random() * nodes.length),
+            progress: Math.random(),
+            speed: 0.01 + Math.random() * 0.014
+          });
+        }
+
+        const streamCount = width < 640 ? 5 : 10;
+        codeStreams = [];
+        for (let i = 0; i < streamCount; i++) {
+          codeStreams.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            vx: (Math.random() - 0.5) * 0.35,
+            vy: -(0.35 + Math.random() * 0.55),
+            text: cyberSnippets[i % cyberSnippets.length],
+            alpha: 0.14 + Math.random() * 0.18,
+            isGreen: i % 2 === 0
+          });
+        }
+      }
+
+      initScene();
+      window.addEventListener('resize', initScene);
+
+      function drawCyberMesh() {
+        if (document.hidden) { requestAnimationFrame(drawCyberMesh); return; }
+        ctx.clearRect(0, 0, width, height);
+
+        const maxLinkDist = width < 640 ? 115 : 155;
+        const mouseRadius = 210;
+
+        ctx.font = '10px "JetBrains Mono", monospace';
+        for (let s of codeStreams) {
+          s.x += s.vx;
+          s.y += s.vy;
+
+          const dxP = s.x - pointerPos.x;
+          const dyP = s.y - pointerPos.y;
+          const distP = Math.hypot(dxP, dyP);
+          let boost = 0;
+          if (distP < mouseRadius && distP > 0) {
+            s.x += (dxP / distP) * 0.7;
+            boost = (1 - distP / mouseRadius) * 0.35;
+          }
+
+          if (s.y < -20) {
+            s.y = height + 20;
+            s.x = Math.random() * width;
+            s.text = cyberSnippets[Math.floor(Math.random() * cyberSnippets.length)];
+          }
+          if (s.x < -120) s.x = width + 20;
+          if (s.x > width + 120) s.x = -20;
+
+          ctx.fillStyle = s.isGreen
+            ? `rgba(0, 255, 157, ${Math.min(0.65, s.alpha + boost)})`
+            : `rgba(56, 189, 248, ${Math.min(0.65, s.alpha + boost)})`;
+          ctx.fillText(s.text, s.x, s.y);
+        }
+
+        const radarX = pointerPos.x > 0 ? pointerPos.x : width * 0.5;
+        const radarY = pointerPos.y > 0 ? pointerPos.y : height * 0.5;
+        const radarRadius = 95;
+        radarAngle = (radarAngle + 0.025) % (Math.PI * 2);
+
+        if (pointerPos.x > 0 && pointerPos.y > 0) {
+          ctx.save();
+          ctx.beginPath();
+          ctx.arc(radarX, radarY, radarRadius, 0, Math.PI * 2);
+          ctx.strokeStyle = 'rgba(0, 255, 157, 0.14)';
+          ctx.lineWidth = 1;
+          ctx.stroke();
+
+          ctx.beginPath();
+          ctx.moveTo(radarX, radarY);
+          ctx.arc(radarX, radarY, radarRadius, radarAngle, radarAngle + 0.55);
+          ctx.closePath();
+          ctx.fillStyle = 'rgba(0, 255, 157, 0.07)';
+          ctx.fill();
+          ctx.restore();
+        }
+
+        for (let i = 0; i < nodes.length; i++) {
+          const n = nodes[i];
+          n.x += n.vx;
+          n.y += n.vy;
+
+          if (n.x < 0 || n.x > width) n.vx *= -1;
+          if (n.y < 0 || n.y > height) n.vy *= -1;
+
+          const dxMouse = pointerPos.x - n.x;
+          const dyMouse = pointerPos.y - n.y;
+          const distMouse = Math.hypot(dxMouse, dyMouse);
+          if (distMouse < mouseRadius && distMouse > 0) {
+            n.x -= (dxMouse / distMouse) * 0.45;
+            n.y -= (dyMouse / distMouse) * 0.45;
+          }
+
+          for (let j = i + 1; j < nodes.length; j++) {
+            const m = nodes[j];
+            const dist = Math.hypot(n.x - m.x, n.y - m.y);
+            if (dist < maxLinkDist) {
+              const alpha = (1 - dist / maxLinkDist) * 0.3;
+              ctx.beginPath();
+              ctx.strokeStyle = `rgba(56, 189, 248, ${alpha})`;
+              ctx.lineWidth = 0.85;
+              ctx.moveTo(n.x, n.y);
+              ctx.lineTo(m.x, m.y);
+              ctx.stroke();
+            }
+          }
+
+          if (distMouse < mouseRadius) {
+            const alpha = (1 - distMouse / mouseRadius) * 0.65;
+            ctx.beginPath();
+            ctx.strokeStyle = `rgba(0, 255, 157, ${alpha})`;
+            ctx.lineWidth = 1.15;
+            ctx.moveTo(n.x, n.y);
+            ctx.lineTo(pointerPos.x, pointerPos.y);
+            ctx.stroke();
+
+            if (distMouse < radarRadius) {
+              ctx.beginPath();
+              ctx.arc(n.x, n.y, n.radius + 4, 0, Math.PI * 2);
+              ctx.strokeStyle = 'rgba(0, 255, 157, 0.45)';
+              ctx.lineWidth = 1;
+              ctx.stroke();
+            }
+          }
+
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, n.radius, 0, Math.PI * 2);
+          ctx.fillStyle = n.color;
+          ctx.fill();
+
+          if (n.hasTag) {
+            ctx.font = '9px "JetBrains Mono", monospace';
+            ctx.fillStyle = 'rgba(148, 163, 184, 0.5)';
+            ctx.fillText(n.tag, n.x + 6, n.y - 4);
+          }
+        }
+
+        for (let p of packets) {
+          if (nodes.length < 2) break;
+          const a = nodes[p.fromIdx];
+          const b = nodes[p.toIdx];
+          const dist = Math.hypot(a.x - b.x, a.y - b.y);
+
+          if (dist > maxLinkDist * 1.4 || p.fromIdx === p.toIdx) {
+            p.fromIdx = Math.floor(Math.random() * nodes.length);
+            for (let k = 0; k < nodes.length; k++) {
+              if (k !== p.fromIdx && Math.hypot(nodes[p.fromIdx].x - nodes[k].x, nodes[p.fromIdx].y - nodes[k].y) < maxLinkDist) {
+                p.toIdx = k;
+                break;
+              }
+            }
+            p.progress = 0;
+            continue;
+          }
+
+          p.progress += p.speed;
+          if (p.progress >= 1) {
+            p.fromIdx = p.toIdx;
+            p.progress = 0;
+            for (let k = 0; k < nodes.length; k++) {
+              if (k !== p.fromIdx && Math.hypot(nodes[p.fromIdx].x - nodes[k].x, nodes[p.fromIdx].y - nodes[k].y) < maxLinkDist) {
+                p.toIdx = k;
+                break;
+              }
+            }
+          }
+
+          const px = a.x + (b.x - a.x) * p.progress;
+          const py = a.y + (b.y - a.y) * p.progress;
+
+          ctx.beginPath();
+          ctx.arc(px, py, 2.3, 0, Math.PI * 2);
+          ctx.fillStyle = '#00ff9d';
+          ctx.shadowBlur = 8;
+          ctx.shadowColor = '#00ff9d';
+          ctx.fill();
+          ctx.shadowBlur = 0;
+        }
+
+        requestAnimationFrame(drawCyberMesh);
+      }
+
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        canvas.style.display = 'none';
+      } else {
+        drawCyberMesh();
+      }
+    };
+</script>
+<script>
+const $=id=>document.getElementById(id);
+try{if(localStorage.getItem('theme')==='light')document.documentElement.classList.add('light')}catch(e){}
+
+// التبويبات والبحث والرابط المباشر
+const cards=[...document.querySelectorAll('details[data-tab]')];
+let tab=cards[0].dataset.tab;
+const names=[...new Set(cards.map(c=>c.dataset.tab))];
+function show(){const q=$('q').value.trim();
+  cards.forEach(c=>c.hidden=q?!c.querySelector('summary').textContent.includes(q):c.dataset.tab!==tab);
+  [...$('tabs').children].forEach(b=>b.setAttribute('aria-selected',b.dataset.n===tab));}
+names.forEach(n=>{const b=document.createElement('button');b.textContent=n;b.dataset.n=n;b.onclick=()=>{tab=n;$('q').value='';show()};$('tabs').append(b)});
+$('q').oninput=show;
+function openHash(){const c=cards.find(c=>c.id===location.hash.slice(1));if(c){tab=c.dataset.tab;$('q').value='';c.open=true}show();if(c)c.scrollIntoView()}
+onhashchange=openHash;openHash();
+
+document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=async()=>{const el=$(b.dataset.copy);if(!el.value)return;
+  try{await navigator.clipboard.writeText(el.value);b.textContent='تم النسخ'}catch(e){el.select();b.textContent='انسخ يدوياً'}
+  setTimeout(()=>b.textContent='نسخ',1500)});
+
+// مولّد كلمات المرور
+function rnd(n){const lim=Math.floor(4294967296/n)*n,a=new Uint32Array(1);do crypto.getRandomValues(a);while(a[0]>=lim);return a[0]%n}
+function generate(){const sets=[...document.querySelectorAll('.opt:checked')].map(c=>c.value),all=sets.join('');
+  if(!sets.length){$('genOut').value='';$('genOut').placeholder=T('اختر نوعاً واحداً على الأقل');return}
+  const r=sets.map(s=>s[rnd(s.length)]);while(r.length<+$('len').value)r.push(all[rnd(all.length)]);
+  for(let i=r.length-1;i>0;i--){const j=rnd(i+1);[r[i],r[j]]=[r[j],r[i]]}$('genOut').value=r.join('')}
+$('genBtn').onclick=generate;$('len').oninput=()=>{$('lenVal').textContent=$('len').value;generate()};
+document.querySelectorAll('.opt').forEach(c=>c.onchange=generate);generate();
+
+// فاحص القوة
+const COMMON=['123456','12345678','123456789','password','qwerty','abc123','111111','iloveyou','admin','welcome','letmein','000000','123123','password1','qwerty123'];
+$('pw').oninput=()=>{const v=$('pw').value,U=/[A-Z]/.test(v),L=/[a-z]/.test(v),N=/\d/.test(v),S=/[^A-Za-z0-9]/.test(v);
+  let bits=v.length*Math.log2(((U?26:0)+(L?26:0)+(N?10:0)+(S?32:0))||1);
+  const common=COMMON.includes(v.toLowerCase());
+  if(/^(.)\1+$/.test(v)||common)bits=Math.min(bits,10);
+  if(/(0123|1234|2345|3456|4567|5678|6789|abcd|qwer)/i.test(v))bits-=12;
+  const lvl=!v?-1:bits<28?0:bits<40?1:bits<60?2:bits<80?3:4,n=Math.min(4,lvl+1),color=['#ff3b5c','#fb923c','#facc15','#00c97b'][n-1];
+  [...$('bar').children].forEach((e,i)=>e.style.background=i<n?color:'');
+  $('pwRes').textContent=lvl<0?'':common?'كلمة شائعة جداً':['ضعيفة جداً','ضعيفة','متوسطة','قوية','قوية جداً'][lvl];
+  [v.length>=12,U&&L,N,S].forEach((ok,i)=>$('rules').children[i].style.color=ok?'var(--green)':'')};
+$('eye').onclick=()=>{const show=$('pw').type==='password';$('pw').type=show?'text':'password';$('eye').textContent=show?'إخفاء':'إظهار'};
+
+function parse(s){s=s.trim();if(!s)return null;try{const u=new URL(/^[a-z][a-z0-9+.-]*:\/\//i.test(s)?s:'https://'+s);return /^https?:$/.test(u.protocol)?u:null}catch(e){return null}}
+
+// فاحص الروابط
+$('urlBtn').onclick=()=>{const raw=$('url').value.trim(),u=parse(raw),out=$('urlRes');
+  if(!u){out.textContent='الرابط غير صالح. الصقه كاملاً.';return}
+  const h=u.hostname,w=[];
+  if(/^http:\/\//i.test(raw))w.push('الاتصال غير مشفّر (http)');
+  if(u.username||u.password)w.push('فيه رمز @ يخفي العنوان الحقيقي');
+  if(/^\d+(\.\d+){3}$/.test(h)||h.startsWith('['))w.push('عنوان رقمي بدل اسم موقع');
+  if(h.includes('xn--'))w.push('اسم الموقع فيه أحرف غير لاتينية قد تقلّد موقعاً آخر');
+  if(/^(bit\.ly|tinyurl\.com|t\.co|cutt\.ly|is\.gd|goo\.gl)$/.test(h))w.push('رابط مختصر يخفي الوجهة');
+  if(h.split('.').length>4)w.push('نطاقات فرعية كثيرة');
+  out.textContent='الموقع الفعلي: '+h+'\n'+(w.length?w.map(x=>'تنبيه: '+x).join('\n'):'لا توجد ملاحظات على شكل الرابط');
+  out.style.whiteSpace='pre-line'};
+
+// منظّف روابط التتبع
+$('cleanBtn').onclick=()=>{const u=parse($('dirty').value);if(!u){$('cleanOut').value=T('رابط غير صالح');return}
+  [...u.searchParams.keys()].filter(k=>/^(utm_.*|fbclid|gclid|igsh|igshid|mc_eid|msclkid|ttclid)$/i.test(k)).forEach(k=>u.searchParams.delete(k));
+  $('cleanOut').value=u.href};
+
+// مسح بيانات الصور
+$('img').onchange=()=>{const f=$('img').files[0],out=$('imgRes');if(!f)return;out.textContent='جارٍ المعالجة';
+  const im=new Image(),src=URL.createObjectURL(f),fail=()=>out.textContent='تعذّرت معالجة الصورة. جرّب صورة أصغر أو بصيغة JPG.';
+  im.onerror=fail;
+  im.onload=()=>{const c=document.createElement('canvas');c.width=im.naturalWidth;c.height=im.naturalHeight;c.getContext('2d').drawImage(im,0,0);URL.revokeObjectURL(src);
+    const type=f.type==='image/jpeg'?'image/jpeg':'image/png';
+    c.toBlob(b=>{if(!b)return fail();const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='clean.'+(type==='image/jpeg'?'jpg':'png');a.textContent='تنزيل النسخة النظيفة';out.replaceChildren(a)},type,0.92)};
+  im.src=src};
+
+// مساعد الابتزاز
+document.querySelectorAll('[data-age]').forEach(b=>b.onclick=()=>{
+  const steps=['لا تدفع ولا ترسل أي صور أو معلومات إضافية','صوّر المحادثات والحساب والروابط واحتفظ بها، ولا تحذف شيئاً','بعد حفظ الأدلة أبلغ المنصة واحظر الحساب','أبلغ الشرطة أو وحدة الجرائم الإلكترونية في بلدك','أمّن حساباتك: كلمة مرور جديدة وتحقق بخطوتين'];
+  if(b.dataset.age==='minor')steps.unshift('أخبر الآن شخصاً بالغاً تثق به، فأنت لست مسؤولاً عما يحدث');
+  steps.push(b.dataset.age==='minor'?'خدمة Take It Down تساعد على منع انتشار الصور (takeitdown.ncmec.org)':'خدمة StopNCII تساعد على منع انتشار الصور (stopncii.org)');
+  const ol=document.createElement('ol');steps.forEach(t=>{const li=document.createElement('li');li.textContent=t;ol.append(li)});
+  const p=document.createElement('p');p.textContent='إذا شعرت أنك في خطر أو فكرت بإيذاء نفسك، اتصل بالطوارئ فوراً ولا تبقَ وحدك.';
+  const a=document.createElement('a');a.href='https://wa.me/963934668557?text='+encodeURIComponent('مرحباً، أحتاج مساعدة بخصوص ابتزاز إلكتروني');a.target='_blank';a.rel='noopener';a.textContent='تواصل مع MAX TECH';
+  $('helpRes').replaceChildren(ol,p,a)});
+
+// اختبار التصيّد
+const QS=[['مبروك! ربحت هاتفاً. ادفع رسوم الشحن خلال ساعة.',true,'جائزة مفاجئة واستعجال وطلب دفع.'],
+ ['صديقك: أرسلت لك كوداً بالغلط، ابعته لي بسرعة.',true,'الكود يخص حسابك، ومن يأخذه قد يسرقه.'],
+ ['رمز الدخول 481920. لا تشاركه مع أحد.',false,'رسالة معتادة إذا كنت أنت من طلب الرمز. وإن لم تطلبه فلا تشاركه وراجع حسابك.'],
+ ['حسابك سيُحذف اليوم! سجّل الدخول: insta-support-verify.com',true,'تهديد ونطاق لا يعود للمنصة.']];
+let qi=0,score=0;
+function ask(){$('qText').textContent=QS[qi][0];$('qRes').textContent='';$('qNext').hidden=true;$('qScam').disabled=$('qSafe').disabled=false}
+function answer(v){const ok=v===QS[qi][1];if(ok)score++;$('qScam').disabled=$('qSafe').disabled=true;
+  $('qRes').textContent=(ok?'صحيح. ':'خطأ. ')+QS[qi][2]+(qi===QS.length-1?' نتيجتك: '+score+' من '+QS.length:'');
+  $('qNext').hidden=false;$('qNext').textContent=qi===QS.length-1?'من جديد':'التالي'}
+$('qScam').onclick=()=>answer(true);$('qSafe').onclick=()=>answer(false);
+$('qNext').onclick=()=>{qi=(qi+1)%QS.length;if(!qi)score=0;ask()};ask();
+
+// بصمة الملف
+let job=0;
+function compare(){const e=$('expected').value.trim().toLowerCase(),h=$('hashOut').value;$('hashRes').textContent=e&&h?(e===h?'البصمتان متطابقتان':'البصمتان مختلفتان'):''}
+$('file').onchange=async()=>{const f=$('file').files[0],id=++job;$('hashOut').value='';$('hashRes').textContent='';if(!f)return;
+  if(f.size>200e6){$('hashRes').textContent='الحد الأقصى 200 ميغابايت';return}
+  try{const d=await crypto.subtle.digest('SHA-256',await f.arrayBuffer());if(id!==job)return;
+    $('hashOut').value=[...new Uint8Array(d)].map(x=>x.toString(16).padStart(2,'0')).join('');compare()}
+  catch(e){$('hashRes').textContent='تعذّر الحساب. افتح الصفحة عبر https.'}};
+$('expected').oninput=compare;
+
+// عبارات المرور
+$('phBtn').onclick=()=>{const C='bcdfghjklmnpqrstvwyz',V='aeiou',p=x=>x[rnd(x.length)];
+  $('phOut').value=Array.from({length:5},()=>p(C)+p(V)+p(C)+p(V)).join('-')};$('phBtn').onclick();
+
+// محلل الرسائل
+const SIGNS=[['استعجال',/بسرعة|فورا|عاجل|خلال (ساعة|24)|آخر فرصة|urgent|immediately/i],
+ ['تهديد',/سيتم (حذف|إغلاق|ايقاف|إيقاف)|سنحذف|رح (ننشر|أنشر)|سأنشر|suspended/i],
+ ['طلب مال',/حو[ّ]?ل|ادفع|رسوم|بطاقة|مبلغ|bitcoin|usdt|gift card/i],
+ ['طلب كود أو كلمة سر',/الكود|الرمز|كلمة (المرور|السر)|password|otp|verification code/i],
+ ['إغراء',/مبروك|ربحت|جائزة|مجانا|أرباح|winner|prize/i],
+ ['رابط',/https?:\/\/|www\.|\.(com|net|xyz|top)\b/i]];
+$('msgBtn').onclick=()=>{const t=$('msg').value.replace(/[\u064B-\u0652]/g,'');
+  if(!t.trim()){$('msgRes').textContent='الصق الرسالة أولاً';return}
+  const f=SIGNS.filter(x=>x[1].test(t)).map(x=>'علامة: '+x[0]);
+  $('msgRes').textContent=f.length?f.join('\n')+'\nتأكد من المرسل بطريقة أخرى قبل أي خطوة.':'لم تظهر علامات معروفة'};
+
+// التشفير AES-GCM
+async function aesKey(pass,salt){const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pass),'PBKDF2',false,['deriveKey']);
+  return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
+async function run(enc){const text=$('plain').value,pass=$('key').value,out=$('cipher');out.value='';
+  if(!text||!pass){out.value=T('اكتب النص وكلمة السر');return}
+  try{if(enc){const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
+      const c=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},await aesKey(pass,salt),new TextEncoder().encode(text)));
+      let bin='';[...salt,...iv,...c].forEach(x=>bin+=String.fromCharCode(x));out.value=btoa(bin)}
+    else{const b=Uint8Array.from(atob(text.trim()),x=>x.charCodeAt(0));
+      const d=await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(16,28)},await aesKey(pass,b.slice(0,16)),b.slice(28));out.value=new TextDecoder().decode(d)}}
+  catch(e){out.value=T(enc?'تعذّر التشفير. افتح الصفحة عبر https.':'تعذّر فك التشفير. تأكد من النص وكلمة السر.')}}
+$('encBtn').onclick=()=>run(true);$('decBtn').onclick=()=>run(false);
+
+const enc=t=>new TextEncoder().encode(t),dec=b=>new TextDecoder('utf-8',{fatal:true}).decode(b);
+const unb64=t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0));
+const C={b:t=>btoa(String.fromCharCode(...enc(t))),bd:t=>dec(unb64(t.trim())),u:encodeURIComponent,ud:decodeURIComponent,
+ h:t=>[...enc(t)].map(x=>x.toString(16).padStart(2,'0')).join(''),
+ hd:t=>{t=t.replace(/\s/g,'');if(!/^([0-9a-f]{2})+$/i.test(t))throw 0;return dec(Uint8Array.from(t.match(/../g),x=>parseInt(x,16)))}};
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{try{$('cOut').textContent=C[b.dataset.c]($('cIn').value)}catch(e){$('cOut').textContent='إدخال غير صالح'}});
+$('tyIn').onchange=async()=>{const f=$('tyIn').files[0];if(!f)return;const h=[...new Uint8Array(await f.slice(0,4).arrayBuffer())].map(x=>x.toString(16).padStart(2,'0')).join('');
+ const m=[['89504e47','صورة PNG'],['ffd8ff','صورة JPEG'],['25504446','PDF'],['504b0304','ZIP أو APK أو مستند Office'],['4d5a','برنامج ويندوز'],['7f454c46','برنامج لينكس']].find(x=>h.startsWith(x[0]));
+ $('tyOut').textContent=(m?m[1]:'نوع غير معروف')+'. هذا ليس فحص فيروسات.'};
+$('chBtn').onclick=()=>{const t=$('chIn').value,odd=[...t].filter(c=>c.codePointAt(0)>126);
+ $('chOut').textContent=odd.length?'أحرف غير لاتينية أو مخفية:\n'+odd.map(c=>'U+'+c.codePointAt(0).toString(16).toUpperCase().padStart(4,'0')).join(' '):'لا توجد أحرف غير معتادة'};
+$('brOut').textContent=[navigator.userAgent,'Language: '+navigator.language,'Screen: '+screen.width+'x'+screen.height,'Timezone: '+Intl.DateTimeFormat().resolvedOptions().timeZone].join('\n');
+$('snBtn').onclick=()=>{const m=$('snIn').value.trim().match(/^(\d+)\.(\d+)\.(\d+)\.(\d+)\/(\d+)$/),p=m&&m.slice(1).map(Number);
+ if(!p||p[4]>32||p.slice(0,4).some(x=>x>255)){$('snOut').textContent='اكتب مثل 192.168.1.10/24';return}
+ const ip=p.slice(0,4).reduce((a,x)=>a*256+x,0),size=2**(32-p[4]),net=ip-ip%size,f=n=>[24,16,8,0].map(b=>Math.floor(n/2**b)%256).join('.');
+ $('snOut').textContent='الشبكة: '+f(net)+'\nالبث: '+(p[4]<31?f(net+size-1):'لا يوجد')+'\nالقناع: '+f(2**32-size)+'\nالأجهزة المتاحة: '+(p[4]<31?size-2:size)};
+$('jwBtn').onclick=()=>{try{const x=$('jwIn').value.trim().split('.');if(x.length!==3)throw 0;
+ $('jwOut').textContent=x.slice(0,2).map(v=>dec(unb64(v.replace(/-/g,'+').replace(/_/g,'/')))).join('\n')}catch(e){$('jwOut').textContent='توكن غير صالح'}};
+const PT='20-21 FTP (غير مشفّر)|22 SSH|23 Telnet (غير مشفّر)|25 SMTP|53 DNS|67-68 DHCP|80 HTTP|110 POP3|123 NTP|137-139 NetBIOS|143 IMAP|161 SNMP|389 LDAP|443 HTTPS|445 SMB (كثير الاستهداف)|465 SMTPS|514 Syslog|587 SMTP للإرسال|636 LDAPS|993 IMAPS|995 POP3S|1433 MS SQL|1521 Oracle|2049 NFS|3306 MySQL|3389 RDP (كثير الاستهداف)|5060 SIP|5432 PostgreSQL|5900 VNC|6379 Redis (لا تفتحه للإنترنت)|8080 HTTP بديل|8443 HTTPS بديل|9200 Elasticsearch|27017 MongoDB'.split('|');
+function ports(){const q=$('ptIn').value.trim().toLowerCase();$('portList').replaceChildren(...PT.filter(t=>t.toLowerCase().includes(q)).map(t=>{const li=document.createElement('li');li.textContent=t;return li}))}$('ptIn').oninput=ports;ports();
+$('cmBtn').onclick=()=>{const v=$('cmIn').value.trim();$('cmOut').textContent=/^[0-7]{3}$/.test(v)?[...v].map(d=>(d&4?'r':'-')+(d&2?'w':'-')+(d&1?'x':'-')).join(''):'اكتب 3 أرقام من 0 إلى 7'};
+const D=`هل يطلب الدعم الحقيقي كلمة مرورك؟|لا، لا تعطها لأحد.
+هل القفل بجانب الرابط يعني أن الموقع موثوق؟|لا، يعني فقط أن الاتصال مشفّر.
+ما أول خطوة عند الشك برسالة؟|لا تضغط الرابط وتأكد من المرسل بطريقة أخرى.
+هل تستخدم كلمة مرور واحدة لكل حساباتك؟|لا، تسريب واحد يكشف كل حساباتك.
+ما فائدة التحقق بخطوتين؟|يحمي حسابك حتى لو عرف أحد كلمة المرور.
+هل الواي فاي العام آمن للبنك؟|الأفضل استعمال بيانات الجوال.
+ماذا تفعل إذا طلب منك أحد كود SMS؟|لا ترسله أبداً.
+هل ملف APK من موقع غير رسمي آمن؟|لا، حمّل من المتجر الرسمي فقط.
+لماذا نحدّث الهاتف؟|التحديثات تسدّ ثغرات يستغلها المخترقون.
+هل يعني "الرابط المختصر" أنه آمن؟|لا، يخفي الوجهة الحقيقية.
+هل تدفع للمبتز؟|لا، الدفع يزيد الطلبات. احفظ الأدلة وأبلغ.
+هل الإيميل الذي يبدو من البنك دائماً من البنك؟|لا، يمكن تزوير اسم المرسل.
+ما أفضل مكان لحفظ كلمات المرور؟|مدير كلمات مرور موثوق.
+هل تشارك صورة تذكرة السفر أو البطاقة على الإنترنت؟|لا، فيها بيانات تُستغل.
+ماذا تفعل لو ضغطت رابطاً مشبوهاً؟|لا تدخل بيانات، وغيّر كلمات المرور وأغلق الصفحة.
+هل شاحن USB العام آمن؟|الأفضل شاحنك أو مأخذ مباشر.
+هل تقبل طلب صداقة من شخص لا تعرفه؟|الأفضل لا، قد يكون حساباً مزيفاً.
+هل رسالة "آخر فرصة" يجب أن تستعجلك؟|لا، الاستعجال علامة احتيال.
+هل نسخ البيانات الاحتياطي مهم؟|نعم، ينقذك من الفدية وضياع الجهاز.
+هل يمكن لتطبيق الكشاف أن يطلب جهات الاتصال؟|لا يحتاج، ارفض الصلاحية.
+ما خطر Bluetooth المفتوح دائماً؟|قد يسمح باتصالات غير مرغوبة، أغلقه عند عدم الحاجة.
+ما هو الـVPN؟|يشفّر اتصالك، لكنه لا يحميك من التصيّد.
+هل تفتح مرفق إيميل غير متوقع؟|لا، تأكد من المرسل أولاً.
+ماذا يعني HTTPS؟|الاتصال مشفّر بينك وبين الموقع.
+هل تحفظ كلمات المرور بصورة أو ملاحظة؟|لا، استعمل مدير كلمات مرور.
+هل يجب أن تقفل شاشة هاتفك؟|نعم، برمز قوي لا يقل عن 6 أرقام.
+هل رقم الهاتف الجديد يعني صديقاً؟|لا، تأكد بمكالمة.
+ما الفرق بين التصيّد والفدية؟|التصيّد يسرق بياناتك، والفدية تقفل ملفاتك.
+هل تدخل حساباتك على جهاز غريب؟|تجنّبه، وإن اضطررت فاخرج بعده.
+ما أهم شيء عند فقدان الهاتف؟|غيّر كلمات المرور وأوقف الشريحة.
+هل رسائل الفوز بجوائز حقيقية؟|غالباً احتيال.`.split('\n').map(x=>x.split('|'));
+const d=D[Math.floor(Date.now()/864e5)%D.length];$('dq').textContent=d[0];$('da').textContent=d[1];
+
+$('lkBtn').onclick=async()=>{const v=$('lk').value,o=$('lkOut');if(!v)return;o.textContent='جارٍ الفحص';
+ try{const h=[...new Uint8Array(await crypto.subtle.digest('SHA-1',enc(v)))].map(x=>x.toString(16).padStart(2,'0')).join('').toUpperCase();
+ const r=await fetch('https://api.pwnedpasswords.com/range/'+h.slice(0,5));if(!r.ok)throw 0;
+ const hit=(await r.text()).split('\n').find(l=>l.startsWith(h.slice(5))),n=hit?+hit.split(':')[1]:0;
+ o.textContent=n?'ظهرت في تسريبات '+n+' مرة. غيّرها.':'لم تظهر في التسريبات المعروفة. هذا لا يضمن قوتها.'}catch(e){o.textContent='تعذّر الاتصال، حاول لاحقاً'}};
+function list(id,items,msg){items.forEach(t=>{const l=document.createElement('label'),c=document.createElement('input');c.type='checkbox';l.style.display='block';l.append(c,' '+t);$(id).append(l);
+ c.onchange=()=>$(id+'Out').textContent=msg($(id).querySelectorAll(':checked').length,items.length)})}
+list('audit1',['تحقق بخطوتين','كلمة مرور مختلفة لكل حساب','بريد ورقم استرجاع محدّثان','راجعت الأجهزة المتصلة'],(n,t)=>'أنجزت '+n+' من '+t);
+const APPS={'واتساب':['فعّل التحقق بخطوتين','اجعل ظهور الصورة لجهات الاتصال فقط','راجع الأجهزة المرتبطة','أغلق التحميل التلقائي للوسائط','فعّل قفل التطبيق'],
+'تلغرام':['فعّل التحقق بخطوتين','أخفِ رقم هاتفك','راجع الجلسات النشطة','اجعل المجموعات لمن تعرف فقط','فعّل رمز القفل'],
+'إنستغرام':['فعّل المصادقة الثنائية','اجعل الحساب خاصاً','راجع الأجهزة المسجّلة','اجعل الرسائل لمن تتابع','راجع التطبيقات المرتبطة'],
+'فيسبوك':['فعّل تنبيهات تسجيل الدخول','فعّل المصادقة الثنائية','راجع أين سجلت الدخول','قيّد من يرى منشوراتك','راجع التطبيقات المرتبطة'],
+'تيك توك':['فعّل التحقق بخطوتين','اجعل الحساب خاصاً','قيّد من يراسلك','راجع الأجهزة المسجّلة','أغلق مزامنة جهات الاتصال']};
+$('appSel').replaceChildren(...Object.keys(APPS).map(k=>new Option(k)));
+function app(){$('audit2').replaceChildren();$('audit2Out').textContent='';list('audit2',APPS[$('appSel').value],(n,t)=>'أنجزت '+n+' من '+t)}$('appSel').onchange=app;app();
+const GL=`التصيّد|رسالة أو صفحة مزيفة لسرقة بياناتك.
+الفدية|برنامج يقفل ملفاتك ويطلب مالاً.
+الهندسة الاجتماعية|خداع الشخص للحصول على معلومات أو تنفيذ فعل.
+التحقق بخطوتين|إثبات إضافي بعد كلمة المرور.
+البرمجيات الخبيثة|أي برنامج يؤذي جهازك أو بياناتك.
+الفيروس|برنامج ينسخ نفسه وينتشر بين الملفات.
+حصان طروادة|برنامج يبدو سليماً ويخفي ضرراً.
+برامج التجسس|تراقب نشاطك وتسرق معلوماتك.
+الجدار الناري|يراقب الاتصالات ويمنع المشبوه منها.
+VPN|يشفّر اتصالك ويخفي عنوانك.
+HTTPS|اتصال مشفّر مع الموقع.
+التشفير|تحويل البيانات لشكل لا يقرؤه إلا من يملك المفتاح.
+المفتاح|كلمة أو ملف يفتح التشفير.
+البصمة (Hash)|ناتج ثابت من ملف أو نص للتحقق من عدم تغيّره.
+الثغرة|خطأ في برنامج يمكن استغلاله.
+الاستغلال|طريقة تستفيد من ثغرة.
+القوة الغاشمة|تجربة كلمات مرور كثيرة حتى تنجح واحدة.
+حشو بيانات الدخول|تجربة بيانات مسرّبة على مواقع أخرى.
+الـDDoS|إغراق موقع بالطلبات لإيقافه.
+الشبكة الخفية|مواقع لا تظهر بالمحركات العادية.
+الـBotnet|أجهزة مصابة يتحكم بها مهاجم.
+الانتحال|ادّعاء هوية شخص أو جهة.
+الابتزاز الجنسي|تهديد بنشر صور خاصة مقابل مال أو صور أكثر.
+الـKeylogger|يسجّل ما تكتبه.
+النسخ الاحتياطي|نسخة ثانية من بياناتك للطوارئ.
+المصادقة|التأكد من هوية الشخص.`.split('\n').map(x=>x.split('|'));
+function gl(){const q=$('glIn').value.trim().toLowerCase();$('glList').replaceChildren(...GL.filter(t=>(t[0]+t[1]).toLowerCase().includes(q)).map(t=>{const li=document.createElement('li');li.textContent=t[0]+': '+t[1];return li}))}$('glIn').oninput=gl;gl();
+list('audit3',['تطبيق بسيط يطلب الرسائل SMS','يطلب خدمة إمكانية الوصول','يطلب صلاحية مدير الجهاز','يطلب الكاميرا أو الميكروفون بلا سبب'],n=>n?'صلاحيات مريبة: '+n+'. راجع التطبيق أو احذفه.':'');
+const SC=[
+['رسالة واتساب من رقم غريب: "أنا من الدعم، حسابك مخترق. أرسل الكود الذي وصلك."',['أرسل الكود',0,'الكود يمنحه حسابك. الدعم الحقيقي لا يطلبه.'],['أتجاهل وأحظر',1,'صح. لا تشارك الرموز مع أحد.']],
+['صديقك يكتب: "جوالي ضاع وهذا رقمي الجديد، سلّفني مبلغاً وأعيده غداً."',['أحوّل المبلغ',0,'قد يكون حساباً منتحلاً.'],['أتصل به على رقمه القديم',1,'صح. تأكد بطريقة ثانية قبل أي تحويل.']],
+['رسالة باسم البنك: "تم إيقاف بطاقتك، اضغط الرابط لتفعيلها."',['أضغط الرابط',0,'الرابط قد يقودك لصفحة مزيفة.'],['أفتح تطبيق البنك بنفسي',1,'صح. لا تدخل من روابط الرسائل.']],
+['عرض عمل من المنزل بمبلغ كبير ويطلب رسوم تسجيل مقدماً.',['أدفع الرسوم',0,'طلب مال قبل العمل علامة نصب شائعة.'],['أرفض وأتحقق من الشركة',1,'صح. الجهات الجادة لا تطلب مالاً منك للتوظيف.']],
+['شخص تعرفت عليه حديثاً يطلب صوراً خاصة ويقول: "ثق بي".',['أرسل الصور',0,'قد تُستعمل لابتزازك.'],['أرفض وأوقف الحديث',1,'صح. وإذا بدأ التهديد لا تدفع، وافتح مساعد الابتزاز.']],
+['رسالة: "ربحت سيارة! أرسل صورة هويتك وبطاقتك لاستلامها."',['أرسل بياناتي',0,'تُستعمل البيانات لانتحال شخصيتك.'],['أتجاهل الرسالة',1,'صح. لا تشارك وثائقك مع جهة لا تعرفها.']]];
+let si=0,ss=0;
+function sim(){if(si>=SC.length){$('simText').textContent='نتيجتك: '+ss+' من '+SC.length;const b=document.createElement('button');b.textContent='من جديد';b.onclick=()=>{si=ss=0;sim()};$('simBtns').replaceChildren(b);return}
+ $('simText').textContent=SC[si][0];$('simBtns').replaceChildren(...SC[si].slice(1).map(c=>{const b=document.createElement('button');b.textContent=c[0];
+ b.onclick=()=>{ss+=c[1];const p=document.createElement('p'),n=document.createElement('button');p.textContent=c[2];n.textContent='التالي';n.onclick=()=>{si++;sim()};$('simBtns').replaceChildren(p,n)};return b}))}sim();
+$('hdBtn').onclick=()=>{const t=$('hd').value.replace(/\r?\n[ \t]+/g,' ');if(!t.trim()){$('hdOut').textContent='الصق الترويسة أولاً';return}
+ const o=[],V={pass:'ناجح',fail:'فاشل (مشبوه)',softfail:'فاشل جزئياً',none:'غير موجود',neutral:'محايد'},a=t.match(/^authentication-results:.*$/im),dom=r=>((t.match(r)||[])[1]||'').toLowerCase();
+ ['spf','dkim','dmarc'].forEach(k=>{const m=a&&a[0].match(new RegExp(k+'=(\\w+)','i'));o.push(k.toUpperCase()+': '+(m?V[m[1].toLowerCase()]||m[1]:'غير مذكور'))});
+ const f=dom(/^from:.*@([\w.-]+)/im),r=dom(/^return-path:.*@([\w.-]+)/im);
+ if(f)o.push('نطاق المرسل: '+f);if(r)o.push('نطاق الإرجاع: '+r);
+ if(f&&r&&f!==r)o.push('تنبيه: النطاقان مختلفان. قد يكون عادياً مع القوائم البريدية.');
+ o.push('عدد المحطات (Received): '+(t.match(/^received:/gim)||[]).length);$('hdOut').textContent=o.join('\n')};
+function load(input,c,done){$(input).onchange=()=>{const f=$(input).files[0];if(!f)return;const im=new Image();im.onload=()=>{const k=Math.min(1,2000/Math.max(im.width,im.height)),cv=$(c);cv.width=im.width*k;cv.height=im.height*k;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);URL.revokeObjectURL(im.src);done&&done()};im.src=URL.createObjectURL(f)}}
+function save(btn,c){$(btn).onclick=()=>$(c).toBlob(b=>{if(!b)return;const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='image.png';a.click()})}
+load('blIn','blC');save('blSave','blC');let start;
+const pos=e=>{const c=$('blC'),r=c.getBoundingClientRect();return[(e.clientX-r.left)*c.width/r.width,(e.clientY-r.top)*c.height/r.height]};
+$('blC').onpointerdown=e=>{start=pos(e);$('blC').setPointerCapture(e.pointerId)};
+$('blC').onpointerup=e=>{if(!start)return;const p=pos(e),x=$('blC').getContext('2d');x.fillStyle='#000';x.fillRect(start[0],start[1],p[0]-start[0],p[1]-start[1]);start=null};
+load('wmIn','wmC');save('wmSave','wmC');
+$('wmBtn').onclick=()=>{const c=$('wmC'),x=c.getContext('2d'),t=$('wmText').value;if(!t||!$('wmIn').files[0])return;
+ x.font=Math.max(16,c.width/22)+'px sans-serif';x.fillStyle='rgba(255,0,0,.4)';x.textAlign='center';for(let y=c.height/6;y<c.height;y+=c.height/4)x.fillText(t,c.width/2,y)};
+const qrScripts={};
+function loadQrLibrary(kind){const src=kind==='make'?'https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js':'https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js';
+ if(qrScripts[kind])return qrScripts[kind];qrScripts[kind]=new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=src;s.async=true;s.onload=resolve;s.onerror=()=>{delete qrScripts[kind];reject(new Error('QR library failed'))};document.head.appendChild(s)});return qrScripts[kind]}
+$('qrBtn').onclick=async()=>{try{await loadQrLibrary('make');qrcode.stringToBytes=qrcode.stringToBytesFuncs['UTF-8'];const q=qrcode(0,'M');q.addData($('qrIn').value);q.make();$('qrOut').innerHTML=q.createImgTag(5,16)}catch(e){$('qrOut').textContent='تعذّر الإنشاء. تأكد من الاتصال وقصّر النص.'}};
+$('qrFile').onchange=async()=>{const f=$('qrFile').files[0];if(!f)return;const im=new Image(),url=URL.createObjectURL(f);im.onload=async()=>{try{await loadQrLibrary('read');const c=document.createElement('canvas'),k=Math.min(1,1500/Math.max(im.width,im.height));c.width=im.width*k;c.height=im.height*k;const x=c.getContext('2d');x.drawImage(im,0,0,c.width,c.height);const r=jsQR(x.getImageData(0,0,c.width,c.height).data,c.width,c.height);$('qrText').textContent=r?r.data:'لم أجد رمز QR واضحاً'}catch(e){$('qrText').textContent='تعذّرت القراءة. تأكد من الاتصال.'}finally{URL.revokeObjectURL(url)}};im.onerror=()=>{URL.revokeObjectURL(url);$('qrText').textContent='تعذّرت قراءة الصورة.'};im.src=url};
+</script>
+<script>
+const LD={"أحرف غير لاتينية أو مخفية:":"Non-Latin or hidden characters:","الأدوات الأمنية": "Security Tools", "ابحث عن أداة": "Search for a tool", "بحث": "Search", "مولّد كلمات المرور": "Password generator", "كلمة المرور": "Password", "الطول": "Length", "أحرف كبيرة": "Uppercase letters", "أحرف صغيرة": "Lowercase letters", "أرقام": "Numbers", "رموز": "Symbols", "توليد كلمة جديدة": "Generate new password", "نسخ": "Copy", "فاحص قوة كلمة المرور": "Password strength checker", "كلمة للفحص": "Password to check", "إظهار": "Show", "حرفاً أو أكثر": "characters or more", "أحرف كبيرة وصغيرة": "Upper and lower case letters", "رموز خاصة": "Special symbols", "يعمل داخل المتصفح. تقييم تقريبي، والأفضل تجربة كلمة مشابهة بدل كلمتك الحقيقية.": "Runs in your browser. An approximate rating, so it's best to test a similar password instead of your real one.", "فاحص الروابط المشبوهة": "Suspicious link checker", "الرابط": "Link", "افحص الرابط": "Check link", "يفحص شكل الرابط فقط. عدم وجود ملاحظات لا يعني أنه آمن.": "Checks only the link's shape. No remarks doesn't mean it is safe.", "منظّف روابط التتبع": "Tracking link cleaner", "الرابط الأصلي": "Original link", "نظّف الرابط": "Clean the link", "الرابط النظيف": "Clean link", "مسح بيانات الصور": "Image metadata remover", "اختر صورة": "Choose an image", "يعيد رسم الصورة داخل متصفحك فتخرج نسخة بدون الموقع ومعلومات الجهاز.": "Redraws the image inside your browser, producing a copy without location and device information.", "مساعد حالات الابتزاز": "Extortion help assistant", "ما الذنب ذنبك. اختر ما ينطبق عليك:": "It's not your fault. Choose what applies to you:", "عمري 18 أو أكثر": "I'm 18 or older", "عمري أقل من 18": "I'm under 18", "اختبار التصيّد": "Phishing quiz", "احتيال": "Scam", "طبيعية": "Legitimate", "التالي": "Next", "بصمة الملف (SHA-256)": "File hash (SHA-256)", "اختر ملفاً": "Choose a file", "البصمة": "Hash", "الصق البصمة الأصلية للمقارنة": "Paste the original hash to compare", "البصمة الأصلية": "Original hash", "مولّد عبارات المرور": "Passphrase generator", "العبارة": "Passphrase", "توليد عبارة": "Generate passphrase", "خمس كلمات وهمية عشوائية يمكن نطقها.": "Five random made-up words that can be pronounced.", "محلل رسائل النصب": "Scam message analyzer", "نص الرسالة": "Message text", "الصق الرسالة هنا": "Paste the message here", "حلّل الرسالة": "Analyze message", "يبحث عن عبارات معروفة فقط. عدم وجود علامات لا يعني أن الرسالة آمنة.": "Only looks for known phrases. No signs doesn't mean the message is safe.", "تشفير وفك تشفير النصوص": "Text encryption and decryption", "النص": "Text", "النص، أو النص المشفّر لفكه": "Text, or encrypted text to decrypt", "كلمة السر": "Password", "شفّر": "Encrypt", "فك التشفير": "Decrypt", "النتيجة": "Result", "إذا نسيت كلمة السر لا يمكن استرجاع النص.": "If you forget the password, the text can't be recovered.", "ترميز وفك الترميز": "Encoding and decoding", "فك Base64": "Decode Base64", "فك URL": "Decode URL", "فك Hex": "Decode Hex", "نوع الملف الحقيقي": "Real file type", "ملف": "File", "كاشف الأحرف المخادعة": "Deceptive character detector", "اسم حساب أو دومين": "Account name or domain", "إدخال": "Input", "افحص": "Check", "ماذا يعرف متصفحك عنك": "What your browser knows about you", "حاسبة Subnet": "Subnet calculator", "احسب": "Calculate", "قارئ JWT": "JWT reader", "اقرأ": "Read", "لا يتحقق من التوقيع.": "Does not verify the signature.", "دليل المنافذ": "Port guide", "رقم المنفذ أو اسم الخدمة": "Port number or service name", "محوّل chmod": "chmod converter", "حوّل": "Convert", "سؤال اليوم": "Question of the day", "الجواب": "Answer", "القاموس الأمني": "Security glossary", "ابحث عن مصطلح": "Search for a term", "ضاع موبايلك؟": "Lost your phone?", "حدّد موقعه أو اقفله: Find Hub لأندرويد، أو Find My لآيفون.": "Locate or lock it: Find Hub for Android, or Find My for iPhone.", "اتصل بشركة الاتصالات لإيقاف الشريحة.": "Call your mobile carrier to suspend the SIM card.", "غيّر كلمات مرور الإيميل والحسابات المهمة.": "Change the passwords of your email and important accounts.", "أبلغ البنك والشرطة، ولا تذهب وحدك لاسترجاعه.": "Report to your bank and the police, and don't go alone to recover it.", "فاحص تسريب كلمة المرور": "Password leak checker", "يرسل أول 5 خانات من بصمة الكلمة إلى خدمة Have I Been Pwned، وليس الكلمة نفسها.": "Sends the first 5 characters of the password's hash to Have I Been Pwned, not the password itself.", "فحص أمان حساباتك": "Account security check", "قوائم تأمين التطبيقات": "App security checklists", "التطبيق": "App", "محاكي الاحتيال": "Scam simulator", "محلل ترويسة الإيميل": "Email header analyzer", "الترويسة": "Header", "حلّل": "Analyze", "يعرض ما كُتب في الترويسة ولا يتحقق منه، وقد تكون أسطر منها مزيفة.": "Shows what is written in the header without verifying it; some lines may be forged.", "تمويه الصور": "Image blur", "صورة": "Image", "اسحب فوق الجزء المراد تغطيته بمربع أسود.": "Drag over the part you want to cover with a black box.", "تنزيل": "Download", "علامة مائية": "Watermark", "نص العلامة": "Watermark text", "نسخة لغرض ... بتاريخ ...": "Copy for purpose ... on date ...", "أضف العلامة": "Add watermark", "صلاحيات التطبيقات": "App permissions", "مولّد QR": "QR generator", "النص أو الرابط": "Text or link", "أنشئ": "Create", "قارئ QR من صورة": "QR reader from image", "تم النسخ": "Copied", "انسخ يدوياً": "Copy manually", "اختر نوعاً واحداً على الأقل": "Choose at least one type", "كلمة شائعة جداً": "Very common password", "ضعيفة جداً": "Very weak", "ضعيفة": "Weak", "متوسطة": "Medium", "قوية": "Strong", "قوية جداً": "Very strong", "إخفاء": "Hide", "الرابط غير صالح. الصقه كاملاً.": "Invalid link. Paste it in full.", "الاتصال غير مشفّر (http)": "Connection is not encrypted (http)", "فيه رمز @ يخفي العنوان الحقيقي": "Contains an @ symbol that hides the real address", "عنوان رقمي بدل اسم موقع": "Numeric address instead of a site name", "اسم الموقع فيه أحرف غير لاتينية قد تقلّد موقعاً آخر": "The site name has non-Latin characters that may imitate another site", "رابط مختصر يخفي الوجهة": "Short link that hides the destination", "نطاقات فرعية كثيرة": "Many subdomains", "الموقع الفعلي:": "Actual site:", "تنبيه:": "Warning:", "لا توجد ملاحظات على شكل الرابط": "No remarks on the link's shape", "رابط غير صالح": "Invalid link", "جارٍ المعالجة": "Processing", "تعذّرت معالجة الصورة. جرّب صورة أصغر أو بصيغة JPG.": "Couldn't process the image. Try a smaller image or JPG format.", "تنزيل النسخة النظيفة": "Download the clean copy", "مساعد الابتزاز": "Extortion assistant", "لا تدفع ولا ترسل أي صور أو معلومات إضافية": "Don't pay and don't send any photos or extra information", "صوّر المحادثات والحساب والروابط واحتفظ بها، ولا تحذف شيئاً": "Screenshot the chats, account and links and keep them; don't delete anything", "بعد حفظ الأدلة أبلغ المنصة واحظر الحساب": "After saving the evidence, report to the platform and block the account", "أبلغ الشرطة أو وحدة الجرائم الإلكترونية في بلدك": "Report to the police or your country's cybercrime unit", "أمّن حساباتك: كلمة مرور جديدة وتحقق بخطوتين": "Secure your accounts: a new password and two-step verification", "أخبر الآن شخصاً بالغاً تثق به، فأنت لست مسؤولاً عما يحدث": "Tell a trusted adult now, you are not responsible for what is happening", "خدمة Take It Down تساعد على منع انتشار الصور (takeitdown.ncmec.org)": "The Take It Down service helps stop images from spreading (takeitdown.ncmec.org)", "خدمة StopNCII تساعد على منع انتشار الصور (stopncii.org)": "The StopNCII service helps stop images from spreading (stopncii.org)", "إذا شعرت أنك في خطر أو فكرت بإيذاء نفسك، اتصل بالطوارئ فوراً ولا تبقَ وحدك.": "If you feel you're in danger or think about hurting yourself, call emergency services right away and don't stay alone.", "تواصل مع MAX TECH": "Contact MAX TECH", "مبروك! ربحت هاتفاً. ادفع رسوم الشحن خلال ساعة.": "Congratulations! You won a phone. Pay the shipping fee within an hour.", "جائزة مفاجئة واستعجال وطلب دفع.": "A surprise prize, urgency, and a payment request.", "صديقك: أرسلت لك كوداً بالغلط، ابعته لي بسرعة.": "Your friend: I sent you a code by mistake, send it to me quickly.", "الكود يخص حسابك، ومن يأخذه قد يسرقه.": "The code belongs to your account, and whoever takes it may steal it.", "رمز الدخول 481920. لا تشاركه مع أحد.": "Login code 481920. Don't share it with anyone.", "رسالة معتادة إذا كنت أنت من طلب الرمز. وإن لم تطلبه فلا تشاركه وراجع حسابك.": "A usual message if you were the one who requested the code. If you didn't, don't share it and check your account.", "حسابك سيُحذف اليوم! سجّل الدخول: insta-support-verify.com": "Your account will be deleted today! Log in: insta-support-verify.com", "تهديد ونطاق لا يعود للمنصة.": "A threat and a domain that doesn't belong to the platform.", "صحيح.": "Correct.", "خطأ.": "Wrong.", "نتيجتك:": "Your score:", "من جديد": "Start over", "البصمتان متطابقتان": "The hashes match", "البصمتان مختلفتان": "The hashes are different", "الحد الأقصى 200 ميغابايت": "The maximum is 200 MB", "تعذّر الحساب. افتح الصفحة عبر https.": "Couldn't compute. Open the page over https.", "استعجال": "Urgency", "آخر فرصة": "last chance", "تهديد": "Threat", "طلب مال": "Request for money", "طلب كود أو كلمة سر": "Request for a code or password", "إغراء": "Bait", "رابط": "Link", "الصق الرسالة أولاً": "Paste the message first", "علامة:": "Sign:", "تأكد من المرسل بطريقة أخرى قبل أي خطوة.": "Verify the sender another way before any step.", "لم تظهر علامات معروفة": "No known signs appeared", "اكتب النص وكلمة السر": "Write the text and the password", "تعذّر التشفير. افتح الصفحة عبر https.": "Couldn't encrypt. Open the page over https.", "تعذّر فك التشفير. تأكد من النص وكلمة السر.": "Couldn't decrypt. Check the text and the password.", "إدخال غير صالح": "Invalid input", "صورة PNG": "PNG image", "صورة JPEG": "JPEG image", "أو APK أو مستند Office": "or APK or Office document", "برنامج ويندوز": "Windows program", "برنامج لينكس": "Linux program", "نوع غير معروف": "Unknown type", "هذا ليس فحص فيروسات.": "This is not a virus scan.", "أحرف غير لاتينية أو مخفية:\\n": "Non-Latin or hidden characters:", "لا توجد أحرف غير معتادة": "No unusual characters", "اكتب مثل 192.168.1.10/24": "Write like 192.168.1.10/24", "الشبكة:": "Network:", "البث:": "Broadcast:", "لا يوجد": "none", "القناع:": "Mask:", "الأجهزة المتاحة:": "Usable hosts:", "توكن غير صالح": "Invalid token", "غير مشفّر)": "unencrypted)", "كثير الاستهداف)": "heavily targeted)", "للإرسال": "for sending", "لا تفتحه للإنترنت)": "do not expose to the internet)", "اكتب 3 أرقام من 0 إلى 7": "Enter 3 digits from 0 to 7", "هل يطلب الدعم الحقيقي كلمة مرورك؟": "Does real support ask for your password?", "لا، لا تعطها لأحد.": "No, don't give it to anyone.", "هل القفل بجانب الرابط يعني أن الموقع موثوق؟": "Does the padlock next to the link mean the site is trustworthy?", "لا، يعني فقط أن الاتصال مشفّر.": "No, it only means the connection is encrypted.", "ما أول خطوة عند الشك برسالة؟": "What's the first step when you doubt a message?", "لا تضغط الرابط وتأكد من المرسل بطريقة أخرى.": "Don't click the link, and verify the sender another way.", "هل تستخدم كلمة مرور واحدة لكل حساباتك؟": "Do you use one password for all your accounts?", "لا، تسريب واحد يكشف كل حساباتك.": "No, a single leak exposes all your accounts.", "ما فائدة التحقق بخطوتين؟": "What's the benefit of two-step verification?", "يحمي حسابك حتى لو عرف أحد كلمة المرور.": "It protects your account even if someone learns the password.", "هل الواي فاي العام آمن للبنك؟": "Is public Wi-Fi safe for banking?", "الأفضل استعمال بيانات الجوال.": "It's better to use mobile data.", "ماذا تفعل إذا طلب منك أحد كود SMS؟": "What do you do if someone asks you for an SMS code?", "لا ترسله أبداً.": "Never send it.", "هل ملف APK من موقع غير رسمي آمن؟": "Is an APK file from an unofficial site safe?", "لا، حمّل من المتجر الرسمي فقط.": "No, download only from the official store.", "لماذا نحدّث الهاتف؟": "Why do we update the phone?", "التحديثات تسدّ ثغرات يستغلها المخترقون.": "Updates close gaps that hackers exploit.", "هل يعني": "Does", "الرابط المختصر": "short link", "أنه آمن؟": "mean it's safe?", "لا، يخفي الوجهة الحقيقية.": "No, it hides the real destination.", "هل تدفع للمبتز؟": "Do you pay the blackmailer?", "لا، الدفع يزيد الطلبات. احفظ الأدلة وأبلغ.": "No, paying increases the demands. Keep the evidence and report.", "هل الإيميل الذي يبدو من البنك دائماً من البنك؟": "Is an email that looks like it's from the bank always from the bank?", "لا، يمكن تزوير اسم المرسل.": "No, the sender's name can be forged.", "ما أفضل مكان لحفظ كلمات المرور؟": "What's the best place to store passwords?", "مدير كلمات مرور موثوق.": "A trusted password manager.", "هل تشارك صورة تذكرة السفر أو البطاقة على الإنترنت؟": "Do you share a photo of your boarding pass or card online?", "لا، فيها بيانات تُستغل.": "No, they contain data that can be exploited.", "ماذا تفعل لو ضغطت رابطاً مشبوهاً؟": "What do you do if you clicked a suspicious link?", "لا تدخل بيانات، وغيّر كلمات المرور وأغلق الصفحة.": "Don't enter data, change your passwords, and close the page.", "هل شاحن USB العام آمن؟": "Is a public USB charger safe?", "الأفضل شاحنك أو مأخذ مباشر.": "It's better to use your own charger or a direct outlet.", "هل تقبل طلب صداقة من شخص لا تعرفه؟": "Do you accept a friend request from someone you don't know?", "الأفضل لا، قد يكون حساباً مزيفاً.": "Better not, it might be a fake account.", "هل رسالة": "Should a message saying", "يجب أن تستعجلك؟": "rush you?", "لا، الاستعجال علامة احتيال.": "No, urgency is a sign of fraud.", "هل نسخ البيانات الاحتياطي مهم؟": "Is backing up data important?", "نعم، ينقذك من الفدية وضياع الجهاز.": "Yes, it saves you from ransomware and device loss.", "هل يمكن لتطبيق الكشاف أن يطلب جهات الاتصال؟": "Can a flashlight app ask for your contacts?", "لا يحتاج، ارفض الصلاحية.": "It doesn't need to, deny the permission.", "ما خطر Bluetooth المفتوح دائماً؟": "What's the risk of Bluetooth that's always on?", "قد يسمح باتصالات غير مرغوبة، أغلقه عند عدم الحاجة.": "It may allow unwanted connections; turn it off when not needed.", "ما هو الـVPN؟": "What is a VPN?", "يشفّر اتصالك، لكنه لا يحميك من التصيّد.": "It encrypts your connection, but doesn't protect you from phishing.", "هل تفتح مرفق إيميل غير متوقع؟": "Do you open an unexpected email attachment?", "لا، تأكد من المرسل أولاً.": "No, verify the sender first.", "ماذا يعني HTTPS؟": "What does HTTPS mean?", "الاتصال مشفّر بينك وبين الموقع.": "The connection between you and the site is encrypted.", "هل تحفظ كلمات المرور بصورة أو ملاحظة؟": "Do you keep passwords in a photo or a note?", "لا، استعمل مدير كلمات مرور.": "No, use a password manager.", "هل يجب أن تقفل شاشة هاتفك؟": "Should you lock your phone screen?", "نعم، برمز قوي لا يقل عن 6 أرقام.": "Yes, with a strong code of at least 6 digits.", "هل رقم الهاتف الجديد يعني صديقاً؟": "Does a new phone number mean it's a friend?", "لا، تأكد بمكالمة.": "No, verify with a call.", "ما الفرق بين التصيّد والفدية؟": "What's the difference between phishing and ransomware?", "التصيّد يسرق بياناتك، والفدية تقفل ملفاتك.": "Phishing steals your data, and ransomware locks your files.", "هل تدخل حساباتك على جهاز غريب؟": "Do you log in to your accounts on a stranger's device?", "تجنّبه، وإن اضطررت فاخرج بعده.": "Avoid it, and if you must, log out afterwards.", "ما أهم شيء عند فقدان الهاتف؟": "What's the most important thing when losing your phone?", "غيّر كلمات المرور وأوقف الشريحة.": "Change your passwords and suspend the SIM.", "هل رسائل الفوز بجوائز حقيقية؟": "Are prize-winning messages real?", "غالباً احتيال.": "Usually a scam.", "جارٍ الفحص": "Checking", "ظهرت في تسريبات": "Appeared in leaks", "مرة. غيّرها.": "times. Change it.", "لم تظهر في التسريبات المعروفة. هذا لا يضمن قوتها.": "Didn't appear in known leaks. That doesn't guarantee its strength.", "تعذّر الاتصال، حاول لاحقاً": "Couldn't connect, try later", "تحقق بخطوتين": "Two-step verification", "كلمة مرور مختلفة لكل حساب": "A different password for each account", "بريد ورقم استرجاع محدّثان": "Updated recovery email and phone", "راجعت الأجهزة المتصلة": "I reviewed connected devices", "أنجزت": "Done", "واتساب": "WhatsApp", "فعّل التحقق بخطوتين": "Enable two-step verification", "اجعل ظهور الصورة لجهات الاتصال فقط": "Show profile photo to contacts only", "راجع الأجهزة المرتبطة": "Review linked devices", "أغلق التحميل التلقائي للوسائط": "Turn off automatic media download", "فعّل قفل التطبيق": "Enable app lock", "تلغرام": "Telegram", "أخفِ رقم هاتفك": "Hide your phone number", "راجع الجلسات النشطة": "Review active sessions", "اجعل المجموعات لمن تعرف فقط": "Allow groups only from people you know", "فعّل رمز القفل": "Enable the passcode lock", "إنستغرام": "Instagram", "فعّل المصادقة الثنائية": "Enable two-factor authentication", "اجعل الحساب خاصاً": "Make the account private", "راجع الأجهزة المسجّلة": "Review registered devices", "اجعل الرسائل لمن تتابع": "Allow messages only from people you follow", "راجع التطبيقات المرتبطة": "Review linked apps", "فيسبوك": "Facebook", "فعّل تنبيهات تسجيل الدخول": "Enable login alerts", "راجع أين سجلت الدخول": "Review where you're logged in", "قيّد من يرى منشوراتك": "Limit who sees your posts", "تيك توك": "TikTok", "قيّد من يراسلك": "Limit who can message you", "أغلق مزامنة جهات الاتصال": "Turn off contact syncing", "التصيّد": "Phishing", "رسالة أو صفحة مزيفة لسرقة بياناتك.": "A fake message or page to steal your data.", "الفدية": "Ransomware", "برنامج يقفل ملفاتك ويطلب مالاً.": "A program that locks your files and demands money.", "الهندسة الاجتماعية": "Social engineering", "خداع الشخص للحصول على معلومات أو تنفيذ فعل.": "Tricking a person into giving information or taking an action.", "التحقق بخطوتين": "Two-step verification", "إثبات إضافي بعد كلمة المرور.": "An extra proof after the password.", "البرمجيات الخبيثة": "Malware", "أي برنامج يؤذي جهازك أو بياناتك.": "Any program that harms your device or data.", "الفيروس": "Virus", "برنامج ينسخ نفسه وينتشر بين الملفات.": "A program that copies itself and spreads between files.", "حصان طروادة": "Trojan horse", "برنامج يبدو سليماً ويخفي ضرراً.": "A program that looks harmless and hides damage.", "برامج التجسس": "Spyware", "تراقب نشاطك وتسرق معلوماتك.": "Monitors your activity and steals your information.", "الجدار الناري": "Firewall", "يراقب الاتصالات ويمنع المشبوه منها.": "Monitors connections and blocks suspicious ones.", "يشفّر اتصالك ويخفي عنوانك.": "Encrypts your connection and hides your address.", "اتصال مشفّر مع الموقع.": "An encrypted connection with the site.", "التشفير": "Encryption", "تحويل البيانات لشكل لا يقرؤه إلا من يملك المفتاح.": "Converting data into a form only the key holder can read.", "المفتاح": "Key", "كلمة أو ملف يفتح التشفير.": "A word or file that unlocks encryption.", "البصمة (Hash)": "Hash", "ناتج ثابت من ملف أو نص للتحقق من عدم تغيّره.": "A fixed output from a file or text to verify it hasn't changed.", "الثغرة": "Vulnerability", "خطأ في برنامج يمكن استغلاله.": "A flaw in a program that can be exploited.", "الاستغلال": "Exploit", "طريقة تستفيد من ثغرة.": "A method that takes advantage of a vulnerability.", "القوة الغاشمة": "Brute force", "تجربة كلمات مرور كثيرة حتى تنجح واحدة.": "Trying many passwords until one works.", "حشو بيانات الدخول": "Credential stuffing", "تجربة بيانات مسرّبة على مواقع أخرى.": "Trying leaked credentials on other sites.", "الـDDoS": "DDoS", "إغراق موقع بالطلبات لإيقافه.": "Flooding a site with requests to take it down.", "الشبكة الخفية": "Dark web", "مواقع لا تظهر بالمحركات العادية.": "Sites that don't appear in ordinary search engines.", "الـBotnet": "Botnet", "أجهزة مصابة يتحكم بها مهاجم.": "Infected devices controlled by an attacker.", "الانتحال": "Impersonation", "ادّعاء هوية شخص أو جهة.": "Claiming the identity of a person or organization.", "الابتزاز الجنسي": "Sextortion", "تهديد بنشر صور خاصة مقابل مال أو صور أكثر.": "Threatening to publish private images for money or more images.", "الـKeylogger": "Keylogger", "يسجّل ما تكتبه.": "Records what you type.", "النسخ الاحتياطي": "Backup", "نسخة ثانية من بياناتك للطوارئ.": "A second copy of your data for emergencies.", "المصادقة": "Authentication", "التأكد من هوية الشخص.": "Verifying a person's identity.", "تطبيق بسيط يطلب الرسائل SMS": "A simple app asks for SMS messages", "يطلب خدمة إمكانية الوصول": "Asks for accessibility service", "يطلب صلاحية مدير الجهاز": "Asks for device admin permission", "يطلب الكاميرا أو الميكروفون بلا سبب": "Asks for the camera or microphone for no reason", "صلاحيات مريبة:": "Suspicious permissions:", "راجع التطبيق أو احذفه.": "Review the app or remove it.", "رسالة واتساب من رقم غريب:": "WhatsApp message from an unknown number:", "أنا من الدعم، حسابك مخترق. أرسل الكود الذي وصلك.": "I'm from support, your account is hacked. Send the code you received.", "أرسل الكود": "Send the code", "الكود يمنحه حسابك. الدعم الحقيقي لا يطلبه.": "The code gives them your account. Real support doesn't ask for it.", "أتجاهل وأحظر": "Ignore and block", "صح. لا تشارك الرموز مع أحد.": "Right. Don't share codes with anyone.", "صديقك يكتب:": "Your friend writes:", "جوالي ضاع وهذا رقمي الجديد، سلّفني مبلغاً وأعيده غداً.": "My phone got lost and this is my new number, lend me some money and I'll return it tomorrow.", "أحوّل المبلغ": "Transfer the amount", "قد يكون حساباً منتحلاً.": "It may be an impersonated account.", "أتصل به على رقمه القديم": "Call them on their old number", "صح. تأكد بطريقة ثانية قبل أي تحويل.": "Right. Verify another way before any transfer.", "رسالة باسم البنك:": "A message in the bank's name:", "تم إيقاف بطاقتك، اضغط الرابط لتفعيلها.": "Your card has been suspended, click the link to activate it.", "أضغط الرابط": "Click the link", "الرابط قد يقودك لصفحة مزيفة.": "The link may lead you to a fake page.", "أفتح تطبيق البنك بنفسي": "Open the bank's app myself", "صح. لا تدخل من روابط الرسائل.": "Right. Don't enter from links in messages.", "عرض عمل من المنزل بمبلغ كبير ويطلب رسوم تسجيل مقدماً.": "A work-from-home offer with a big salary that asks for a registration fee upfront.", "أدفع الرسوم": "Pay the fee", "طلب مال قبل العمل علامة نصب شائعة.": "Asking for money before work is a common scam sign.", "أرفض وأتحقق من الشركة": "Decline and verify the company", "صح. الجهات الجادة لا تطلب مالاً منك للتوظيف.": "Right. Serious employers don't ask you for money to hire you.", "شخص تعرفت عليه حديثاً يطلب صوراً خاصة ويقول:": "Someone you met recently asks for private photos and says:", "أرسل الصور": "Send the photos", "قد تُستعمل لابتزازك.": "They may be used to blackmail you.", "أرفض وأوقف الحديث": "Decline and end the conversation", "صح. وإذا بدأ التهديد لا تدفع، وافتح مساعد الابتزاز.": "Right. And if threats begin, don't pay, and open the extortion assistant.", "رسالة:": "A message:", "ربحت سيارة! أرسل صورة هويتك وبطاقتك لاستلامها.": "You won a car! Send a photo of your ID and your card to receive it.", "أرسل بياناتي": "Send my data", "تُستعمل البيانات لانتحال شخصيتك.": "The data is used to impersonate you.", "أتجاهل الرسالة": "Ignore the message", "صح. لا تشارك وثائقك مع جهة لا تعرفها.": "Right. Don't share your documents with a party you don't know.", "الصق الترويسة أولاً": "Paste the header first", "ناجح": "Passed", "فاشل (مشبوه)": "Failed (suspicious)", "فاشل جزئياً": "Soft fail", "غير موجود": "Not present", "محايد": "Neutral", "غير مذكور": "Not mentioned", "نطاق المرسل:": "Sender domain:", "نطاق الإرجاع:": "Return domain:", "تنبيه: النطاقان مختلفان. قد يكون عادياً مع القوائم البريدية.": "Warning: the domains differ. It may be normal with mailing lists.", "عدد المحطات (Received):": "Number of hops (Received):", "تعذّر الإنشاء. تأكد من الاتصال وقصّر النص.": "Couldn't create it. Check your connection and shorten the text.", "لم أجد رمز QR واضحاً": "Couldn't find a clear QR code", "تعذّرت القراءة. تأكد من الاتصال.": "Couldn't read it. Check your connection.", "الرئيسية": "Home", "الحسابات": "Accounts", "الاحتيال والابتزاز": "Fraud & extortion", "الخصوصية": "Privacy", "الملفات والتشفير": "Files & encryption", "للتقنيين": "For techies", "تعلّم": "Learn", "تبديل اللغة": "Toggle language", "تبديل الوضع الفاتح / الداكن": "Toggle light / dark", "587 SMTP للإرسال": "587 SMTP (submission)", "8080 HTTP بديل": "8080 HTTP (alternate)", "8443 HTTPS بديل": "8443 HTTPS (alternate)", "العودة للرئيسية": "Back to home"};
+const AR=/[\u0600-\u06FF]/,KEYS=Object.keys(LD).filter(k=>k.length>=6).sort((a,b)=>b.length-a.length);
+let LANG='ar';const T=s=>LANG==='en'?tr(s):s;
+function tr1(s){if(LD[s]!==undefined)return LD[s];
+ const m=s.match(/^([^:]{1,40}): (.*)$/);
+ if(m){const l=LD[m[1]]!==undefined?LD[m[1]]:LD[m[1]+':']!==undefined?LD[m[1]+':'].replace(/:$/,''):!AR.test(m[1])?m[1]:null;if(l!==null)return l+': '+tr1(m[2])}
+ if(!AR.test(s))return s;
+ let o=s.replace(/(\d+) من (\d+)/g,'$1 of $2').replace(/^صحيح\. /,'Correct. ').replace(/^خطأ\. /,'Wrong. ').replace(/^أنجزت /,'Done ').replace('"ثق بي"','"trust me"');
+ for(const k of KEYS)if(o.includes(k))o=o.split(k).join(LD[k]);return o}
+function tr(x){const core=x.trim();if(!core||!AR.test(core))return x;
+ return x.replace(core,()=>core.split('\n').map(l=>{const t=l.trim();return t?l.replace(t,()=>tr1(t)):l}).join('\n'))}
+const rec=new WeakMap();
+function proc(n){if(LANG!=='en'||n.nodeType!==3||!n.parentNode||/^(SCRIPT|STYLE|TEXTAREA)$/.test(n.parentNode.nodeName))return;
+ const r=rec.get(n);if(r&&n.data===r.last)return;const t=tr(n.data);if(t!==n.data){rec.set(n,{orig:n.data,last:t});n.data=t}else rec.delete(n)}
+function walk(root,fn){const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),a=[];let n;while(n=w.nextNode())a.push(n);a.forEach(fn)}
+const obs=new MutationObserver(ms=>{obs.disconnect();try{ms.forEach(m=>{if(m.type==='characterData')proc(m.target);else m.addedNodes.forEach(n=>n.nodeType===3?proc(n):n.nodeType===1&&walk(n,proc))})}finally{attach()}});
+function attach(){obs.observe(document.body,{childList:true,subtree:true,characterData:true})}
+function attrs(en){document.querySelectorAll('[placeholder],[aria-label],[title]').forEach(e=>['placeholder','aria-label','title'].forEach(a=>{if(!e.hasAttribute(a))return;const k='data-o-'+a;
+ if(en){if(!e.hasAttribute(k))e.setAttribute(k,e.getAttribute(a));e.setAttribute(a,tr(e.getAttribute(k)))}else if(e.hasAttribute(k))e.setAttribute(a,e.getAttribute(k))}))}
+function setLang(l){obs.disconnect();LANG=l;const h=document.documentElement;h.lang=l;h.dir=l==='ar'?'rtl':'ltr';
+ $('langToggleLabel').textContent=l==='en'?'عربي':'EN';document.title=l==='en'?'Security Tools | MAX TECH':'الأدوات الأمنية | MAX TECH';
+ try{localStorage.setItem('maxtech_lang',l)}catch(e){}
+ if(l==='en'){walk(document.body,proc);attrs(true);attach()}else{walk(document.body,n=>{const r=rec.get(n);if(r&&n.data===r.last)n.data=r.orig});attrs(false)}}
+$('langToggleBtn').onclick=()=>setLang(LANG==='en'?'ar':'en');
+(()=>{let s=null;try{s=localStorage.getItem('maxtech_lang')}catch(e){}const q=new URLSearchParams(location.search).get('lang');if(q==='en'||q==='ar')s=q;if(s==='en')setLang('en')})();
+</script>
+<script>
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}), { once: true });
+  }
+</script>
+<script>
+(function(){var m={gen:'fa-key',strength:'fa-gauge-high',link:'fa-link'},c=['fa-shield-halved','fa-user-secret','fa-screwdriver-wrench','fa-magnifying-glass','fa-book','fa-mobile-screen'],t=[];
+document.querySelectorAll('details[data-tab]').forEach(function(d){if(t.indexOf(d.dataset.tab)<0)t.push(d.dataset.tab);var i=document.createElement('i');i.className='fa-solid '+(m[d.id]||c[t.indexOf(d.dataset.tab)%c.length]);i.setAttribute('aria-hidden','true');d.querySelector('summary').prepend(i)})})();
+</script>
+<script>
+document.querySelectorAll('details[data-tab]').forEach(function(d,_,all){d.addEventListener('toggle',function(){if(!d.open)return;all.forEach(function(o){if(o!==d)o.open=false});d.scrollIntoView({block:'nearest'})})});
+</script>
+<script>
+(function(){var c=['fa-shield-halved','fa-user-secret','fa-screwdriver-wrench','fa-magnifying-glass','fa-book','fa-mobile-screen'];
+document.querySelectorAll('#tabs button').forEach(function(b,k){var i=document.createElement('i');i.className='fa-solid '+c[k%c.length];i.setAttribute('aria-hidden','true');var n=document.createElement('small');n.textContent=Array.from(document.querySelectorAll('details[data-tab]')).filter(function(d){return d.dataset.tab===b.dataset.n}).length;b.prepend(i);b.append(n)})})();
+</script>
+<script>
+(function(){var r='#fb7185',g='#34d399',b='#38bdf8',p='#c084fc',a='#fbbf24';
+var m={gen:['key',g],strength:['gauge-high',b],link:['link',a],clean:['broom',g],exif:['image',p],sextortion:['shield-virus',r],quiz:['fish',a],hash:['fingerprint',p],phrase:['comment-dots',g],scamtext:['envelope-open-text',r],encrypt:['lock',g],codec:['code',b],filetype:['file-circle-question',a],chars:['spell-check',r],browser:['globe',b],subnet:['network-wired',p],jwt:['id-badge',a],ports:['plug',b],chmod:['terminal',g],daily:['circle-question',a],glossary:['book',p],lost:['mobile-screen',r],pwned:['user-secret',r],audit:['user-shield',g],apps:['list-check',b],sim:['masks-theater',a],headers:['at',b],blur:['eye-slash',p],mark:['stamp',g],perms:['sliders',a],qrmake:['qrcode',b],qrread:['camera',p]};
+document.querySelectorAll('details[data-tab]').forEach(function(d){var i=d.querySelector('summary>i'),x=m[d.id];if(i&&x){i.className='fa-solid fa-'+x[0];i.style.setProperty('--c',x[1])}})})();
+</script>
+</body>
+</html>
