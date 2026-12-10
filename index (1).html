@@ -1,0 +1,2403 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAX TECH | خدمات تقنية ورقمية وبرمجة وأمن سيبراني</title>
+  <meta name="description" content="MAX TECH يقدم خدمات الأمن السيبراني واختبار الاختراق، برمجة المواقع والتطبيقات والأدوات، استعادة الحسابات، والحلول الرقمية والتقنية.">
+  <meta property="og:title" content="MAX TECH | خدمات تقنية ورقمية وبرمجة وأمن سيبراني">
+  <meta property="og:description" content="أمن سيبراني وبرمجة مواقع وتطبيقات وأدوات، استعادة حسابات، وحلول رقمية وتقنية.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://xx7xx-exe.github.io/maxtech/">
+  <meta property="og:site_name" content="MAX TECH">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:image" content="https://xx7xx-exe.github.io/maxtech/og-image.png?v=2">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MAX TECH - حسام المقدم خبير أمن سيبراني وحلول تقنية">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MAX TECH | خدمات تقنية ورقمية وبرمجة وأمن سيبراني">
+  <meta name="twitter:description" content="أمن سيبراني وبرمجة مواقع وتطبيقات وأدوات، استعادة حسابات، وحلول رقمية وتقنية.">
+  <meta name="twitter:image" content="https://xx7xx-exe.github.io/maxtech/og-image.png?v=2">
+  <link rel="canonical" href="https://xx7xx-exe.github.io/maxtech/">
+  
+  <script>
+    try { if (localStorage.getItem("theme") === "light") { document.documentElement.classList.remove("dark"); document.documentElement.classList.add("light"); } } catch (e) {}
+  </script>
+
+  <link rel="icon" type="image/x-icon" href="favicon.ico?v=4" sizes="any">
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=4">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=4">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=4">
+  <link rel="manifest" href="manifest.json?v=2">
+  <meta name="theme-color" content="#060913">
+  <meta name="color-scheme" content="dark light">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Cairo, IBM Plex Sans Arabic, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"IBM Plex Sans Arabic"', '"Cairo"', 'sans-serif'],
+            display: ['"Cairo"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            cyber: {
+              bg: '#060913',
+              card: '#0c1222',
+              border: '#1a253c',
+              green: '#00ff9d',
+              cyan: '#38bdf8',
+              purple: '#a855f7',
+              danger: '#ff3b5c'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --cyber-green: #00ff9d;
+      --cyber-cyan: #38bdf8;
+      --cyber-bg: #060913;
+    }
+
+    body {
+      background-color: var(--cyber-bg);
+      color: #e2e8f0;
+      overflow-x: hidden;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #060913;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1e293b;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #00ff9d;
+    }
+
+    /* Subtle Matrix / Grid Background */
+    .cyber-grid {
+      background-size: 40px 40px;
+      background-image: 
+        linear-gradient(to right, rgba(0, 255, 157, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(56, 189, 248, 0.03) 1px, transparent 1px);
+    }
+
+    /* Glowing Effects */
+    .glow-green {
+      box-shadow: 0 0 25px rgba(0, 255, 157, 0.15);
+    }
+    .glow-green-hover:hover {
+      box-shadow: 0 0 30px rgba(0, 255, 157, 0.25);
+      border-color: rgba(0, 255, 157, 0.5);
+    }
+    .text-glow {
+      text-shadow: 0 0 18px rgba(0, 255, 157, 0.45);
+    }
+
+    /* Blinking Cursor */
+    .cursor-blink {
+      display: inline-block;
+      width: 8px;
+      height: 1.1em;
+      background-color: #00ff9d;
+      vertical-align: middle;
+      animation: blink 1s step-end infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    /* Scanner line animation on profile picture */
+    .scan-line {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #00ff9d, transparent);
+      animation: scan 3.5s linear infinite;
+      pointer-events: none;
+    }
+
+    @keyframes scan {
+      0% { top: 0%; opacity: 0; }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.9; }
+      100% { top: 100%; opacity: 0; }
+    }
+
+    /* Glass Card */
+    .glass-panel {
+      background: rgba(12, 18, 34, 0.78);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+
+    /* ===== Light Theme ===== */
+    html.light { color-scheme: light; }
+    html.light body { background-color: #f1f5f9; color: #1e293b; }
+    html.light .cyber-grid { background-image: linear-gradient(to right, rgba(15,23,42,0.045) 1px, transparent 1px), linear-gradient(to bottom, rgba(15,23,42,0.045) 1px, transparent 1px); }
+    html.light ::-webkit-scrollbar-track { background: #e2e8f0; }
+    html.light ::-webkit-scrollbar-thumb { background: #94a3b8; }
+    html.light ::-webkit-scrollbar-thumb:hover { background: #059669; }
+    html.light .glass-panel { background: rgba(255,255,255,0.82); border: 1px solid rgba(15,23,42,0.10); box-shadow: 0 1px 3px rgba(15,23,42,0.06); }
+    html.light .glow-green { box-shadow: 0 4px 24px rgba(5,150,105,0.12); }
+    html.light .glow-green-hover:hover { box-shadow: 0 6px 26px rgba(5,150,105,0.18); border-color: rgba(5,150,105,0.5); }
+    html.light .text-glow { text-shadow: none; }
+    html.light #matrixCanvas { opacity: 0.5; filter: brightness(0.5) saturate(1.6); }
+    html.light #cursorGlow { opacity: 0.12; }
+    html.light .cursor-blink { background-color: #059669; }
+    html.light .text-white { color: #0f172a; }
+    html.light .text-slate-100 { color: #0f172a; }
+    html.light .text-slate-200 { color: #1e293b; }
+    html.light .text-slate-300 { color: #334155; }
+    html.light .text-slate-400 { color: #475569; }
+    html.light .text-slate-500 { color: #64748b; }
+    html.light .text-slate-600 { color: #64748b; }
+    html.light .text-cyber-green { color: #047857; }
+    html.light .text-cyber-cyan { color: #0369a1; }
+    html.light .text-emerald-400 { color: #047857; }
+    html.light .text-rose-400 { color: #e11d48; }
+    html.light .text-rose-300 { color: #e11d48; }
+    html.light .text-amber-400 { color: #b45309; }
+    html.light .text-purple-400 { color: #7e22ce; }
+    html.light .text-blue-400 { color: #2563eb; }
+    html.light .text-blue-300 { color: #2563eb; }
+    html.light .text-pink-400 { color: #db2777; }
+    html.light .text-sky-400 { color: #0369a1; }
+    html.light .text-sky-300 { color: #0369a1; }
+    html.light .text-red-400 { color: #dc2626; }
+    html.light .text-orange-400 { color: #c2410c; }
+    html.light .text-orange-300 { color: #c2410c; }
+    html.light .text-cyan-400 { color: #0e7490; }
+    html.light .text-cyan-300 { color: #0e7490; }
+    html.light .bg-slate-900 { background-color: #eef2f7; }
+    html.light .bg-slate-800 { background-color: #e2e8f0; }
+    html.light .bg-slate-900\/95 { background-color: rgba(238,242,247,.95); }
+    html.light .bg-slate-900\/90 { background-color: rgba(238,242,247,.9); }
+    html.light .bg-slate-900\/80 { background-color: rgba(238,242,247,.9); }
+    html.light .bg-slate-900\/50 { background-color: rgba(238,242,247,.7); }
+    html.light .bg-slate-800\/90 { background-color: rgba(226,232,240,.95); }
+    html.light .bg-slate-800\/80 { background-color: rgba(226,232,240,.9); }
+    html.light .bg-slate-700\/30 { background-color: rgba(100,116,139,.12); }
+    html.light .bg-slate-950\/90 { background-color: rgba(255,255,255,.92); }
+    html.light .bg-slate-950\/75 { background-color: rgba(255,255,255,.85); }
+    html.light .bg-slate-950\/70 { background-color: rgba(248,250,252,.85); }
+    html.light .bg-cyber-card\/95 { background-color: rgba(255,255,255,.97); }
+    html.light .border-slate-700 { border-color: #cbd5e1; }
+    html.light .border-slate-800 { border-color: #e2e8f0; }
+    html.light .border-slate-700\/90 { border-color: rgba(203,213,225,.95); }
+    html.light .border-slate-700\/80 { border-color: rgba(203,213,225,.9); }
+    html.light .border-slate-800\/90 { border-color: rgba(226,232,240,.95); }
+    html.light .border-slate-800\/80 { border-color: rgba(226,232,240,.9); }
+    html.light .hover\:bg-slate-800\/60:hover { background-color: rgba(226,232,240,.85); }
+    html.light .hover\:bg-slate-700:hover, html.light .group:hover .group-hover\:bg-slate-700 { background-color: #cbd5e1; }
+    html.light .hover\:text-cyber-green:hover { color: #047857; }
+    html.light .hover\:text-cyber-bg:hover { color: #060913; }
+    html.light .hover\:text-white:hover { color: #0f172a; }
+    html.light .hover\:text-rose-400:hover { color: #e11d48; }
+    html.light .group:hover .group-hover\:text-white { color: #ffffff; }
+    html.light .group:hover .group-hover\:text-cyber-bg { color: #060913; }
+    html.light .group:hover .group-hover\:text-slate-950 { color: #020617; }
+    html.light .hover\:bg-cyber-green:hover, html.light .group:hover .group-hover\:bg-cyber-green { background-color: #00ff9d; }
+    html.light .hover\:bg-cyber-green:hover.text-cyber-green { color: #060913; }
+    /* keep-dark areas */
+    html.light .keep-dark { color-scheme: dark; }
+    html.light .keep-dark .text-white, html.light .keep-dark.text-white { color: #ffffff; }
+    html.light .keep-dark .text-slate-100, html.light .keep-dark.text-slate-100 { color: #f1f5f9; }
+    html.light .keep-dark .text-slate-200, html.light .keep-dark.text-slate-200 { color: #e2e8f0; }
+    html.light .keep-dark .text-slate-300, html.light .keep-dark.text-slate-300 { color: #cbd5e1; }
+    html.light .keep-dark .text-slate-400, html.light .keep-dark.text-slate-400 { color: #94a3b8; }
+    html.light .keep-dark .text-slate-500, html.light .keep-dark.text-slate-500 { color: #64748b; }
+    html.light .keep-dark .text-slate-600, html.light .keep-dark.text-slate-600 { color: #475569; }
+    html.light .keep-dark .text-cyber-green, html.light .keep-dark.text-cyber-green { color: #00ff9d; }
+    html.light .keep-dark .text-cyber-cyan, html.light .keep-dark.text-cyber-cyan { color: #38bdf8; }
+    html.light .keep-dark .text-emerald-400, html.light .keep-dark.text-emerald-400 { color: #34d399; }
+    html.light .keep-dark .text-rose-400, html.light .keep-dark.text-rose-400 { color: #fb7185; }
+    html.light .keep-dark .text-rose-300, html.light .keep-dark.text-rose-300 { color: #fda4af; }
+    html.light .keep-dark .text-amber-400, html.light .keep-dark.text-amber-400 { color: #fbbf24; }
+    html.light .keep-dark .text-purple-400, html.light .keep-dark.text-purple-400 { color: #c084fc; }
+    html.light .keep-dark .text-blue-400, html.light .keep-dark.text-blue-400 { color: #60a5fa; }
+    html.light .keep-dark .text-blue-300, html.light .keep-dark.text-blue-300 { color: #93c5fd; }
+    html.light .keep-dark .text-pink-400, html.light .keep-dark.text-pink-400 { color: #f472b6; }
+    html.light .keep-dark .text-sky-400, html.light .keep-dark.text-sky-400 { color: #38bdf8; }
+    html.light .keep-dark .text-sky-300, html.light .keep-dark.text-sky-300 { color: #7dd3fc; }
+    html.light .keep-dark .text-red-400, html.light .keep-dark.text-red-400 { color: #f87171; }
+    html.light .keep-dark .text-orange-400, html.light .keep-dark.text-orange-400 { color: #fb923c; }
+    html.light .keep-dark .text-orange-300, html.light .keep-dark.text-orange-300 { color: #fdba74; }
+    html.light .keep-dark .text-cyan-400, html.light .keep-dark.text-cyan-400 { color: #22d3ee; }
+    html.light .keep-dark .text-cyan-300, html.light .keep-dark.text-cyan-300 { color: #67e8f9; }
+    html.light .keep-dark .bg-slate-900, html.light .keep-dark.bg-slate-900 { background-color: #0f172a; }
+    html.light .keep-dark .bg-slate-800, html.light .keep-dark.bg-slate-800 { background-color: #1e293b; }
+    html.light .keep-dark .bg-slate-900\/95, html.light .keep-dark.bg-slate-900\/95 { background-color: rgba(15,23,42,.95); }
+    html.light .keep-dark .bg-slate-900\/90, html.light .keep-dark.bg-slate-900\/90 { background-color: rgba(15,23,42,.9); }
+    html.light .keep-dark .bg-slate-900\/80, html.light .keep-dark.bg-slate-900\/80 { background-color: rgba(15,23,42,.8); }
+    html.light .keep-dark .bg-slate-900\/50, html.light .keep-dark.bg-slate-900\/50 { background-color: rgba(15,23,42,.5); }
+    html.light .keep-dark .bg-slate-800\/90, html.light .keep-dark.bg-slate-800\/90 { background-color: rgba(30,41,59,.9); }
+    html.light .keep-dark .bg-slate-800\/80, html.light .keep-dark.bg-slate-800\/80 { background-color: rgba(30,41,59,.8); }
+    html.light .keep-dark .bg-slate-700\/30, html.light .keep-dark.bg-slate-700\/30 { background-color: rgba(51,65,85,.3); }
+    html.light .keep-dark .bg-slate-950\/90, html.light .keep-dark.bg-slate-950\/90 { background-color: rgba(2,6,23,.9); }
+    html.light .keep-dark .bg-slate-950\/75, html.light .keep-dark.bg-slate-950\/75 { background-color: rgba(2,6,23,.75); }
+    html.light .keep-dark .bg-slate-950\/70, html.light .keep-dark.bg-slate-950\/70 { background-color: rgba(2,6,23,.7); }
+    html.light .keep-dark .bg-cyber-card\/95, html.light .keep-dark.bg-cyber-card\/95 { background-color: rgba(12,18,34,.95); }
+    html.light .keep-dark .border-slate-700, html.light .keep-dark.border-slate-700 { border-color: #334155; }
+    html.light .keep-dark .border-slate-800, html.light .keep-dark.border-slate-800 { border-color: #1e293b; }
+    html.light .keep-dark .border-slate-700\/90, html.light .keep-dark.border-slate-700\/90 { border-color: rgba(51,65,85,.9); }
+    html.light .keep-dark .border-slate-700\/80, html.light .keep-dark.border-slate-700\/80 { border-color: rgba(51,65,85,.8); }
+    html.light .keep-dark .border-slate-800\/90, html.light .keep-dark.border-slate-800\/90 { border-color: rgba(30,41,59,.9); }
+    html.light .keep-dark .border-slate-800\/80, html.light .keep-dark.border-slate-800\/80 { border-color: rgba(30,41,59,.8); }
+    html.light .keep-dark .hover\:text-cyber-green:hover { color: #00ff9d; }
+    html.light .keep-dark .hover\:text-white:hover { color: #ffffff; }
+    html.light .keep-dark .glass-panel { background: rgba(12,18,34,0.78); border: 1px solid rgba(255,255,255,0.07); }
+
+    /* ===== Extra features ===== */
+    html.js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
+    html.js .reveal.in { opacity: 1; transform: none; }
+        @keyframes faqIn { from { opacity: 0; transform: translateY(10px) scale(.97); } to { opacity: 1; transform: none; } }
+    #faqModal.flex .faq-box { animation: faqIn .22s ease-out; }
+    @media (prefers-reduced-motion: reduce) { #faqModal.flex .faq-box { animation: none; } }
+    #faq .faq-card:focus-visible { outline: 2px solid #00ff9d; outline-offset: 2px; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq[open] summary i { transform: rotate(180deg); }
+    .faq[open] { border-color: rgba(0,255,157,.35); }
+    html.light .pw-seg { background-color: #cbd5e1; }
+  </style>
+<style id="light-pro">
+/* ===== Light theme refresh (affects light mode only) ===== */
+html.light body{background-color:#f4f7fb;color:#0f172a}
+html.light .cyber-grid{background-image:linear-gradient(to right,rgba(4,120,87,.055) 1px,transparent 1px),linear-gradient(to bottom,rgba(3,105,161,.045) 1px,transparent 1px),radial-gradient(900px 520px at 88% -8%,rgba(4,120,87,.09),transparent 62%),radial-gradient(760px 460px at 0% 22%,rgba(3,105,161,.07),transparent 60%);background-size:40px 40px,40px 40px,auto,auto;background-attachment:scroll,scroll,fixed,fixed}
+html.light #matrixCanvas{opacity:.4;filter:brightness(.55) saturate(1.5)}
+html.light ::selection{background:rgba(4,120,87,.22)!important;color:#0f172a!important}
+html.light ::-webkit-scrollbar-thumb{background:#a7b4c6}
+html.light ::-webkit-scrollbar-thumb:hover{background:#047857}
+
+/* البطاقات والهيدر */
+html.light .glass-panel:not(.keep-dark *){background:#fff;border:1px solid #dde5ef;box-shadow:0 1px 2px rgba(15,23,42,.04),0 12px 32px -20px rgba(15,23,42,.22)}
+html.light header.glass-panel{background:rgba(255,255,255,.88);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border:0;border-bottom:1px solid #dde5ef;box-shadow:0 1px 0 rgba(15,23,42,.03),0 8px 24px -18px rgba(15,23,42,.25)}
+html.light .glow-green-hover:hover:not(.keep-dark *){border-color:rgba(4,120,87,.5);box-shadow:0 14px 34px -16px rgba(4,120,87,.32)}
+html.light .faq[open]{border-color:rgba(4,120,87,.4)}
+
+/* الأزرار والشارات الخضراء */
+html.light .bg-cyber-green\/10:not(.keep-dark *){background-color:rgba(4,120,87,.08)}
+html.light .bg-cyber-green\/15:not(.keep-dark *){background-color:rgba(4,120,87,.10)}
+html.light .bg-cyber-green\/20:not(.keep-dark *){background-color:rgba(4,120,87,.13)}
+html.light .border-cyber-green\/30:not(.keep-dark *){border-color:rgba(4,120,87,.28)}
+html.light .border-cyber-green\/40:not(.keep-dark *){border-color:rgba(4,120,87,.36)}
+html.light .bg-cyber-green:not(.keep-dark *){background-color:#047857}
+html.light .bg-cyber-green.text-cyber-bg:not(.keep-dark *){color:#fff}
+html.light .hover\:bg-cyber-green:hover:not(.keep-dark *),html.light .group:hover .group-hover\:bg-cyber-green:not(.keep-dark *){background-color:#047857;border-color:#047857}
+html.light .hover\:text-cyber-bg:hover:not(.keep-dark *),html.light .group:hover .group-hover\:text-cyber-bg:not(.keep-dark *),html.light .hover\:bg-cyber-green:hover.text-cyber-green:not(.keep-dark *){color:#fff}
+html.light .bg-cyber-cyan\/10:not(.keep-dark *){background-color:rgba(3,105,161,.08)}
+html.light .hover\:bg-cyber-cyan\/15:hover:not(.keep-dark *){background-color:rgba(3,105,161,.12)}
+html.light .bg-slate-800\/90:not(.keep-dark *){background-color:#fff;border-color:#d3dce8}
+
+/* ===== صفحة الأدوات ===== */
+html.light main details{background:#fff;border:1px solid #dde5ef;box-shadow:0 1px 2px rgba(15,23,42,.04),0 12px 30px -22px rgba(15,23,42,.22)}
+html.light main details:hover,html.light main details[open]{border-color:rgba(4,120,87,.5);box-shadow:0 14px 34px -18px rgba(4,120,87,.3)}
+html.light summary{color:#0f172a}
+html.light main button,html.light main input,html.light main textarea,html.light main select{background:#f8fafc;color:#0f172a;border:1px solid #cdd7e4}
+html.light main button:hover{background:rgba(4,120,87,.08);border-color:#047857;color:#047857}
+html.light main input:focus,html.light main textarea:focus,html.light main select:focus{background:#fff;border-color:#047857;box-shadow:0 0 0 3px rgba(4,120,87,.14)}
+html.light main button[aria-selected=true]{background:#047857;border-color:#047857;color:#fff;box-shadow:0 6px 16px -8px rgba(4,120,87,.6)}
+html.light .mute{color:#64748b}
+html.light main a{color:#0369a1}
+html.light #bar i{background:#dbe3ee}
+</style>
+<style>
+#catWrap{--bg:#0f172a;--fg:#e2e8f0;--line:rgba(51,65,85,.8);--ac:#00ff9d;--hi:rgba(0,255,157,.13)}
+html.light #catWrap{--bg:#f8fafc;--fg:#1e293b;--line:#cdd7e4;--ac:#047857;--hi:rgba(4,120,87,.11)}
+#ddBtn,#ddList [role=option]{display:flex;align-items:center;gap:10px;width:100%;text-align:start;font-size:14px;color:var(--fg)}
+#ddBtn{padding:12px 14px;border-radius:12px;background:var(--bg);border:1px solid var(--line);transition:border-color .2s,box-shadow .2s}
+#ddBtn span{flex:1}
+#catWrap i{width:16px;text-align:center;color:var(--ac)}
+#ddBtn[aria-expanded=true],#ddBtn:focus-visible{outline:none;border-color:var(--ac);box-shadow:0 0 0 3px var(--hi)}
+#catWrap .dd-arrow{transition:transform .3s}
+#ddBtn[aria-expanded=true] .dd-arrow{transform:rotate(180deg)}
+#ddList{position:absolute;z-index:40;inset-inline:0;top:calc(100% + 6px);max-height:280px;overflow-y:auto;padding:6px;border-radius:14px;background:var(--bg);border:1px solid var(--ac);box-shadow:0 18px 40px rgba(0,0,0,.35);opacity:0;visibility:hidden;transform:translateY(-10px) scale(.97);transform-origin:top;transition:opacity .22s,transform .28s cubic-bezier(.2,.9,.3,1.3),visibility .28s}
+#ddList.open{opacity:1;visibility:visible;transform:none}
+#ddList [role=option]{padding:10px;border-radius:9px;cursor:pointer}
+#ddList.open [role=option]{animation:ddIn .3s both;animation-delay:calc(var(--n)*30ms)}
+#ddList [role=option]:hover,#ddList [role=option]:focus{background:var(--hi);outline:none}
+#ddList [aria-selected=true]{background:var(--hi);font-weight:700}
+@keyframes ddIn{from{opacity:0;transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){#catWrap *{transition:none!important;animation:none!important}}
+</style>
+<style>
+main section[id]{padding-top:1.5rem;padding-bottom:1.5rem}
+main section[id] h2{font-size:1.25rem;line-height:1.75rem}
+main section[id] h3{font-size:.95rem;line-height:1.4rem}
+main section[id] p{font-size:.75rem;line-height:1.25rem}
+main section[id] :is(.mb-8,.mb-6){margin-bottom:1rem}
+main section[id] .grid:is(.gap-4,.gap-5,.gap-6,.gap-8){gap:.75rem}
+main section[id] :is(.glass-panel,details):is(.p-5,.p-6,.p-7,.p-8,.sm\:p-5,.sm\:p-6,.sm\:p-8){padding:1rem}
+main section[id] :is(.w-11,.w-12,.w-14,.w-16):is(.h-11,.h-12,.h-14,.h-16){width:2.25rem;height:2.25rem;font-size:.875rem}
+main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
+#contact{padding-bottom:4rem}
+</style>
+<style>main section[id] #aboutParagraphs p{font-size:.95rem;line-height:1.75rem}</style>
+
+<style id="cyber-menu-modern">
+  #cyberMenuPanel{background:rgba(6,9,19,.97);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+  .cyber-menu-group{border:1px solid rgba(71,85,105,.48);border-radius:13px;background:rgba(15,23,42,.58);overflow:hidden;transition:border-color .2s,background .2s}
+  .cyber-menu-group[open]{border-color:rgba(0,255,157,.32);background:rgba(15,23,42,.82)}
+  .cyber-menu-heading{display:flex;align-items:center;gap:11px;padding:12px 13px;cursor:pointer;list-style:none;color:#e2e8f0;font-size:13px;font-weight:700;user-select:none}
+  .cyber-menu-heading::-webkit-details-marker{display:none}
+  .cyber-menu-heading:focus-visible{outline:2px solid #00ff9d;outline-offset:-3px;border-radius:12px}
+  .cyber-menu-heading-icon{width:29px;height:29px;display:grid;place-items:center;border-radius:9px;color:#00ff9d;background:rgba(0,255,157,.09);border:1px solid rgba(0,255,157,.2)}
+  .cyber-menu-heading-icon.cyan{color:#38bdf8;background:rgba(56,189,248,.09);border-color:rgba(56,189,248,.2)}
+  .cyber-menu-heading-icon.purple{color:#c084fc;background:rgba(168,85,247,.09);border-color:rgba(168,85,247,.2)}
+  .cyber-menu-chevron{font-size:10px;color:#64748b;transition:transform .22s}
+  .cyber-menu-group[open] .cyber-menu-chevron{transform:rotate(180deg);color:#00ff9d}
+  .cyber-menu-links{padding:0 9px 9px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .cyber-menu-links a{min-width:0;display:flex;align-items:center;gap:9px;padding:10px 11px;border:1px solid rgba(71,85,105,.28);border-radius:9px;color:#cbd5e1;background:rgba(2,6,23,.32);font-size:12px;line-height:1.45;transition:all .18s}
+  .cyber-menu-links a>i{width:16px;flex:0 0 16px;text-align:center;color:#00d98a;font-size:12px}
+  .cyber-menu-links a:hover,.cyber-menu-links a:focus-visible{color:#fff;background:rgba(0,255,157,.08);border-color:rgba(0,255,157,.35);outline:none;transform:translateY(-1px)}
+  .cyber-menu-contact{display:flex;align-items:center;justify-content:center;gap:10px;padding:12px 14px;border-radius:11px;background:linear-gradient(110deg,rgba(0,255,157,.16),rgba(56,189,248,.12));border:1px solid rgba(0,255,157,.38);color:#00ff9d;font-size:13px;font-weight:800;transition:filter .2s,transform .2s}
+  .cyber-menu-contact:hover{filter:brightness(1.15);transform:translateY(-1px)}
+  html.light #cyberMenuPanel{background:rgba(248,250,252,.98);border-color:rgba(4,120,87,.24)}
+  html.light #cyberMenuPanel .bg-slate-950\/70{background:rgba(226,232,240,.85)}
+  html.light #cyberMenuPanel .bg-slate-900\/95{background:rgba(248,250,252,.98)}
+  html.light .cyber-menu-group{background:rgba(255,255,255,.82);border-color:#dbe4ee}
+  html.light .cyber-menu-group[open]{background:#fff;border-color:rgba(4,120,87,.35)}
+  html.light .cyber-menu-heading{color:#1e293b}
+  html.light .cyber-menu-links a{background:#f8fafc;color:#334155;border-color:#e2e8f0}
+  html.light .cyber-menu-links a:hover{color:#065f46;background:rgba(4,120,87,.07);border-color:rgba(4,120,87,.3)}
+  html.light .cyber-menu-contact{color:#047857;background:linear-gradient(110deg,rgba(4,120,87,.1),rgba(3,105,161,.08));border-color:rgba(4,120,87,.3)}
+  @media(max-width:420px){.cyber-menu-links{grid-template-columns:1fr}.cyber-menu-links a{padding:10px 12px}}
+  @media(prefers-reduced-motion:reduce){.cyber-menu-group,.cyber-menu-chevron,.cyber-menu-links a,.cyber-menu-contact{transition:none!important}}
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "MAX TECH", "url": "https://xx7xx-exe.github.io/maxtech/", "image": "https://xx7xx-exe.github.io/maxtech/profile.jpg", "description": "MAX TECH يقدم خدمات الأمن السيبراني واختبار الاختراق، برمجة المواقع والتطبيقات والأدوات، استعادة الحسابات، والحلول الرقمية والتقنية.", "founder": {"@type": "Person", "name": "حسام المقدم"}, "telephone": "+963934668557"}</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "MAX TECH",
+    "alternateName": "ماكس تك",
+    "url": "https://xx7xx-exe.github.io/maxtech/"
+  }
+  </script>
+</head>
+<body class="cyber-grid min-h-screen relative selection:bg-cyber-green selection:text-cyber-bg">
+
+  <!-- Modern Cyber Neural Network & Packet Mesh Canvas -->
+  <canvas id="matrixCanvas" class="fixed inset-0 pointer-events-none opacity-45 z-0"></canvas>
+
+  <!-- Cursor Ambient Glow -->
+  <div id="cursorGlow" class="fixed w-96 h-96 rounded-full pointer-events-none z-0 opacity-20 blur-3xl transition-transform duration-200 hidden md:block"
+       style="background: radial-gradient(circle, rgba(0,255,157,0.35) 0%, rgba(56,189,248,0.1) 50%, transparent 70%); transform: translate(-50%, -50%);"></div>
+
+  <!-- Toast Notification Container -->
+  <div id="toastContainer" class="fixed bottom-5 left-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <div id="scrollBar" style="position:fixed;top:0;left:0;height:3px;width:0;z-index:60;background:linear-gradient(90deg,#00ff9d,#38bdf8,#a855f7);pointer-events:none"></div>
+  <button id="toTopBtn" type="button" aria-label="Top" class="glass-panel text-cyber-green hover:text-cyber-bg hover:bg-cyber-green transition-all" style="position:fixed;bottom:20px;right:20px;z-index:50;width:44px;height:44px;border-radius:9999px;display:none;align-items:center;justify-content:center"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <div id="pageWrapper" class="transition-all duration-300 origin-top-right">
+  <!-- ==================== HEADER / NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 glass-panel border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
+      <!-- Brand Logo -->
+      <a href="#" class="flex items-center gap-2.5 group shrink-0">
+        <div class="w-9 h-9 rounded-lg bg-cyber-green/10 border border-cyber-green/40 flex items-center justify-center text-cyber-green group-hover:bg-cyber-green group-hover:text-cyber-bg transition-all duration-300">
+          <i class="fa-solid fa-terminal text-sm"></i>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-mono font-bold text-white tracking-wider text-base sm:text-lg leading-none" dir="ltr">
+            MAX<span class="text-cyber-green">_</span>TECH
+          </span>
+          <span class="font-mono text-[10px] text-slate-400 tracking-widest mt-0.5" dir="ltr">SEC // OPS</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#services" data-i18n="nav_services" class="hover:text-cyber-green transition-colors">جميع الخدمات</a>
+        <a href="#about" data-i18n="nav_about" class="hover:text-cyber-green transition-colors">نبذة عني</a>
+        <a href="#skills" data-i18n="nav_skills" class="hover:text-cyber-green transition-colors">التخصصات والمهارات</a>
+        <a href="#terminal-section" data-i18n="nav_terminal" class="hover:text-cyber-green transition-colors">الطرفية التفاعلية</a>
+        <a href="#socials" data-i18n="nav_socials" class="hover:text-cyber-green transition-colors">الحسابات الرسمية</a>
+      </nav>
+
+      <!-- Action & Mobile Menu Button -->
+      <div class="flex items-center gap-2 shrink-0">
+        <span class="hidden md:flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-green/10 border border-cyber-green/30 text-cyber-green text-xs font-semibold"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyber-green opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-cyber-green"></span></span><span data-i18n="avail">متاح الآن</span></span>
+        <button id="themeToggleBtn" type="button" aria-label="تبديل الوضع الفاتح / الداكن" title="Light / Dark" class="w-10 h-10 rounded-lg bg-slate-800/90 hover:bg-cyber-cyan/15 text-cyber-cyan border border-slate-700 hover:border-cyber-cyan/50 transition-all duration-300 flex items-center justify-center">
+          <i id="themeToggleIcon" class="fa-solid fa-sun text-sm"></i>
+        </button>
+        <button id="langToggleBtn" type="button" aria-label="تبديل اللغة" class="px-3 py-2 rounded-lg bg-slate-800/90 hover:bg-cyber-cyan/15 text-cyber-cyan border border-slate-700 hover:border-cyber-cyan/50 font-mono text-xs font-bold transition-all duration-300 flex items-center gap-1.5">
+          <i class="fa-solid fa-globe text-xs"></i>
+          <span id="langToggleLabel">EN</span>
+        </button>
+        <a href="#contact" data-i18n="nav_help" class="hidden sm:inline-flex px-4 py-2 rounded-lg bg-cyber-green/15 hover:bg-cyber-green text-cyber-green hover:text-cyber-bg border border-cyber-green/40 font-semibold text-xs sm:text-sm transition-all duration-300 items-center gap-2">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>طلب مساعدة</span>
+        </a>
+        <button id="mobileMenuBtn" type="button" aria-label="القائمة" aria-controls="mobileMenu" aria-expanded="false" class="lg:hidden w-10 h-10 rounded-lg bg-slate-800/80 text-slate-200 hover:text-cyber-green border border-slate-700 flex items-center justify-center transition-colors">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Cyber Modern Navigation -->
+    <div id="mobileMenu" class="hidden lg:hidden" aria-label="القائمة الرئيسية">
+      <div class="mx-3 sm:mx-6 mb-4 rounded-2xl overflow-hidden border border-cyber-green/20 shadow-2xl shadow-black/30" id="cyberMenuPanel">
+        <div class="flex items-center justify-between px-4 py-3 border-b border-slate-700/70 bg-slate-950/70">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-lg bg-cyber-green/10 border border-cyber-green/30 flex items-center justify-center text-cyber-green"><i class="fa-solid fa-terminal text-xs"></i></span>
+            <div class="leading-tight">
+              <div class="font-mono text-xs font-bold tracking-widest text-white" dir="ltr">NAVIGATION<span class="text-cyber-green">.SYS</span></div>
+              <div class="text-[10px] text-slate-500 mt-1">MAX TECH // QUICK ACCESS</div>
+            </div>
+          </div>
+          <span class="font-mono text-[10px] text-cyber-green/80 border border-cyber-green/20 rounded-md px-2 py-1" dir="ltr">MENU 01</span>
+        </div>
+
+        <div class="p-3 sm:p-4 space-y-2.5 bg-slate-900/95">
+          <details class="cyber-menu-group" open>
+            <summary class="cyber-menu-heading"><span class="cyber-menu-heading-icon"><i class="fa-solid fa-compass"></i></span><span class="flex-1">استكشف الموقع</span><i class="fa-solid fa-chevron-down cyber-menu-chevron"></i></summary>
+            <div class="cyber-menu-links">
+              <a href="#services" ><i class="fa-solid fa-layer-group"></i><span><span data-i18n="nav_services">جميع الخدمات</span></span></a>
+              <a href="#about" ><i class="fa-solid fa-user-astronaut"></i><span><span data-i18n="nav_about">نبذة عني</span></span></a>
+              <a href="#skills" ><i class="fa-solid fa-code"></i><span><span data-i18n="nav_skills">التخصصات والمهارات</span></span></a>
+              <a href="#terminal-section" ><i class="fa-solid fa-terminal"></i><span><span data-i18n="nav_terminal">الطرفية التفاعلية</span></span></a>
+            </div>
+          </details>
+
+          <details class="cyber-menu-group">
+            <summary class="cyber-menu-heading"><span class="cyber-menu-heading-icon cyan"><i class="fa-solid fa-shield-halved"></i></span><span class="flex-1">الأمن والحماية</span><i class="fa-solid fa-chevron-down cyber-menu-chevron"></i></summary>
+            <div class="cyber-menu-links">
+              <a href="#tools" ><i class="fa-solid fa-screwdriver-wrench"></i><span><span data-i18n="nav_tools">الأدوات الأمنية</span></span></a>
+              <a href="#tips" ><i class="fa-solid fa-lightbulb"></i><span><span data-i18n="nav_tips">نصائح أمنية</span></span></a>
+            </div>
+          </details>
+
+          <details class="cyber-menu-group">
+            <summary class="cyber-menu-heading"><span class="cyber-menu-heading-icon purple"><i class="fa-solid fa-circle-info"></i></span><span class="flex-1">معلومات وتواصل</span><i class="fa-solid fa-chevron-down cyber-menu-chevron"></i></summary>
+            <div class="cyber-menu-links">
+              <a href="#faq" ><i class="fa-solid fa-circle-question"></i><span><span data-i18n="nav_faq">أسئلة شائعة</span></span></a>
+              <a href="#socials" ><i class="fa-solid fa-share-nodes"></i><span><span data-i18n="nav_socials">الحسابات الرسمية</span></span></a>
+            </div>
+          </details>
+
+          <div class="pt-2 border-t border-slate-700/70">
+            <a href="#contact" class="cyber-menu-contact">
+              <i class="fa-solid fa-shield-halved"></i><span data-i18n="nav_help_mobile">طلب مساعدة وتواصل مباشر</span><i class="fa-solid fa-arrow-left text-xs opacity-70"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-8 pb-16 md:pt-16 md:pb-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+        
+        <!-- Text Content (7 cols) -->
+        <div id="heroTextBlock" class="lg:col-span-7 space-y-5 text-center lg:text-right order-2 lg:order-1">
+          <!-- Status Badge -->
+          <div class="inline-flex flex-wrap items-center justify-center gap-2 px-3.5 py-1.5 rounded-full bg-cyber-green/10 border border-cyber-green/30 text-cyber-green text-xs font-medium max-w-full">
+            <span class="relative flex h-2 w-2 shrink-0">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyber-green opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-cyber-green"></span>
+            </span>
+            <span class="font-mono text-[11px]" dir="ltr">SYSTEM ONLINE</span>
+            <span class="text-slate-600 hidden sm:inline">|</span>
+            <span id="heroStatusText" class="text-slate-200">متاح للاستشارات والحلول التقنية</span>
+          </div>
+
+          <div><a href="tools.html#sextortion" onclick="this.href='tools.html?lang='+(typeof currentLang!=='undefined'?currentLang:'ar')+'#sextortion'" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-cyber-danger/40 bg-cyber-danger/10 hover:bg-cyber-danger/20 text-xs font-semibold text-slate-200 transition-colors"><span class="w-2 h-2 rounded-full bg-cyber-danger animate-pulse"></span><span data-en="Being blackmailed or hacked?">تعرضت لابتزاز أو اختراق؟</span><i class="fa-solid fa-shield-halved text-cyber-danger"></i></a>
+          </div>
+          <!-- Main Heading -->
+          <div class="space-y-2 relative">
+            <!-- Subtle Kali Dragon Watermark -->
+            <svg viewBox="0 0 120 120" class="w-28 h-28 absolute -top-6 right-0 lg:-right-6 text-cyber-cyan/10 pointer-events-none select-none" fill="currentColor" aria-hidden="true">
+              <path d="M96 24c-11-6-25-5-36 2-8 5-14 13-16 22-6-2-13 0-17 5-5 6-4 15 2 20 4 3 9 4 14 3 2 9 8 17 17 21 12 5 26 2 35-7 3-3 1-8-3-8-6 0-12-3-16-8-4-6-4-14 1-19 4-4 10-6 15-4 5 2 10-2 9-7-1-7-5-13-11-17zm-19 25c-3 0-5-2-5-5s2-5 5-5 5 2 5 5-2 5-5 5z"/>
+              <path d="M22 86c14 12 34 16 52 10 10-3 19-10 25-18-9 6-20 8-31 6-14-3-26-12-32-25-5 8-9 17-14 27z" opacity="0.6"/>
+            </svg>
+            <p class="font-mono text-cyber-cyan text-sm sm:text-base tracking-wider flex items-center justify-center lg:justify-start gap-2" dir="ltr">
+              <span>&gt; root@kali:~# whoami</span>
+              <span class="px-2 py-0.5 rounded bg-cyber-cyan/10 border border-cyber-cyan/30 text-[10px] text-cyber-cyan">KALI ROLLING</span>
+            </p>
+            <h1 class="font-display font-black text-4xl sm:text-5xl md:text-6xl text-white tracking-tight">
+              <span class="text-cyber-green text-glow font-mono" dir="ltr">MAX TECH</span>
+            </h1>
+            <p class="text-slate-400 font-mono text-sm sm:text-base" dir="ltr">Hussam Al-Mokadam</p>
+          </div>
+
+          <!-- Typewriter Dynamic Specialty -->
+          <div class="h-9 flex items-center justify-center lg:justify-start">
+            <div class="inline-flex items-center gap-2 text-lg sm:text-xl md:text-2xl font-bold text-slate-100">
+              <i id="typewriterArrow" class="fa-solid fa-angle-left text-cyber-green text-base"></i>
+              <span id="typewriterText" class="text-cyber-cyan"></span>
+              <span class="cursor-blink"></span>
+            </div>
+          </div>
+
+          <!-- Bio Summary -->
+          <p id="heroBio" class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            خبير تقني متخصص في <span class="text-white font-semibold">الأمن السيبراني واختبار الاختراق</span>، <span class="text-cyber-green font-semibold">مكافحة الابتزاز الإلكتروني</span>، <span class="text-white font-semibold">الهندسة العكسية</span>، واستعادة الحسابات المخترقة. أقدّم حلولاً جذرية واحترافية لجميع المشاكل البرمجية والتقنية عبر مختلف أنظمة التشغيل بأعلى درجات السرية والأمان.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#contact" data-i18n="hero_cta_contact" class="px-6 py-3.5 rounded-xl bg-cyber-green text-cyber-bg font-display font-bold text-sm sm:text-base hover:brightness-110 transition-all shadow-lg shadow-cyber-green/20 flex items-center gap-2.5">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>تواصل مباشر وسريع</span>
+            </a>
+            <a href="#terminal-section" class="px-6 py-3.5 rounded-xl glass-panel hover:border-cyber-cyan/60 text-slate-100 font-mono text-sm sm:text-base transition-all flex items-center gap-2.5" dir="ltr">
+              <i class="fa-solid fa-terminal text-cyber-cyan"></i>
+              <span>./run_kali_shell.sh</span>
+            </a>
+          </div>
+
+          <!-- Kali Linux & Pentesting Arsenal Interactive Badges -->
+          <div class="pt-3">
+            <div class="flex items-center justify-center lg:justify-start gap-2 mb-2 text-[11px] font-mono text-slate-400" dir="ltr">
+              <i class="fa-solid fa-dragon text-cyber-cyan"></i>
+              <span>KALI ARSENAL (Click tool to simulate in terminal):</span>
+            </div>
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2" dir="ltr">
+              <button type="button" onclick="launchKaliTool('kali')" class="px-3 py-1.5 rounded-lg bg-sky-500/10 hover:bg-sky-500/20 border border-sky-500/30 hover:border-sky-400 text-sky-300 font-mono text-xs flex items-center gap-1.5 transition-all hover:-translate-y-0.5">
+                <i class="fa-solid fa-dragon text-[11px]"></i> Kali Linux
+              </button>
+              <button type="button" onclick="launchKaliTool('msfconsole')" class="px-3 py-1.5 rounded-lg bg-blue-500/10 hover:bg-blue-500/20 border border-blue-500/30 hover:border-blue-400 text-blue-300 font-mono text-xs flex items-center gap-1.5 transition-all hover:-translate-y-0.5">
+                <i class="fa-solid fa-shield-halved text-[11px]"></i> Metasploit
+              </button>
+              <button type="button" onclick="launchKaliTool('nmap')" class="px-3 py-1.5 rounded-lg bg-cyber-green/10 hover:bg-cyber-green/20 border border-cyber-green/30 hover:border-cyber-green text-cyber-green font-mono text-xs flex items-center gap-1.5 transition-all hover:-translate-y-0.5">
+                <i class="fa-solid fa-satellite-dish text-[11px]"></i> Nmap
+              </button>
+              <button type="button" onclick="launchKaliTool('burp')" class="px-3 py-1.5 rounded-lg bg-orange-500/10 hover:bg-orange-500/20 border border-orange-500/30 hover:border-orange-400 text-orange-300 font-mono text-xs flex items-center gap-1.5 transition-all hover:-translate-y-0.5">
+                <i class="fa-solid fa-spider text-[11px]"></i> Burp Suite
+              </button>
+              <button type="button" onclick="launchKaliTool('ghidra')" class="px-3 py-1.5 rounded-lg bg-rose-500/10 hover:bg-rose-500/20 border border-rose-500/30 hover:border-rose-400 text-rose-300 font-mono text-xs flex items-center gap-1.5 transition-all hover:-translate-y-0.5">
+                <i class="fa-solid fa-microchip text-[11px]"></i> Ghidra RE
+              </button>
+              <button type="button" onclick="launchKaliTool('wireshark')" class="px-3 py-1.5 rounded-lg bg-cyan-500/10 hover:bg-cyan-500/20 border border-cyan-500/30 hover:border-cyan-400 text-cyan-300 font-mono text-xs flex items-center gap-1.5 transition-all hover:-translate-y-0.5">
+                <i class="fa-solid fa-wave-square text-[11px]"></i> Wireshark
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profile Picture Frame (5 cols) -->
+        <div class="lg:col-span-5 flex flex-col items-center justify-center order-1 lg:order-2">
+          <div class="relative group">
+            <!-- Outer Glowing Ring -->
+            <div class="absolute -inset-1.5 rounded-3xl bg-gradient-to-tr from-cyber-green via-cyber-cyan to-purple-500 opacity-40 blur-md group-hover:opacity-75 transition-opacity duration-500"></div>
+            
+            <!-- Photo Container -->
+            <div class="keep-dark relative w-60 h-60 sm:w-72 sm:h-72 rounded-3xl bg-cyber-card border-2 border-cyber-green/50 overflow-hidden shadow-2xl flex items-center justify-center">
+              <!-- Default Technical Avatar (Shown until user uploads photo) -->
+              <div id="defaultAvatar" class="flex flex-col items-center justify-center text-center p-6 select-none">
+                <div class="w-24 h-24 rounded-full bg-cyber-green/10 border border-cyber-green/40 flex items-center justify-center text-cyber-green mb-3">
+                  <i class="fa-solid fa-user-secret text-5xl"></i>
+                </div>
+                <span class="font-mono text-xs text-cyber-green tracking-widest" dir="ltr">XX7XX.exe</span>
+              </div>
+
+              <!-- User Uploaded Image -->
+              <img id="profileImage" src="" alt="MAX TECH" class="hidden w-full h-full object-cover" />
+
+              <!-- Animated Green Scanner Line -->
+              <div class="scan-line"></div>
+
+              <!-- Corner Cyber Brackets -->
+              <div class="absolute top-3 right-3 w-4 h-4 border-t-2 border-r-2 border-cyber-green pointer-events-none"></div>
+              <div class="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-cyber-green pointer-events-none"></div>
+              <div class="absolute bottom-3 right-3 w-4 h-4 border-b-2 border-r-2 border-cyber-green pointer-events-none"></div>
+              <div class="absolute bottom-3 left-3 w-4 h-4 border-b-2 border-l-2 border-cyber-green pointer-events-none"></div>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== ALL SERVICES ==================== -->
+    <section id="services" class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+      <div class="mb-6">
+        <span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 01. ALL SERVICES</span>
+        <h2 data-i18n="services_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">🛠 جميع الخدمات الرقمية والتقنية</h2>
+        <p data-i18n="services_sub" class="text-slate-400 text-sm mt-1">كل ما تحتاجه من حلول أمنية وتقنية في مكان واحد</p>
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+
+        <div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group">
+          <div class="flex flex-col items-center gap-2.5">
+            <div class="w-10 h-10 mx-auto rounded-xl bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-shield-virus"></i>
+            </div>
+            <div class="min-w-0 w-full">
+              <h3 data-i18n="svc_extortion_title" class="font-display font-bold text-sm sm:text-base text-white mb-1">محاربة الابتزاز الإلكتروني</h3>
+              <p data-i18n="svc_extortion_desc" class="text-slate-400 text-xs sm:text-sm leading-relaxed">تدخل سريع وسري لحماية الضحايا من التهديد والابتزاز الرقمي، وتأمين الحسابات والأجهزة.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group">
+          <div class="flex flex-col items-center gap-2.5">
+            <div class="w-10 h-10 mx-auto rounded-xl bg-cyber-green/10 border border-cyber-green/30 flex items-center justify-center text-cyber-green group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-lock"></i>
+            </div>
+            <div class="min-w-0 w-full">
+              <h3 data-i18n="svc_security_title" class="font-display font-bold text-sm sm:text-base text-white mb-1">أمن وحماية رقمية</h3>
+              <p data-i18n="svc_security_desc" class="text-slate-400 text-xs sm:text-sm leading-relaxed">اختبار اختراق وفحص ثغرات الأنظمة والتطبيقات، وفحص الأجهزة من التجسس مع تحصين شامل.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group">
+          <div class="flex flex-col items-center gap-2.5">
+            <div class="w-10 h-10 mx-auto rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-key"></i>
+            </div>
+            <div class="min-w-0 w-full">
+              <h3 data-i18n="svc_recovery_title" class="font-display font-bold text-sm sm:text-base text-white mb-1">استرجاع وتأمين الحسابات</h3>
+              <p data-i18n="svc_recovery_desc" class="text-slate-400 text-xs sm:text-sm leading-relaxed">استرجاع الحسابات المسروقة أو المعطلة على مختلف المنصات وتفعيل طبقات حماية متقدمة (2FA).</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group">
+          <div class="flex flex-col items-center gap-2.5">
+            <div class="w-10 h-10 mx-auto rounded-xl bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-user-slash"></i>
+            </div>
+            <div class="min-w-0 w-full">
+              <h3 data-i18n="svc_removal_title" class="font-display font-bold text-sm sm:text-base text-white mb-1">إزالة الحسابات المنتحلة والمبتزة</h3>
+              <p data-i18n="svc_removal_desc" class="text-slate-400 text-xs sm:text-sm leading-relaxed">التعامل مع الحسابات المنتحلة للشخصية أو المستخدمة في الابتزاز والعمل على إزالتها.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group">
+          <div class="flex flex-col items-center gap-2.5">
+            <div class="w-10 h-10 mx-auto rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <div class="min-w-0 w-full">
+              <h3 data-i18n="svc_dev_title" class="font-display font-bold text-sm sm:text-base text-white mb-1">برمجة وتطوير</h3>
+              <p data-i18n="svc_dev_desc" class="text-slate-400 text-xs sm:text-sm leading-relaxed">تطوير المواقع والتطبيقات والأدوات، مع تشخيص وإصلاح أعطال الأنظمة على الكمبيوتر والهواتف.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group">
+          <div class="flex flex-col items-center gap-2.5">
+            <div class="w-10 h-10 mx-auto rounded-xl bg-cyber-cyan/10 border border-cyber-cyan/30 flex items-center justify-center text-cyber-cyan group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <div class="min-w-0 w-full">
+              <h3 data-i18n="svc_reverse_title" class="font-display font-bold text-sm sm:text-base text-white mb-1">الهندسة العكسية وتحليل البرمجيات</h3>
+              <p data-i18n="svc_reverse_desc" class="text-slate-400 text-xs sm:text-sm leading-relaxed">تحليل التطبيقات والملفات التنفيذية وكشف البرمجيات الخبيثة والتجسسية.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group">
+          <div class="flex flex-col items-center gap-2.5">
+            <div class="w-10 h-10 mx-auto rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-network-wired"></i>
+            </div>
+            <div class="min-w-0 w-full">
+              <h3 data-i18n="svc_network_title" class="font-display font-bold text-sm sm:text-base text-white mb-1">خدمات سيرفرات وشبكات</h3>
+              <p data-i18n="svc_network_desc" class="text-slate-400 text-xs sm:text-sm leading-relaxed">إعداد وإدارة وتأمين السيرفرات والشبكات المنزلية والخاصة ضد التتبع والاختراق.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group">
+          <div class="flex flex-col items-center gap-2.5">
+            <div class="w-10 h-10 mx-auto rounded-xl bg-cyber-green/10 border border-cyber-green/30 flex items-center justify-center text-cyber-green group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <div class="min-w-0 w-full">
+              <h3 data-i18n="svc_growth_title" class="font-display font-bold text-sm sm:text-base text-white mb-1">زيادة متابعين ونمو الحسابات</h3>
+              <p data-i18n="svc_growth_desc" class="text-slate-400 text-xs sm:text-sm leading-relaxed">تنمية حسابات السوشيال ميديا وزيادة التفاعل والانتشار بشكل احترافي.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group">
+          <div class="flex flex-col items-center gap-2.5">
+            <div class="w-10 h-10 mx-auto rounded-xl bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <div class="min-w-0 w-full">
+              <h3 data-i18n="svc_verify_title" class="font-display font-bold text-sm sm:text-base text-white mb-1">توثيق حسابات السوشيال ميديا</h3>
+              <p data-i18n="svc_verify_desc" class="text-slate-400 text-xs sm:text-sm leading-relaxed">مساعدة في توثيق الحسابات على المنصات الاجتماعية المختلفة.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group">
+          <div class="flex flex-col items-center gap-2.5">
+            <div class="w-10 h-10 mx-auto rounded-xl bg-pink-500/10 border border-pink-500/30 flex items-center justify-center text-pink-400 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-palette"></i>
+            </div>
+            <div class="min-w-0 w-full">
+              <h3 data-i18n="svc_design_title" class="font-display font-bold text-sm sm:text-base text-white mb-1">تصميم ومونتاج احترافي</h3>
+              <p data-i18n="svc_design_desc" class="text-slate-400 text-xs sm:text-sm leading-relaxed">تصميم هويات ومنشورات وتعديل ومونتاج فيديو بجودة احترافية.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group">
+          <div class="flex flex-col items-center gap-2.5">
+            <div class="w-10 h-10 mx-auto rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-camera-retro"></i>
+            </div>
+            <div class="min-w-0 w-full">
+              <h3 data-i18n="svc_photo_title" class="font-display font-bold text-sm sm:text-base text-white mb-1">تعديل وتحسين الصور</h3>
+              <p data-i18n="svc_photo_desc" class="text-slate-400 text-xs sm:text-sm leading-relaxed">تعديل وتحسين وترميم الصور بدقة وجودة عالية.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group">
+          <div class="flex flex-col items-center gap-2.5">
+            <div class="w-10 h-10 mx-auto rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-coins"></i>
+            </div>
+            <div class="min-w-0 w-full">
+              <h3 data-i18n="svc_topup_title" class="font-display font-bold text-sm sm:text-base text-white mb-1">شحن عملات وبرامج وألعاب</h3>
+              <p data-i18n="svc_topup_desc" class="text-slate-400 text-xs sm:text-sm leading-relaxed">شحن العملات الرقمية والبرامج والألعاب بسرعة وأمان.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="mt-8 glass-panel rounded-2xl p-4 border border-cyber-green/30 glow-green text-center">
+        <p data-i18n="services_tagline" class="font-display font-bold text-cyber-green text-sm sm:text-base">سرعة • احترافية • خصوصية • دعم مستمر</p>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT & CORE PILLARS ==================== -->
+    <section id="about" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <div class="glass-panel rounded-2xl p-6 sm:p-10 border border-slate-800/90 relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-40 h-40 bg-cyber-cyan/5 rounded-full blur-2xl pointer-events-none"></div>
+        
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-800 pb-6 mb-6">
+          <div>
+            <span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 02. PROFILE & MISSION</span>
+            <h2 data-i18n="about_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">نبذة عني والرؤية التقنية</h2>
+          </div>
+          <span class="font-mono text-xs px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-300 w-fit" dir="ltr">
+            STATUS: ACTIVE_DEFENDER
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+          <div id="aboutParagraphs" class="lg:col-span-2 space-y-4 text-slate-300 leading-relaxed text-base">
+            <p>
+              أنا <strong class="text-white">حسام المقدم (MAX TECH)</strong>، خبير تقني من سوريا مختص في مجال الأمن السيبراني، تحليل الأنظمة، والحلول التقنية المتقدمة. أعمل بشغف على حماية الأفراد في الفضاء الرقمي، بدءاً من سد الثغرات الأمنية واختبار الاختراق، وصولاً إلى التصدي الفوري لحالات الابتزاز الإلكتروني وتأمين الخصوصية الرقمية.
+            </p>
+            <p>
+              بفضل الخبرة العملية التي اكتسبتها على مدار <strong class="text-cyber-cyan">11 عاماً</strong> في المجال التقني والتعامل مع مختلف أنظمة التشغيل (Windows, Linux, Android, iOS)، أساعدك في استعادة الحسابات المخترقة والمعطلة، وتحليل البرمجيات، وإيجاد حلول جذرية لأعقد المشكلات التقنية بسرعة وموثوقية تامة.
+            </p>
+          </div>
+
+          <!-- 3 Key Highlights -->
+          <div class="space-y-3">
+            <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center gap-4">
+              <div class="w-11 h-11 rounded-lg bg-cyber-green/10 border border-cyber-green/30 flex items-center justify-center text-cyber-green shrink-0">
+                <i class="fa-solid fa-user-shield text-lg"></i>
+              </div>
+              <div>
+                <h3 data-i18n="pillar1_title" class="font-bold text-white text-sm">سرية وخصوصية في التعامل</h3>
+                <p data-i18n="pillar1_desc" class="text-xs text-slate-400 mt-0.5">تعامل احترافي يحفظ خصوصيتك وبياناتك بالكامل</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center gap-4">
+              <div class="w-11 h-11 rounded-lg bg-cyber-cyan/10 border border-cyber-cyan/30 flex items-center justify-center text-cyber-cyan shrink-0">
+                <i class="fa-solid fa-microchip text-lg"></i>
+              </div>
+              <div>
+                <h3 data-i18n="pillar2_title" class="font-bold text-white text-sm">خبرة شاملة بمختلف الأنظمة</h3>
+                <p class="text-xs text-slate-400 mt-0.5" dir="ltr">Windows • Linux • Android • iOS</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center gap-4">
+              <div class="w-11 h-11 rounded-lg bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400 shrink-0">
+                <i class="fa-solid fa-bolt text-lg"></i>
+              </div>
+              <div>
+                <h3 data-i18n="pillar3_title" class="font-bold text-white text-sm">استجابة سريعة وحلول جذرية</h3>
+                <p data-i18n="pillar3_desc" class="text-xs text-slate-400 mt-0.5">تشخيص دقيق وتنفيذ مباشر للمشاكل الطارئة</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS & SERVICES MATRIX ==================== -->
+    <section id="skills" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <div class="mb-8">
+        <span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 03. EXPERTISE & CAPABILITIES</span>
+        <h2 data-i18n="skills_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">التخصصات والمهارات التقنية</h2>
+        <p data-i18n="skills_sub" class="text-slate-400 text-sm mt-1">منظومة متكاملة من المهارات والخدمات الأمنية والتقنية الاحترافية</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+        
+        <!-- Skill 1 -->
+        <div class="glass-panel rounded-2xl p-4 glow-green-hover transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-9 h-9 rounded-xl bg-cyber-green/10 border border-cyber-green/30 flex items-center justify-center text-cyber-green mb-3 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-bug-slash text-sm"></i>
+            </div>
+            <h3 data-i18n="skill1_title" class="font-display font-bold text-base text-white mb-1">الأمن السيبراني واختبار الاختراق</h3>
+            <p data-i18n="skill1_desc" class="text-slate-400 text-xs leading-relaxed mb-3">
+              فحص الأنظمة والتطبيقات لاكتشاف الثغرات الأمنية قبل استغلالها، وتقديم تقارير وحلول تحصين شاملة لحماية البيانات والخوادم.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-800/80 font-mono text-[11px]" dir="ltr">
+            <span class="px-2 py-0.5 rounded bg-slate-900 text-cyber-green">Penetration Testing</span>
+            <span class="px-2 py-0.5 rounded bg-slate-900 text-slate-300">Vulnerability Audit</span>
+          </div>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="glass-panel rounded-2xl p-4 glow-green-hover transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-9 h-9 rounded-xl bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400 mb-3 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-shield-virus text-sm"></i>
+            </div>
+            <h3 data-i18n="skill2_title" class="font-display font-bold text-base text-white mb-1">مكافحة الابتزاز الإلكتروني</h3>
+            <p data-i18n="skill2_desc" class="text-slate-400 text-xs leading-relaxed mb-3">
+              التدخل السريع والاحترافي لحماية الضحايا من التهديد والابتزاز الرقمي، تأمين الحسابات والأجهزة، وتقديم الدعم التقني اللازم بسرية تامة.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-800/80 font-mono text-[11px]" dir="ltr">
+            <span class="px-2 py-0.5 rounded bg-slate-900 text-rose-400">Anti-Extortion</span>
+            <span class="px-2 py-0.5 rounded bg-slate-900 text-slate-300">Privacy Protection</span>
+          </div>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="glass-panel rounded-2xl p-4 glow-green-hover transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-9 h-9 rounded-xl bg-cyber-cyan/10 border border-cyber-cyan/30 flex items-center justify-center text-cyber-cyan mb-3 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-microchip text-sm"></i>
+            </div>
+            <h3 data-i18n="skill3_title" class="font-display font-bold text-base text-white mb-1">الهندسة العكسية وتحليل البرمجيات</h3>
+            <p data-i18n="skill3_desc" class="text-slate-400 text-xs leading-relaxed mb-3">
+              تفكيك وتحليل التطبيقات والملفات التنفيذية لفهم آلية عملها، كشف البرمجيات الخبيثة والتجسسية، وتعديل وتحسين سلوك الأنظمة.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-800/80 font-mono text-[11px]" dir="ltr">
+            <span class="px-2 py-0.5 rounded bg-slate-900 text-cyber-cyan">Reverse Engineering</span>
+            <span class="px-2 py-0.5 rounded bg-slate-900 text-slate-300">Malware Analysis</span>
+          </div>
+        </div>
+
+        <!-- Skill 4 -->
+        <div class="glass-panel rounded-2xl p-4 glow-green-hover transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-9 h-9 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 mb-3 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-key text-sm"></i>
+            </div>
+            <h3 data-i18n="skill4_title" class="font-display font-bold text-base text-white mb-1">استعادة وتأمين الحسابات المخترقة</h3>
+            <p data-i18n="skill4_desc" class="text-slate-400 text-xs leading-relaxed mb-3">
+              استرجاع الحسابات المسروقة أو المعطلة على مختلف المنصات الاجتماعية، وتفعيل طبقات الحماية المتقدمة لمنع اختراقها مستقبلاً.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-800/80 font-mono text-[11px]" dir="ltr">
+            <span class="px-2 py-0.5 rounded bg-slate-900 text-amber-400">Account Recovery</span>
+            <span class="px-2 py-0.5 rounded bg-slate-900 text-slate-300">2FA & Hardening</span>
+          </div>
+        </div>
+
+        <!-- Skill 5 -->
+        <div class="glass-panel rounded-2xl p-4 glow-green-hover transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-9 h-9 rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400 mb-3 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-laptop-code text-sm"></i>
+            </div>
+            <h3 data-i18n="skill5_title" class="font-display font-bold text-base text-white mb-1">حلول تقنية شاملة لمختلف الأنظمة</h3>
+            <p data-i18n="skill5_desc" class="text-slate-400 text-xs leading-relaxed mb-3">
+              تشخيص وإصلاح جميع الأعطال البرمجية ومشاكل النظام والأداء على أنظمة الكمبيوتر والهواتف الذكية باحترافية عالية.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-800/80 font-mono text-[11px]" dir="ltr">
+            <span class="px-2 py-0.5 rounded bg-slate-900 text-purple-400">Windows / Linux</span>
+            <span class="px-2 py-0.5 rounded bg-slate-900 text-slate-300">Android / iOS</span>
+          </div>
+        </div>
+
+        <!-- Skill 6 -->
+        <div class="glass-panel rounded-2xl p-4 glow-green-hover transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-9 h-9 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 mb-3 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-network-wired text-sm"></i>
+            </div>
+            <h3 data-i18n="skill6_title" class="font-display font-bold text-base text-white mb-1">تأمين الشبكات والخصوصية الرقمية</h3>
+            <p data-i18n="skill6_desc" class="text-slate-400 text-xs leading-relaxed mb-3">
+              فحص الأجهزة للتأكد من خلوها من ملفات التجسس أو الاختراق، وتأمين الاتصال والشبكات المنزلية والخاصة ضد التتبع.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-800/80 font-mono text-[11px]" dir="ltr">
+            <span class="px-2 py-0.5 rounded bg-slate-900 text-emerald-400">Device Audit</span>
+            <span class="px-2 py-0.5 rounded bg-slate-900 text-slate-300">OSINT & OPSEC</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== STATS ==================== -->
+    <section id="stats" class="max-w-6xl mx-auto px-4 sm:px-6 py-6"><div class="grid grid-cols-2 lg:grid-cols-4 gap-4"><div class="glass-panel rounded-2xl p-5 text-center"><i class="fa-solid fa-clock-rotate-left text-cyber-cyan mb-2"></i>
+<div class="font-mono font-bold text-3xl sm:text-4xl text-cyber-green" dir="ltr"><span class="counter" data-count="11">0</span>+</div>
+<p data-i18n="st1" class="text-slate-400 text-xs sm:text-sm mt-1">سنة خبرة</p></div><div class="glass-panel rounded-2xl p-5 text-center"><i class="fa-solid fa-layer-group text-cyber-cyan mb-2"></i>
+<div class="font-mono font-bold text-3xl sm:text-4xl text-cyber-green" dir="ltr"><span class="counter" data-count="12">0</span></div>
+<p data-i18n="st2" class="text-slate-400 text-xs sm:text-sm mt-1">خدمة رقمية وتقنية</p></div><div class="glass-panel rounded-2xl p-5 text-center"><i class="fa-solid fa-microchip text-cyber-cyan mb-2"></i>
+<div class="font-mono font-bold text-3xl sm:text-4xl text-cyber-green" dir="ltr"><span class="counter" data-count="4">0</span></div>
+<p data-i18n="st3" class="text-slate-400 text-xs sm:text-sm mt-1">أنظمة تشغيل</p></div><div class="glass-panel rounded-2xl p-5 text-center"><i class="fa-solid fa-user-shield text-cyber-cyan mb-2"></i>
+<div class="font-mono font-bold text-3xl sm:text-4xl text-cyber-green" dir="ltr"><span class="counter" data-count="100">0</span>%</div>
+<p data-i18n="st4" class="text-slate-400 text-xs sm:text-sm mt-1">سرية وخصوصية</p></div></div></section>
+
+        <!-- ==================== PROCESS / TOOLS / TIPS / FAQ ==================== -->
+    <section id="process" class="max-w-6xl mx-auto px-4 sm:px-6 py-8"><div class="mb-6"><span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 04. HOW I WORK</span>
+<h2 data-i18n="proc_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">كيف أشتغل؟</h2>
+<p data-i18n="proc_sub" class="text-slate-400 text-sm mt-1">أربع خطوات واضحة من أول تواصل حتى التسليم</p></div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4"><div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 relative"><span class="absolute top-3 left-4 font-mono text-3xl font-bold text-cyber-green/20" dir="ltr">01</span>
+<div class="w-10 h-10 mx-auto rounded-xl bg-cyber-green/10 border border-cyber-green/30 flex items-center justify-center text-cyber-green mb-3"><i class="fa-solid fa-comments"></i></div>
+<h3 data-i18n="pr1" class="font-display font-bold text-white text-sm sm:text-base mb-1">تواصل معي</h3><p data-i18n="pr1d" class="text-slate-400 text-xs sm:text-sm leading-relaxed">اشرح حالتك عبر واتساب أو الإيميل أو تيليجرام بالتفصيل.</p></div><div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 relative"><span class="absolute top-3 left-4 font-mono text-3xl font-bold text-cyber-green/20" dir="ltr">02</span>
+<div class="w-10 h-10 mx-auto rounded-xl bg-cyber-green/10 border border-cyber-green/30 flex items-center justify-center text-cyber-green mb-3"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+<h3 data-i18n="pr2" class="font-display font-bold text-white text-sm sm:text-base mb-1">تشخيص الحالة</h3><p data-i18n="pr2d" class="text-slate-400 text-xs sm:text-sm leading-relaxed">أحلل المشكلة بدقة وأحدد الحل الأنسب والخطوات المطلوبة.</p></div><div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 relative"><span class="absolute top-3 left-4 font-mono text-3xl font-bold text-cyber-green/20" dir="ltr">03</span>
+<div class="w-10 h-10 mx-auto rounded-xl bg-cyber-green/10 border border-cyber-green/30 flex items-center justify-center text-cyber-green mb-3"><i class="fa-solid fa-gears"></i></div>
+<h3 data-i18n="pr3" class="font-display font-bold text-white text-sm sm:text-base mb-1">التنفيذ بسرية</h3><p data-i18n="pr3d" class="text-slate-400 text-xs sm:text-sm leading-relaxed">أنفذ الحل باحترافية مع الحفاظ التام على خصوصيتك وبياناتك.</p></div><div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 relative"><span class="absolute top-3 left-4 font-mono text-3xl font-bold text-cyber-green/20" dir="ltr">04</span>
+<div class="w-10 h-10 mx-auto rounded-xl bg-cyber-green/10 border border-cyber-green/30 flex items-center justify-center text-cyber-green mb-3"><i class="fa-solid fa-circle-check"></i></div>
+<h3 data-i18n="pr4" class="font-display font-bold text-white text-sm sm:text-base mb-1">التسليم والمتابعة</h3><p data-i18n="pr4d" class="text-slate-400 text-xs sm:text-sm leading-relaxed">أتأكد من النتيجة وأقدم لك الدعم والنصائح لتفادي تكرار المشكلة.</p></div></div></section>
+
+    <!-- ==================== INTERACTIVE TERMINAL SECTION ==================== -->
+    <section id="terminal-section" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <div class="mb-6">
+        <span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 05. INTERACTIVE SHELL</span>
+        <h2 data-i18n="terminal_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">الطرفية التفاعلية (Live Terminal)</h2>
+        <p data-i18n="terminal_sub" class="text-slate-400 text-sm mt-1">اكتب أمراً أو اضغط على أحد الأوامر الجاهزة بالأسفل لاستكشاف بيانات MAX TECH</p>
+      </div>
+
+      <!-- Terminal Window -->
+      <div class="keep-dark rounded-2xl overflow-hidden border border-slate-700/90 bg-[#050811] shadow-2xl glow-green">
+        <!-- Terminal Top Bar -->
+        <div class="bg-slate-900/95 px-4 py-3 border-b border-slate-800 flex items-center justify-between" dir="ltr">
+          <div class="flex items-center gap-2">
+            <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+            <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+            <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+          </div>
+          <span class="font-mono text-xs text-slate-400">maxtech@cyber-sec: ~ (zsh)</span>
+          <button id="clearTermBtn" type="button" onclick="runQuickCommand('clear')" class="font-mono text-xs text-slate-400 hover:text-cyber-green transition-colors">clear</button>
+        </div>
+
+        <!-- Quick Command Chips -->
+        <div class="bg-slate-900/50 px-4 py-2.5 border-b border-slate-800/80 flex flex-wrap items-center gap-2" dir="ltr">
+          <span class="font-mono text-xs text-slate-500 mr-1">Commands:</span>
+          <button type="button" onclick="runQuickCommand('help')" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-cyber-green/20 text-cyber-green font-mono text-xs border border-slate-700 hover:border-cyber-green/50 transition-all">help</button>
+          <button type="button" onclick="runQuickCommand('kali')" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-sky-500/20 text-sky-400 font-mono text-xs border border-slate-700 hover:border-sky-500/50 transition-all">kali</button>
+          <button type="button" onclick="runQuickCommand('msfconsole')" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-blue-500/20 text-blue-400 font-mono text-xs border border-slate-700 hover:border-blue-500/50 transition-all">msfconsole</button>
+          <button type="button" onclick="runQuickCommand('nmap')" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-cyber-green/20 text-cyber-green font-mono text-xs border border-slate-700 hover:border-cyber-green/50 transition-all">nmap</button>
+          <button type="button" onclick="runQuickCommand('whoami')" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-cyber-cyan/20 text-cyber-cyan font-mono text-xs border border-slate-700 hover:border-cyber-cyan/50 transition-all">whoami</button>
+          <button type="button" onclick="runQuickCommand('skills')" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-cyber-green/20 text-cyber-green font-mono text-xs border border-slate-700 hover:border-cyber-green/50 transition-all">skills</button>
+          <button type="button" onclick="runQuickCommand('anti-extortion')" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-rose-500/20 text-rose-400 font-mono text-xs border border-slate-700 hover:border-rose-500/50 transition-all">anti-extortion</button>
+          <button type="button" onclick="runQuickCommand('socials')" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-cyber-cyan/20 text-cyber-cyan font-mono text-xs border border-slate-700 hover:border-cyber-cyan/50 transition-all">socials</button>
+          <button type="button" onclick="runQuickCommand('clear')" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 font-mono text-xs border border-slate-700 transition-all">clear</button>
+        </div>
+
+        <!-- Terminal Output Area -->
+        <div id="terminalOutput" class="p-4 sm:p-6 font-mono text-xs sm:text-sm h-72 sm:h-80 overflow-y-auto space-y-3 leading-relaxed" dir="ltr">
+          <div class="text-slate-400">
+            Welcome to <span class="text-cyber-green font-bold">MAX TECH Security Shell v2.6</span>.<br>
+            Type <span class="text-cyber-cyan">'help'</span> to view available commands or click any command button above.
+          </div>
+        </div>
+
+        <!-- Terminal Input Line -->
+        <form id="terminalForm" class="px-4 sm:px-6 py-3.5 bg-slate-950/90 border-t border-slate-800/80 flex items-center gap-2 font-mono text-xs sm:text-sm" dir="ltr">
+          <span class="text-cyber-green font-bold shrink-0">maxtech@kali:~$</span>
+          <input type="text" id="terminalInput" autocomplete="off" spellcheck="false" placeholder="Enter command (e.g., help, skills, socials)..." 
+                 class="w-full bg-transparent text-white focus:outline-none placeholder-slate-600" />
+          <button type="submit" class="px-3 py-1 rounded bg-cyber-green/15 text-cyber-green hover:bg-cyber-green hover:text-cyber-bg text-xs font-bold transition-colors">
+            RUN
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <section id="tools" class="max-w-6xl mx-auto px-4 sm:px-6 py-12"><div class="mb-8"><span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 06. SECURITY TOOLKIT</span>
+<h2 data-i18n="tools_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">🧰 أدوات أمنية مجانية</h2>
+<p data-i18n="tools_sub" class="text-slate-400 text-sm mt-1">الأدوات تعمل داخل متصفحك، ولا تتصل بخدمات خارجية إلا إذا أوضحت الأداة ذلك</p></div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+<a href="tools.html#gen" onclick="this.href='tools.html?lang='+(typeof currentLang!=='undefined'?currentLang:'ar')+'#gen'" class="glass-panel rounded-2xl p-4 glow-green-hover transition-all flex flex-col items-center gap-2 text-center text-sm font-semibold text-white"><i class="fa-solid fa-key text-cyber-green text-xl"></i><span data-en="Password generator">مولّد كلمات المرور</span></a>
+<a href="tools.html#strength" onclick="this.href='tools.html?lang='+(typeof currentLang!=='undefined'?currentLang:'ar')+'#strength'" class="glass-panel rounded-2xl p-4 glow-green-hover transition-all flex flex-col items-center gap-2 text-center text-sm font-semibold text-white"><i class="fa-solid fa-gauge-high text-cyber-green text-xl"></i><span data-en="Strength checker">فاحص قوة كلمة المرور</span></a>
+<a href="tools.html#link" onclick="this.href='tools.html?lang='+(typeof currentLang!=='undefined'?currentLang:'ar')+'#link'" class="glass-panel rounded-2xl p-4 glow-green-hover transition-all flex flex-col items-center gap-2 text-center text-sm font-semibold text-white"><i class="fa-solid fa-link text-cyber-green text-xl"></i><span data-en="Link checker">فاحص الروابط المشبوهة</span></a>
+<a href="tools.html#sextortion" onclick="this.href='tools.html?lang='+(typeof currentLang!=='undefined'?currentLang:'ar')+'#sextortion'" class="glass-panel rounded-2xl p-4 glow-green-hover transition-all flex flex-col items-center gap-2 text-center text-sm font-semibold text-white"><i class="fa-solid fa-shield-halved text-cyber-green text-xl"></i><span data-en="Extortion help">مساعد حالات الابتزاز</span></a>
+</div><div class="mt-4 text-center"><a href="tools.html" onclick="this.href='tools.html?lang='+(typeof currentLang!=='undefined'?currentLang:'ar')" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-cyber-green/10 hover:bg-cyber-green text-cyber-green hover:text-cyber-bg border border-cyber-green/40 text-xs font-semibold transition-all"><i class="fa-solid fa-toolbox text-[11px]"></i>كل الأدوات</a></div></section>
+
+    <section id="tips" class="max-w-6xl mx-auto px-4 sm:px-6 py-8"><div class="mb-6"><span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 07. SECURITY TIPS</span>
+<h2 data-i18n="tips_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">🛡️ نصائح أمنية سريعة</h2>
+<p data-i18n="tips_sub" class="text-slate-400 text-sm mt-1">عادات بسيطة تحميك من معظم حالات الاختراق والاحتيال</p></div>
+<div class="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4"><div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300"><div class="flex flex-col items-center gap-2.5"><div class="w-10 h-10 mx-auto rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400"><i class="fa-solid fa-mobile-screen-button"></i></div>
+<div><h3 data-i18n="tp1" class="font-display font-bold text-white text-sm sm:text-base mb-1">فعّل التحقق بخطوتين (2FA)</h3><p data-i18n="tp1d" class="text-slate-400 text-xs sm:text-sm leading-relaxed">أضف طبقة حماية ثانية لكل حساب مهم، وفضّل تطبيق المصادقة على الرسائل النصية.</p></div></div></div><div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300"><div class="flex flex-col items-center gap-2.5"><div class="w-10 h-10 mx-auto rounded-xl bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400"><i class="fa-solid fa-fish"></i></div>
+<div><h3 data-i18n="tp2" class="font-display font-bold text-white text-sm sm:text-base mb-1">احذر روابط التصيّد</h3><p data-i18n="tp2d" class="text-slate-400 text-xs sm:text-sm leading-relaxed">لا تضغط على روابط مجهولة ولا تدخل بياناتك في صفحات وصلتك برسالة غير موثوقة.</p></div></div></div><div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300"><div class="flex flex-col items-center gap-2.5"><div class="w-10 h-10 mx-auto rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400"><i class="fa-solid fa-key"></i></div>
+<div><h3 data-i18n="tp3" class="font-display font-bold text-white text-sm sm:text-base mb-1">كلمة مرور فريدة لكل حساب</h3><p data-i18n="tp3d" class="text-slate-400 text-xs sm:text-sm leading-relaxed">استخدم كلمات طويلة ومختلفة، ويفيدك مدير كلمات مرور موثوق لتخزينها.</p></div></div></div><div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300"><div class="flex flex-col items-center gap-2.5"><div class="w-10 h-10 mx-auto rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400"><i class="fa-solid fa-arrows-rotate"></i></div>
+<div><h3 data-i18n="tp4" class="font-display font-bold text-white text-sm sm:text-base mb-1">حدّث أنظمتك وتطبيقاتك</h3><p data-i18n="tp4d" class="text-slate-400 text-xs sm:text-sm leading-relaxed">التحديثات تسدّ ثغرات أمنية معروفة، فلا تؤجلها.</p></div></div></div><div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300"><div class="flex flex-col items-center gap-2.5"><div class="w-10 h-10 mx-auto rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400"><i class="fa-solid fa-wifi"></i></div>
+<div><h3 data-i18n="tp5" class="font-display font-bold text-white text-sm sm:text-base mb-1">احذر الشبكات العامة</h3><p data-i18n="tp5d" class="text-slate-400 text-xs sm:text-sm leading-relaxed">تجنب تسجيل الدخول للحسابات الحساسة عبر شبكات عامة غير موثوقة.</p></div></div></div><div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300"><div class="flex flex-col items-center gap-2.5"><div class="w-10 h-10 mx-auto rounded-xl bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+<div><h3 data-i18n="tp6" class="font-display font-bold text-white text-sm sm:text-base mb-1">انسخ بياناتك احتياطياً</h3><p data-i18n="tp6d" class="text-slate-400 text-xs sm:text-sm leading-relaxed">احتفظ بنسخة احتياطية من ملفاتك وصورك المهمة في مكان منفصل وآمن.</p></div></div></div></div>
+<div class="mt-6 rounded-2xl p-5 bg-rose-500/10 border border-rose-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div class="flex items-start gap-3"><i class="fa-solid fa-triangle-exclamation text-rose-400 mt-1"></i><div><h3 data-i18n="tp_em" class="font-bold text-rose-400 text-base">تتعرض للابتزاز الإلكتروني؟</h3>
+<p data-i18n="tp_emd" class="text-slate-300 text-sm mt-1">لا تدفع أي مبلغ، ولا تحذف المحادثات أو الأدلة، والتقط لقطات شاشة، ثم تواصل معي فوراً.</p></div></div>
+<a href="https://wa.me/963934668557" target="_blank" rel="noopener noreferrer" class="shrink-0 px-5 py-2.5 rounded-xl bg-rose-500 hover:brightness-110 font-bold text-sm flex items-center justify-center gap-2 transition-all" style="color:#fff"><i class="fa-brands fa-whatsapp"></i><span data-i18n="tp_btn" class="">تواصل الآن</span></a></div></section>
+
+    <section id="faq" class="max-w-6xl mx-auto px-4 sm:px-6 py-8"><div class="mb-6"><span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 08. FAQ</span>
+<h2 data-i18n="faq_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">❓ أسئلة شائعة</h2>
+<p data-i18n="faq_sub" class="text-slate-400 text-sm mt-1">إجابات سريعة على أكثر الأسئلة تكراراً</p></div>
+<div class="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
+<button type="button" class="faq-card relative w-full glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group flex flex-col items-center justify-center gap-3" aria-haspopup="dialog" aria-controls="faqModal"><i class="fa-solid fa-plus absolute top-2.5 left-2.5 text-[10px] text-cyber-green/70" aria-hidden="true"></i>
+<div class="faq-ic w-10 h-10 mx-auto rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 group-hover:scale-110 transition-transform"><i class="fa-solid fa-lock"></i></div>
+<span data-i18n="fq1" class="faq-q block font-display font-bold text-white text-sm sm:text-base leading-snug">هل بياناتي وحالتي سرية؟</span>
+<p data-i18n="fa1" class="faq-a hidden">أتعامل مع معلوماتك بسرية وأستخدمها لمتابعة طلبك فقط. إذا اخترت واتساب أو البريد، فستُرسل الرسالة عبر الخدمة المختارة وتخضع لسياساتها.</p></button>
+<button type="button" class="faq-card relative w-full glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group flex flex-col items-center justify-center gap-3" aria-haspopup="dialog" aria-controls="faqModal"><i class="fa-solid fa-plus absolute top-2.5 left-2.5 text-[10px] text-cyber-green/70" aria-hidden="true"></i>
+<div class="faq-ic w-10 h-10 mx-auto rounded-xl bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400 group-hover:scale-110 transition-transform"><i class="fa-solid fa-shield-halved"></i></div>
+<span data-i18n="fq2" class="faq-q block font-display font-bold text-white text-sm sm:text-base leading-snug">شو أعمل إذا تعرضت للابتزاز؟</span>
+<p data-i18n="fa2" class="faq-a hidden">لا تدفع أي مبلغ ولا تحذف المحادثات أو الأدلة، وخذ لقطات شاشة، وتواصل معي فوراً لتأمين حساباتك وأجهزتك.</p></button>
+<button type="button" class="faq-card relative w-full glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group flex flex-col items-center justify-center gap-3" aria-haspopup="dialog" aria-controls="faqModal"><i class="fa-solid fa-plus absolute top-2.5 left-2.5 text-[10px] text-cyber-green/70" aria-hidden="true"></i>
+<div class="faq-ic w-10 h-10 mx-auto rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 group-hover:scale-110 transition-transform"><i class="fa-solid fa-key"></i></div>
+<span data-i18n="fq3" class="faq-q block font-display font-bold text-white text-sm sm:text-base leading-snug">هل فيك تسترجع حسابي المخترق؟</span>
+<p data-i18n="fa3" class="faq-a hidden">أعمل على استرجاع الحسابات المسروقة أو المعطلة على مختلف المنصات وتأمينها، ونجاح العملية يعتمد على حالة الحساب وسياسة المنصة.</p></button>
+<button type="button" class="faq-card relative w-full glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group flex flex-col items-center justify-center gap-3" aria-haspopup="dialog" aria-controls="faqModal"><i class="fa-solid fa-plus absolute top-2.5 left-2.5 text-[10px] text-cyber-green/70" aria-hidden="true"></i>
+<div class="faq-ic w-10 h-10 mx-auto rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 group-hover:scale-110 transition-transform"><i class="fa-solid fa-list-check"></i></div>
+<span data-i18n="fq4" class="faq-q block font-display font-bold text-white text-sm sm:text-base leading-snug">شو لازم جهّز قبل ما أتواصل معك؟</span>
+<p data-i18n="fa4" class="faq-a hidden">نوع المشكلة، اسم المنصة أو الجهاز، ما الذي حدث ومتى، ولقطات شاشة إن وُجدت.</p></button>
+<button type="button" class="faq-card relative w-full glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group flex flex-col items-center justify-center gap-3" aria-haspopup="dialog" aria-controls="faqModal"><i class="fa-solid fa-plus absolute top-2.5 left-2.5 text-[10px] text-cyber-green/70" aria-hidden="true"></i>
+<div class="faq-ic w-10 h-10 mx-auto rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400 group-hover:scale-110 transition-transform"><i class="fa-solid fa-comments"></i></div>
+<span data-i18n="fq5" class="faq-q block font-display font-bold text-white text-sm sm:text-base leading-snug">كيف بقدر أتواصل معك؟</span>
+<p data-i18n="fa5" class="faq-a hidden">عبر واتساب أو البريد الإلكتروني أو تيليجرام، وكلها موجودة بقسم التواصل أسفل الصفحة.</p></button>
+<button type="button" class="faq-card relative w-full glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group flex flex-col items-center justify-center gap-3" aria-haspopup="dialog" aria-controls="faqModal"><i class="fa-solid fa-plus absolute top-2.5 left-2.5 text-[10px] text-cyber-green/70" aria-hidden="true"></i>
+<div class="faq-ic w-10 h-10 mx-auto rounded-xl bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 group-hover:scale-110 transition-transform"><i class="fa-solid fa-clock"></i></div>
+<span data-i18n="fq6" class="faq-q block font-display font-bold text-white text-sm sm:text-base leading-snug">كم يستغرق تنفيذ الطلب؟</span>
+<p data-i18n="fa6" class="faq-a hidden">يختلف حسب نوع الحالة وتعقيدها، والحالات الطارئة مثل الابتزاز لها أولوية بالاستجابة.</p></button>
+</div>
+<div id="faqModal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="faqModalQ">
+<div id="faqBackdrop" class="absolute inset-0 bg-slate-950/70 backdrop-blur-sm"></div>
+<div class="faq-box relative glass-panel rounded-2xl p-5 sm:p-6 w-full max-w-md border border-cyber-green/30 glow-green max-h-[85vh] overflow-y-auto">
+<button id="faqClose" type="button" class="absolute top-3 left-3 w-8 h-8 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700/80 flex items-center justify-center transition-colors" aria-label="إغلاق"><i class="fa-solid fa-xmark text-sm"></i></button>
+<div id="faqModalIcon" class="w-11 h-11 rounded-xl flex items-center justify-center mb-3"></div>
+<h3 id="faqModalQ" class="font-display font-bold text-white text-base sm:text-lg mb-2 pr-1 pl-8"></h3>
+<p id="faqModalA" class="text-slate-400 text-sm leading-relaxed"></p>
+<a id="faqCta" href="#contact" class="mt-5 w-full px-5 py-2.5 rounded-xl bg-cyber-green/15 hover:bg-cyber-green text-cyber-green hover:text-slate-950 font-bold text-sm flex items-center justify-center gap-2 transition-colors"><i class="fa-solid fa-paper-plane"></i><span data-i18n="tp_btn">تواصل الآن</span></a>
+</div></div></section>
+
+    <!-- ==================== DIRECT CONTACT & TICKET DISPATCH ==================== -->
+    <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <div class="glass-panel rounded-2xl p-6 sm:p-10 border border-slate-800 relative overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          
+          <!-- Contact Info (5 cols) -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 09. SECURE CONTACT</span>
+              <h2 data-i18n="contact_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">تواصل مباشر وطلب مساعدة</h2>
+              <p data-i18n="contact_sub" class="text-slate-400 text-sm leading-relaxed mt-2">
+                هل تواجه مشكلة تقنية معقدة، اختراق حساب، أو حالة ابتزاز إلكتروني؟ جهّز رسالتك من هنا وأرسلها مباشرة عبر واتساب أو البريد الإلكتروني.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <a href="https://wa.me/963934668557" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="glass-panel rounded-2xl p-4 text-center border border-slate-800 hover:border-emerald-500/50 transition-colors flex flex-col items-center gap-2 group">
+                <i class="fa-brands fa-whatsapp text-emerald-400 text-2xl"></i>
+                <span data-i18n="wa_label" class="block font-display font-bold text-white text-sm">WhatsApp</span>
+                <span data-i18n="wa_desc" class="block text-xs text-slate-400 leading-relaxed">تواصل مباشر عبر رقم الهاتف على واتساب</span>
+                <span data-i18n="wa_btn" class="mt-auto w-full px-3 py-2 rounded-lg bg-emerald-500/15 text-emerald-400 group-hover:bg-emerald-500 group-hover:text-white text-xs font-bold transition-colors">محادثة واتساب</span>
+              </a>
+              <a href="mailto:max.xx7xx@mail.ru?subject=%D8%B7%D9%84%D8%A8%20%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%88%D8%AF%D8%B9%D9%85%20%D8%AA%D9%82%D9%86%D9%8A%20-%20MAX%20TECH" aria-label="Email" class="glass-panel rounded-2xl p-4 text-center border border-slate-800 hover:border-cyber-cyan/50 transition-colors flex flex-col items-center gap-2 group">
+                <i class="fa-solid fa-envelope text-cyber-cyan text-2xl"></i>
+                <span data-i18n="email_label" class="block font-display font-bold text-white text-sm">Email</span>
+                <span data-i18n="email_desc" class="block text-xs text-slate-400 leading-relaxed">تواصل عبر البريد الإلكتروني الرسمي</span>
+                <span data-i18n="email_btn" class="mt-auto w-full px-3 py-2 rounded-lg bg-cyber-cyan/15 text-cyber-cyan group-hover:bg-cyber-cyan group-hover:text-cyber-bg text-xs font-bold transition-colors">مراسلة مباشرة</span>
+              </a>
+            </div>
+            <div class="p-4 rounded-xl bg-cyber-green/5 border border-cyber-green/20 text-xs text-slate-300 leading-relaxed flex items-start gap-3">
+              <i class="fa-solid fa-circle-info text-cyber-green mt-0.5 text-sm"></i>
+              <span data-i18n="privacy_note">جميع الاستفسارات وتُعامل معلوماتك بسرية، وتُستخدم فقط لمتابعة طلبك. عند التواصل عبر واتساب أو البريد، تنتقل الرسالة عبر الخدمة التي تختارها وتخضع لسياساتها.</span>
+            </div>
+          </div>
+
+          <!-- Interactive Ticket Form (7 cols) -->
+          <div class="lg:col-span-7 bg-slate-950/70 rounded-2xl p-6 border border-slate-800/90">
+            <form id="contactForm" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="senderName" data-i18n="form_name_label" class="block text-xs font-semibold text-slate-300 mb-1.5">الاسم أو اللقب</label>
+                  <input type="text" id="senderName" required placeholder="أدخل اسمك..." 
+                         class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700/80 text-white text-sm focus:outline-none focus:border-cyber-green transition-colors" />
+                </div>
+
+                <div>
+                  <label id="catLabel" for="ddBtn" data-i18n="form_cat_label" class="block text-xs font-semibold text-slate-300 mb-1.5">نوع الطلب / الحالة</label>
+                  <div id="catWrap" class="relative">
+                    <select id="issueCategory" class="sr-only" tabindex="-1" aria-hidden="true">
+                    <option value="anti_extortion" data-i18n="cat_1">مكافحة ابتزاز إلكتروني (طارئ)</option>
+                    <option value="account_recovery" data-i18n="cat_2">استعادة حساب مخترق / معطل</option>
+                    <option value="removal" data-i18n="cat_7">إزالة حساب منتحل أو مبتز</option>
+                    <option value="tech_fix" data-i18n="cat_5">حل مشكلة تقنية</option>
+                    <option value="dev" data-i18n="cat_8">برمجة وتطوير مواقع وتطبيقات</option>
+                    <option value="growth" data-i18n="cat_10">زيادة متابعين ونمو الحسابات</option>
+                    <option value="verify" data-i18n="cat_11">توثيق حسابات السوشيال ميديا</option>
+                    <option value="design" data-i18n="cat_12">تصميم ومونتاج احترافي</option>
+                    <option value="topup" data-i18n="cat_14">شحن عملات وبرامج وألعاب</option>
+                    <option value="other" data-i18n="cat_6">استشارة عامة / أخرى</option>
+                  </select>
+<button type="button" id="ddBtn" aria-haspopup="listbox" aria-expanded="false" aria-controls="ddList"><i aria-hidden="true"></i><span></span><i class="fa-solid fa-chevron-down dd-arrow" aria-hidden="true"></i></button>
+<div id="ddList" role="listbox" tabindex="-1" aria-labelledby="catLabel"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <label for="senderMessage" data-i18n="form_msg_label" class="block text-xs font-semibold text-slate-300 mb-1.5">تفاصيل المشكلة أو الاستفسار</label>
+                <textarea id="senderMessage" rows="4" required placeholder="اشرح المشكلة بإيجاز ووضوح (نوع الجهاز أو الحساب، وما الذي حدث)..." 
+                          class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700/80 text-white text-sm focus:outline-none focus:border-cyber-green transition-colors resize-none"></textarea>
+              </div>
+
+              <div class="flex flex-wrap items-end justify-center gap-2 pt-2">
+                <div class="flex flex-col items-center gap-2"><button type="button" id="copyTicketBtn" class="inline-flex items-center gap-1.5 py-1 px-3 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-[11px] font-semibold transition-colors" title="نسخ الرسالة"><i class="fa-regular fa-copy"></i><span data-en="Copy">نسخ</span></button><button type="submit" class="py-2 px-4 rounded-full bg-emerald-500 text-slate-950 font-display font-bold text-xs hover:brightness-110 transition-all flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/20">
+                  <i class="fa-brands fa-whatsapp text-sm"></i>
+                  <span data-i18n="send_wa">إرسال عبر واتساب</span>
+                </button></div>
+                <a href="mailto:max.xx7xx@mail.ru" id="sendEmailBtn" class="py-2 px-4 rounded-full bg-cyber-cyan/10 hover:bg-cyber-cyan text-cyber-cyan hover:text-cyber-bg border border-cyber-cyan/40 font-semibold text-xs transition-colors flex items-center justify-center gap-2">
+                  <i class="fa-solid fa-envelope"></i>
+                  <span data-i18n="send_email">إرسال عبر الإيميل</span>
+                </a>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SOCIAL MEDIA & ACCOUNTS ==================== -->
+    <section id="socials" class="max-w-6xl mx-auto px-4 sm:px-6 py-8 pb-20">
+      <div class="mb-6">
+        <span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 10. VERIFIED CHANNELS</span>
+        <h2 data-i18n="socials_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">الحسابات الرسمية ومنصات التواصل</h2>
+        <p data-i18n="socials_sub" class="text-slate-400 text-sm mt-1">اضغط على أي منصة للانتقال مباشرة إلى الحساب الرسمي الموثق</p>
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
+        
+        <!-- Telegram -->
+        <a href="https://t.me/xx7xx_exe" target="_blank" rel="noopener noreferrer" class="relative glass-panel rounded-2xl p-4 sm:p-5 text-center border border-slate-800 hover:border-sky-400/60 hover:-translate-y-0.5 transition-all flex flex-col items-center gap-2.5 group">
+          <div class="flex flex-col items-center gap-2.5 min-w-0 w-full">
+            <div class="w-11 h-11 mx-auto rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center text-xl group-hover:bg-sky-500 group-hover:text-white transition-colors">
+              <i class="fa-brands fa-telegram"></i>
+            </div>
+            <div class="min-w-0 w-full">
+              <h3 class="font-bold text-white text-sm sm:text-base group-hover:text-sky-400 transition-colors">Telegram</h3>
+              <p class="font-mono text-xs text-slate-400 truncate" dir="ltr">@xx7xx_exe</p>
+            </div>
+          </div>
+          <span class="absolute top-2.5 left-2.5 w-7 h-7 rounded-lg bg-slate-900 group-hover:bg-sky-500/20 text-slate-400 group-hover:text-sky-400 border border-slate-700/80 flex items-center justify-center transition-colors shrink-0">
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+          </span>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://instagram.com/xx7xx.exe" target="_blank" rel="noopener noreferrer" class="relative glass-panel rounded-2xl p-4 sm:p-5 text-center border border-slate-800 hover:border-pink-500/60 hover:-translate-y-0.5 transition-all flex flex-col items-center gap-2.5 group">
+          <div class="flex flex-col items-center gap-2.5 min-w-0 w-full">
+            <div class="w-11 h-11 mx-auto rounded-xl bg-pink-500/15 text-pink-400 flex items-center justify-center text-xl group-hover:bg-pink-500 group-hover:text-white transition-colors">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+            <div class="min-w-0 w-full">
+              <h3 class="font-bold text-white text-sm sm:text-base group-hover:text-pink-400 transition-colors">Instagram</h3>
+              <p class="font-mono text-xs text-slate-400 truncate" dir="ltr">xx7xx.exe</p>
+            </div>
+          </div>
+          <span class="absolute top-2.5 left-2.5 w-7 h-7 rounded-lg bg-slate-900 group-hover:bg-pink-500/20 text-slate-400 group-hover:text-pink-400 border border-slate-700/80 flex items-center justify-center transition-colors shrink-0">
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+          </span>
+        </a>
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/963934668557" target="_blank" rel="noopener noreferrer" class="relative glass-panel rounded-2xl p-4 sm:p-5 text-center border border-slate-800 hover:border-emerald-500/60 hover:-translate-y-0.5 transition-all flex flex-col items-center gap-2.5 group">
+          <div class="flex flex-col items-center gap-2.5 min-w-0 w-full">
+            <div class="w-11 h-11 mx-auto rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-xl group-hover:bg-emerald-500 group-hover:text-white transition-colors">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div class="min-w-0 w-full">
+              <h3 class="font-bold text-white text-sm sm:text-base group-hover:text-emerald-400 transition-colors">WhatsApp</h3>
+              <p class="font-mono text-xs text-slate-400 truncate" dir="ltr">xx7xx_exe</p>
+            </div>
+          </div>
+          <span class="absolute top-2.5 left-2.5 w-7 h-7 rounded-lg bg-slate-900 group-hover:bg-emerald-500/20 text-slate-400 group-hover:text-emerald-400 border border-slate-700/80 flex items-center justify-center transition-colors shrink-0">
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+          </span>
+        </a>
+
+        <!-- GitHub -->
+        <a href="https://github.com/xx7xx-exe" target="_blank" rel="noopener noreferrer" class="relative glass-panel rounded-2xl p-4 sm:p-5 text-center border border-slate-800 hover:border-slate-400/60 hover:-translate-y-0.5 transition-all flex flex-col items-center gap-2.5 group">
+          <div class="flex flex-col items-center gap-2.5 min-w-0 w-full">
+            <div class="w-11 h-11 mx-auto rounded-xl bg-slate-700/30 text-slate-200 flex items-center justify-center text-xl group-hover:bg-white group-hover:text-slate-950 transition-colors">
+              <i class="fa-brands fa-github"></i>
+            </div>
+            <div class="min-w-0 w-full">
+              <h3 class="font-bold text-white text-sm sm:text-base group-hover:text-slate-200 transition-colors">GitHub</h3>
+              <p class="font-mono text-xs text-slate-400 truncate" dir="ltr">xx7xx-exe</p>
+            </div>
+          </div>
+          <span class="absolute top-2.5 left-2.5 w-7 h-7 rounded-lg bg-slate-900 group-hover:bg-slate-700 text-slate-400 group-hover:text-white border border-slate-700/80 flex items-center justify-center transition-colors shrink-0">
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+          </span>
+        </a>
+
+        <!-- YouTube -->
+        <a href="https://youtube.com/@xx7xx_exe" target="_blank" rel="noopener noreferrer" class="relative glass-panel rounded-2xl p-4 sm:p-5 text-center border border-slate-800 hover:border-red-500/60 hover:-translate-y-0.5 transition-all flex flex-col items-center gap-2.5 group">
+          <div class="flex flex-col items-center gap-2.5 min-w-0 w-full">
+            <div class="w-11 h-11 mx-auto rounded-xl bg-red-500/15 text-red-400 flex items-center justify-center text-xl group-hover:bg-red-500 group-hover:text-white transition-colors">
+              <i class="fa-brands fa-youtube"></i>
+            </div>
+            <div class="min-w-0 w-full">
+              <h3 class="font-bold text-white text-sm sm:text-base group-hover:text-red-400 transition-colors">YouTube</h3>
+              <p class="font-mono text-xs text-slate-400 truncate" dir="ltr">@xx7xx_exe</p>
+            </div>
+          </div>
+          <span class="absolute top-2.5 left-2.5 w-7 h-7 rounded-lg bg-slate-900 group-hover:bg-red-500/20 text-slate-400 group-hover:text-red-400 border border-slate-700/80 flex items-center justify-center transition-colors shrink-0">
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+          </span>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/exe.xvx" target="_blank" rel="noopener noreferrer" class="relative glass-panel rounded-2xl p-4 sm:p-5 text-center border border-slate-800 hover:border-blue-500/60 hover:-translate-y-0.5 transition-all flex flex-col items-center gap-2.5 group">
+          <div class="flex flex-col items-center gap-2.5 min-w-0 w-full">
+            <div class="w-11 h-11 mx-auto rounded-xl bg-blue-500/15 text-blue-400 flex items-center justify-center text-xl group-hover:bg-blue-500 group-hover:text-white transition-colors">
+              <i class="fa-brands fa-facebook-f"></i>
+            </div>
+            <div class="min-w-0 w-full">
+              <h3 class="font-bold text-white text-sm sm:text-base group-hover:text-blue-400 transition-colors">Facebook</h3>
+              <p class="font-mono text-xs text-slate-400 truncate" dir="ltr">Hussam Al-Mokadam</p>
+            </div>
+          </div>
+          <span class="absolute top-2.5 left-2.5 w-7 h-7 rounded-lg bg-slate-900 group-hover:bg-blue-500/20 text-slate-400 group-hover:text-blue-400 border border-slate-700/80 flex items-center justify-center transition-colors shrink-0">
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+          </span>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="relative z-10 border-t border-slate-800/80 bg-slate-950/90 py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+      <div class="flex items-center gap-2 font-mono" dir="ltr">
+        <span class="w-2 h-2 rounded-full bg-cyber-green"></span>
+        <span>MAX TECH // Hussam Al-Mokadam</span>
+      </div>
+      <p data-i18n="footer_rights" class="text-center">
+        جميع الحقوق محفوظة &copy; <span id="currentYear">2026</span> — حسام المقدم | خبير تقني.
+      </p>
+      <div class="flex items-center gap-4">
+        <a href="privacy.html" class="text-cyber-cyan hover:underline">سياسة الخصوصية</a>
+        <div class="font-mono text-slate-500" dir="ltr">v2.6.0-SEC</div>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <script>
+    // Light / Dark theme toggle
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById('themeToggleBtn');
+      const icon = document.getElementById('themeToggleIcon');
+      function render() {
+        const isLight = root.classList.contains('light');
+        icon.className = isLight ? 'fa-solid fa-moon text-sm' : 'fa-solid fa-sun text-sm';
+      }
+      btn.addEventListener('click', () => {
+        const toLight = !root.classList.contains('light');
+        root.classList.toggle('light', toLight);
+        root.classList.toggle('dark', !toLight);
+        try { localStorage.setItem('theme', toLight ? 'light' : 'dark'); } catch (e) {}
+        render();
+      });
+      render();
+    })();
+  </script>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    // Safe HTML Escape Function for Terminal Input
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    // Language & RTL/LTR System (Arabic / English)
+    const translations = {
+      ar: {
+        pageTitle: 'MAX TECH | خدمات تقنية ورقمية وبرمجة وأمن سيبراني',
+        toggleLabel: 'EN',
+        nav_help: 'طلب مساعدة',
+        nav_about: 'نبذة عني',
+        nav_terminal: 'الطرفية التفاعلية',
+        nav_skills: 'التخصصات والمهارات',
+        nav_socials: 'الحسابات الرسمية',
+        nav_services: 'جميع الخدمات',
+        services_title: '🛠 جميع الخدمات الرقمية والتقنية',
+        services_sub: 'كل ما تحتاجه من حلول أمنية وتقنية في مكان واحد',
+        services_tagline: 'سرعة • احترافية • خصوصية • دعم مستمر',
+        svc_extortion_title: 'محاربة الابتزاز الإلكتروني',
+        svc_extortion_desc: 'تدخل سريع وسري لحماية الضحايا من التهديد والابتزاز الرقمي، وتأمين الحسابات والأجهزة.',
+        svc_security_title: 'أمن وحماية رقمية',
+        svc_security_desc: 'اختبار اختراق وفحص ثغرات الأنظمة والتطبيقات، وفحص الأجهزة من التجسس مع تحصين شامل.',
+        svc_recovery_title: 'استرجاع وتأمين الحسابات',
+        svc_recovery_desc: 'استرجاع الحسابات المسروقة أو المعطلة على مختلف المنصات وتفعيل طبقات حماية متقدمة (2FA).',
+        svc_removal_title: 'إزالة الحسابات المنتحلة والمبتزة',
+        svc_removal_desc: 'التعامل مع الحسابات المنتحلة للشخصية أو المستخدمة في الابتزاز والعمل على إزالتها.',
+        svc_dev_title: 'برمجة وتطوير',
+        svc_dev_desc: 'تطوير المواقع والتطبيقات والأدوات، مع تشخيص وإصلاح أعطال الأنظمة على الكمبيوتر والهواتف.',
+        svc_reverse_title: 'الهندسة العكسية وتحليل البرمجيات',
+        svc_reverse_desc: 'تحليل التطبيقات والملفات التنفيذية وكشف البرمجيات الخبيثة والتجسسية.',
+        svc_network_title: 'خدمات سيرفرات وشبكات',
+        svc_network_desc: 'إعداد وإدارة وتأمين السيرفرات والشبكات المنزلية والخاصة ضد التتبع والاختراق.',
+        svc_growth_title: 'زيادة متابعين ونمو الحسابات',
+        svc_growth_desc: 'تنمية حسابات السوشيال ميديا وزيادة التفاعل والانتشار بشكل احترافي.',
+        svc_verify_title: 'توثيق حسابات السوشيال ميديا',
+        svc_verify_desc: 'مساعدة في توثيق الحسابات على المنصات الاجتماعية المختلفة.',
+        svc_design_title: 'تصميم ومونتاج احترافي',
+        svc_design_desc: 'تصميم هويات ومنشورات وتعديل ومونتاج فيديو بجودة احترافية.',
+        svc_photo_title: 'تعديل وتحسين الصور',
+        svc_photo_desc: 'تعديل وتحسين وترميم الصور بدقة وجودة عالية.',
+        svc_topup_title: 'شحن عملات وبرامج وألعاب',
+        svc_topup_desc: 'شحن العملات الرقمية والبرامج والألعاب بسرعة وأمان.',
+        nav_help_mobile: 'طلب مساعدة وتواصل مباشر',
+        hero_status: 'متاح للاستشارات والحلول التقنية',
+        specialties: [
+          'خبير أمن سيبراني واختبار اختراق',
+          'مكافحة الابتزاز الإلكتروني وحماية الخصوصية',
+          'هندسة عكسية وتحليل البرمجيات',
+          'استعادة الحسابات المخترقة والمعطلة',
+          'حلول تقنية شاملة لمختلف الأنظمة'
+        ],
+        hero_bio: 'خبير تقني متخصص في <span class="text-white font-semibold">الأمن السيبراني واختبار الاختراق</span>، <span class="text-cyber-green font-semibold">مكافحة الابتزاز الإلكتروني</span>، <span class="text-white font-semibold">الهندسة العكسية</span>، واستعادة الحسابات المخترقة. أقدّم حلولاً جذرية واحترافية لجميع المشاكل البرمجية والتقنية عبر مختلف أنظمة التشغيل بأعلى درجات السرية والأمان.',
+        hero_cta_contact: 'تواصل مباشر وسريع',
+        avatar_hint: 'اضغط لإضافة صورتك الشخصية',
+        photo_change: 'تغيير الصورة الشخصية',
+        photo_choose: 'اختر صورة من جهازك',
+        photo_reset: 'استعادة الأيقونة الافتراضية',
+        about_title: 'نبذة عني والرؤية التقنية',
+        about_paragraphs: `
+          <p>أنا <strong class="text-white">حسام المقدم (MAX TECH)</strong>، خبير تقني من سوريا مختص في مجال الأمن السيبراني، تحليل الأنظمة، والحلول التقنية المتقدمة. أعمل بشغف على حماية الأفراد في الفضاء الرقمي، بدءاً من سد الثغرات الأمنية واختبار الاختراق، وصولاً إلى التصدي الفوري لحالات الابتزاز الإلكتروني وتأمين الخصوصية الرقمية.</p>
+          <p>بفضل الخبرة العملية التي اكتسبتها على مدار <strong class="text-cyber-cyan">11 عاماً</strong> في المجال التقني والتعامل مع مختلف أنظمة التشغيل (Windows, Linux, Android, iOS)، أساعدك في استعادة الحسابات المخترقة والمعطلة، وتحليل البرمجيات، وإيجاد حلول جذرية لأعقد المشكلات التقنية بسرعة وموثوقية تامة.</p>
+        `,
+        pillar1_title: 'سرية وخصوصية في التعامل',
+        pillar1_desc: 'تعامل احترافي يحفظ خصوصيتك وبياناتك بالكامل',
+        pillar2_title: 'خبرة شاملة بمختلف الأنظمة',
+        pillar3_title: 'استجابة سريعة وحلول جذرية',
+        pillar3_desc: 'تشخيص دقيق وتنفيذ مباشر للمشاكل الطارئة',
+        terminal_title: 'الطرفية التفاعلية (Live Terminal)',
+        terminal_sub: 'اكتب أمراً أو اضغط على أحد الأوامر الجاهزة بالأسفل لاستكشاف بيانات MAX TECH',
+        skills_title: 'التخصصات والمهارات التقنية',
+        skills_sub: 'منظومة متكاملة من المهارات والخدمات الأمنية والتقنية الاحترافية',
+        skill1_title: 'الأمن السيبراني واختبار الاختراق',
+        skill1_desc: 'فحص الأنظمة والتطبيقات لاكتشاف الثغرات الأمنية قبل استغلالها، وتقديم تقارير وحلول تحصين شاملة لحماية البيانات والخوادم.',
+        skill2_title: 'مكافحة الابتزاز الإلكتروني',
+        skill2_desc: 'التدخل السريع والاحترافي لحماية الضحايا من التهديد والابتزاز الرقمي، تأمين الحسابات والأجهزة، وتقديم الدعم التقني اللازم بسرية تامة.',
+        skill3_title: 'الهندسة العكسية وتحليل البرمجيات',
+        skill3_desc: 'تفكيك وتحليل التطبيقات والملفات التنفيذية لفهم آلية عملها، كشف البرمجيات الخبيثة والتجسسية، وتعديل وتحسين سلوك الأنظمة.',
+        skill4_title: 'استعادة وتأمين الحسابات المخترقة',
+        skill4_desc: 'استرجاع الحسابات المسروقة أو المعطلة على مختلف المنصات الاجتماعية، وتفعيل طبقات الحماية المتقدمة لمنع اختراقها مستقبلاً.',
+        skill5_title: 'حلول تقنية شاملة لمختلف الأنظمة',
+        skill5_desc: 'تشخيص وإصلاح جميع الأعطال البرمجية ومشاكل النظام والأداء على أنظمة الكمبيوتر والهواتف الذكية باحترافية عالية.',
+        skill6_title: 'تأمين الشبكات والخصوصية الرقمية',
+        skill6_desc: 'فحص الأجهزة للتأكد من خلوها من ملفات التجسس أو الاختراق، وتأمين الاتصال والشبكات المنزلية والخاصة ضد التتبع.',
+        socials_title: 'الحسابات الرسمية ومنصات التواصل',
+        socials_sub: 'اضغط على أي منصة للانتقال مباشرة إلى الحساب الرسمي الموثق',
+        contact_title: 'تواصل مباشر وطلب مساعدة',
+        contact_sub: 'هل تواجه مشكلة تقنية معقدة، اختراق حساب، أو حالة ابتزاز إلكتروني؟ جهّز رسالتك من هنا وأرسلها مباشرة عبر واتساب أو البريد الإلكتروني.',
+        wa_label: 'WhatsApp',
+        wa_desc: 'تواصل مباشر عبر رقم الهاتف على واتساب',
+        wa_btn: 'محادثة واتساب',
+        email_label: 'Email',
+        email_desc: 'تواصل عبر البريد الإلكتروني الرسمي',
+        email_btn: 'مراسلة مباشرة',
+        privacy_note: 'جميع الاستفسارات وتُعامل معلوماتك بسرية، وتُستخدم فقط لمتابعة طلبك. عند التواصل عبر واتساب أو البريد، تنتقل الرسالة عبر الخدمة التي تختارها وتخضع لسياساتها.',
+        form_name_label: 'الاسم أو اللقب',
+        form_name_placeholder: 'أدخل اسمك...',
+        form_cat_label: 'نوع الطلب / الحالة',
+        cat_1: 'مكافحة ابتزاز إلكتروني (طارئ)',
+        cat_2: 'استعادة حساب مخترق / معطل',
+        cat_5: 'حل مشكلة تقنية',
+        cat_6: 'استشارة عامة / أخرى',
+        cat_7: 'إزالة حساب منتحل أو مبتز',
+        cat_8: 'برمجة وتطوير مواقع وتطبيقات',
+        cat_10: 'زيادة متابعين ونمو الحسابات',
+        cat_11: 'توثيق حسابات السوشيال ميديا',
+        cat_12: 'تصميم ومونتاج احترافي',
+        cat_14: 'شحن عملات وبرامج وألعاب',
+        form_msg_label: 'تفاصيل المشكلة أو الاستفسار',
+        form_msg_placeholder: 'اشرح المشكلة بإيجاز ووضوح (نوع الجهاز أو الحساب، وما الذي حدث)...',
+        send_wa: 'إرسال عبر واتساب',
+        send_email: 'إرسال عبر الإيميل',
+        footer_rights: 'جميع الحقوق محفوظة &copy; <span id="currentYear">2026</span> — حسام المقدم | خبير تقني.',
+        toast_desktop_on: 'تم تفعيل عرض سطح المكتب الحقيقي (1200px)',
+        toast_desktop_off: 'تمت العودة للعرض المتجاوب التلقائي',
+        toast_photo_updated: 'تم تحديث صورتك الشخصية بنجاح!',
+        toast_photo_reset: 'تمت استعادة الأيقونة الافتراضية',
+        toast_wa_ready: 'تم تجهيز رسالتك وفتح واتساب للتواصل المباشر',
+        toast_empty_msg: 'يرجى كتابة تفاصيل الرسالة أولاً لنسخها',
+        toast_copied: 'تم نسخ الرسالة المنسقة'
+      },
+      en: {
+        pageTitle: 'MAX TECH | Cybersecurity Specialist & Technical Solutions',
+        toggleLabel: 'AR',
+        nav_help: 'Get Help',
+        nav_about: 'About Me',
+        nav_terminal: 'Interactive Terminal',
+        nav_skills: 'Skills & Expertise',
+        nav_socials: 'Official Accounts',
+        nav_services: 'All Services',
+        services_title: '🛠 All Digital & Technical Services',
+        services_sub: 'Everything you need in security and tech solutions, in one place',
+        services_tagline: 'Speed • Professionalism • Privacy • Ongoing Support',
+        svc_extortion_title: 'Anti-Cyber-Extortion',
+        svc_extortion_desc: 'Fast, confidential intervention to protect victims from digital threats and extortion, securing accounts and devices.',
+        svc_security_title: 'Digital Security & Protection',
+        svc_security_desc: 'Penetration testing and vulnerability audits for systems and apps, spyware checks on devices, and full hardening.',
+        svc_recovery_title: 'Account Recovery & Securing',
+        svc_recovery_desc: 'Recovering hacked or restricted accounts across platforms and enabling advanced protection layers (2FA).',
+        svc_removal_title: 'Impersonation & Extortion Account Removal',
+        svc_removal_desc: 'Handling and removing accounts that impersonate identities or are used for extortion.',
+        svc_dev_title: 'Programming & Development',
+        svc_dev_desc: 'Building websites, apps and tools, plus diagnosing and fixing system faults on desktop and mobile.',
+        svc_reverse_title: 'Reverse Engineering & Malware Analysis',
+        svc_reverse_desc: 'Analyzing apps and executables and detecting malware and spyware.',
+        svc_network_title: 'Servers & Networking Services',
+        svc_network_desc: 'Setting up, managing and securing servers and private/home networks against tracking and intrusion.',
+        svc_growth_title: 'Followers & Account Growth',
+        svc_growth_desc: 'Professionally growing social media accounts, engagement and reach.',
+        svc_verify_title: 'Social Media Account Verification',
+        svc_verify_desc: 'Assistance with verifying accounts on the various social platforms.',
+        svc_design_title: 'Professional Design & Video Editing',
+        svc_design_desc: 'Branding, social designs and professional-quality video editing.',
+        svc_photo_title: 'Photo Editing & Enhancement',
+        svc_photo_desc: 'Editing, enhancing and restoring photos with high precision and quality.',
+        svc_topup_title: 'Currency, Software & Game Top-ups',
+        svc_topup_desc: 'Fast and safe top-ups for digital currencies, software and games.',
+        nav_help_mobile: 'Get Help & Direct Contact',
+        hero_status: 'Available for Consultations & Technical Solutions',
+        specialties: [
+          'Cybersecurity & Penetration Testing Specialist',
+          'Anti-Extortion & Digital Privacy Defender',
+          'Reverse Engineering & Binary Analysis',
+          'Compromised & Disabled Account Recovery',
+          'Cross-Platform Technical Problem Solver'
+        ],
+        hero_bio: 'Technical specialist focused on <span class="text-white font-semibold">Cybersecurity & Penetration Testing</span>, <span class="text-cyber-green font-semibold">Anti-Extortion Defense</span>, <span class="text-white font-semibold">Reverse Engineering</span>, and compromised account recovery. Delivering root-cause, confidential technical solutions across all operating systems.',
+        hero_cta_contact: 'Direct & Fast Contact',
+        avatar_hint: 'Click to upload your profile photo',
+        photo_change: 'Change Profile Photo',
+        photo_choose: 'Choose a photo from your device',
+        photo_reset: 'Restore Default Icon',
+        about_title: 'About Me & Technical Vision',
+        about_paragraphs: `
+          <p>I am <strong class="text-white">Hussam Al-Mokadam (MAX TECH)</strong>, a tech expert from Syria specializing in cybersecurity, system analysis, and advanced technical solutions. I work with passion to protect individuals in the digital space—from auditing vulnerabilities and penetration testing to rapid anti-extortion response and digital privacy hardening.</p>
+          <p>Thanks to the hands-on experience I have gained over <strong class="text-cyber-cyan">11 years</strong> in the tech field, working across operating systems (Windows, Linux, Android, iOS), I help recover hacked or locked accounts, analyze binaries, and resolve complex system issues with discretion and precision.</p>
+        `,
+        pillar1_title: 'Confidential & Privacy-Aware Handling',
+        pillar1_desc: 'Professional handling that safeguards your privacy and data',
+        pillar2_title: 'Multi-OS Technical Mastery',
+        pillar3_title: 'Rapid Response & Root Fixes',
+        pillar3_desc: 'Accurate diagnostics and direct execution for urgent cases',
+        terminal_title: 'Interactive Shell (Live Terminal)',
+        terminal_sub: 'Type a command or click any preset command below to explore MAX TECH',
+        skills_title: 'Technical Skills & Capabilities',
+        skills_sub: 'A comprehensive suite of security, reverse engineering, and system solutions',
+        skill1_title: 'Cybersecurity & Penetration Testing',
+        skill1_desc: 'Auditing systems and applications to uncover security flaws before exploitation, delivering hardening guidance for servers and data.',
+        skill2_title: 'Anti-Extortion & Privacy Defense',
+        skill2_desc: 'Fast, discreet intervention to protect targets from digital extortion and threats, securing accounts and devices with full confidentiality.',
+        skill3_title: 'Reverse Engineering & Malware Analysis',
+        skill3_desc: 'Disassembling and analyzing executables and apps to understand internals, detect spyware/malware, and examine system behavior.',
+        skill4_title: 'Compromised Account Recovery',
+        skill4_desc: 'Recovering hacked or restricted social accounts and enabling strong multi-layer protection to prevent future takeovers.',
+        skill5_title: 'Cross-System Technical Support',
+        skill5_desc: 'Diagnosing and resolving software faults, OS glitches, and performance bottlenecks across desktop and mobile platforms.',
+        skill6_title: 'Network & Digital Privacy Hardening',
+        skill6_desc: 'Checking devices for surveillance or intrusion indicators and securing connections and private networks against tracking.',
+        socials_title: 'Official Accounts & Platforms',
+        socials_sub: 'Click any platform card to open the verified official account directly',
+        contact_title: 'Direct Contact & Support Request',
+        contact_sub: 'Facing a complex technical issue, account compromise, or online extortion? Prepare your message and send it via WhatsApp or Email.',
+        wa_label: 'WhatsApp',
+        wa_desc: 'Direct contact via phone number on WhatsApp',
+        wa_btn: 'Chat on WhatsApp',
+        email_label: 'Email',
+        email_desc: 'Contact us via the official email',
+        email_btn: 'Send Email',
+        privacy_note: 'All inquiries and urgent cases are handled with strict confidentiality and zero third-party data sharing.',
+        form_name_label: 'Name or Handle',
+        form_name_placeholder: 'Enter your name...',
+        form_cat_label: 'Request Type / Case',
+        cat_1: 'Anti-Extortion Defense (Urgent)',
+        cat_2: 'Compromised / Locked Account Recovery',
+        cat_5: 'Technical Troubleshooting',
+        cat_6: 'General Consultation / Other',
+        cat_7: 'Impersonator / Extortion Account Removal',
+        cat_8: 'Web & App Development',
+        cat_10: 'Followers & Account Growth',
+        cat_11: 'Social Media Account Verification',
+        cat_12: 'Design & Video Editing',
+        cat_14: 'Currency, Software & Game Top-ups',
+        form_msg_label: 'Issue Details or Inquiry',
+        form_msg_placeholder: 'Briefly explain the issue (device or account type, and what happened)...',
+        send_wa: 'Send via WhatsApp',
+        send_email: 'Send via Email',
+        footer_rights: 'All Rights Reserved &copy; <span id="currentYear">2026</span> — Hussam Al-Mokadam | Tech Expert.',
+        toast_desktop_on: 'Real Desktop View enabled (1200px)',
+        toast_desktop_off: 'Returned to automatic responsive view',
+        toast_photo_updated: 'Profile photo updated successfully!',
+        toast_photo_reset: 'Default icon restored',
+        toast_wa_ready: 'Message formatted and WhatsApp opened',
+        toast_empty_msg: 'Please write message details first before copying',
+        toast_copied: 'Formatted message copied'
+      }
+    };
+
+    // ضع رقمك هنا بالصيغة الدولية بدون + ولا أصفار (مثال: 963934668557)
+    const WA_NUMBER = '963934668557';
+    const DEFAULT_PHOTO = 'profile.jpg?v=2';
+
+    let currentLang = 'ar';
+    const langToggleBtn = document.getElementById('langToggleBtn');
+    const langToggleLabel = document.getElementById('langToggleLabel');
+
+    
+
+    // 1. Set Current Year
+    function refreshYear() {
+      const yearEl = document.getElementById('currentYear');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+    }
+    refreshYear();
+
+    // 2. Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileMenuIcon = mobileMenuBtn ? mobileMenuBtn.querySelector('i') : null;
+    function setMobileMenuOpen(isOpen) {
+      if (!mobileMenu || !mobileMenuBtn) return;
+      mobileMenu.classList.toggle('hidden', !isOpen);
+      mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+      mobileMenuBtn.setAttribute('aria-label', isOpen ? 'إغلاق القائمة' : 'القائمة');
+      if (mobileMenuIcon) {
+        mobileMenuIcon.classList.toggle('fa-bars', !isOpen);
+        mobileMenuIcon.classList.toggle('fa-xmark', isOpen);
+      }
+    }
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        setMobileMenuOpen(mobileMenu.classList.contains('hidden'));
+      });
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => setMobileMenuOpen(false));
+      });
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && !mobileMenu.classList.contains('hidden')) setMobileMenuOpen(false);
+      });
+      document.addEventListener('click', event => {
+        if (!mobileMenu.classList.contains('hidden') && !mobileMenu.contains(event.target) && !mobileMenuBtn.contains(event.target)) setMobileMenuOpen(false);
+      });
+    }
+
+    // 3. Toast Notification System
+    function showToast(message, type = 'success') {
+      const container = document.getElementById('toastContainer');
+      const toast = document.createElement('div');
+      const borderColor = type === 'success' ? 'border-cyber-green/60 text-cyber-green' : 'border-cyber-cyan/60 text-cyber-cyan';
+      
+      toast.className = `pointer-events-auto glass-panel border ${borderColor} px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3 text-sm font-medium transform transition-all duration-300 translate-y-2 opacity-0`;
+      toast.innerHTML = `
+        <i class="fa-solid ${type === 'success' ? 'fa-circle-check' : 'fa-circle-info'}"></i>
+        <span class="text-white">${escapeHtml(message)}</span>
+      `;
+      container.appendChild(toast);
+
+      requestAnimationFrame(() => {
+        toast.classList.remove('translate-y-2', 'opacity-0');
+      });
+
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-2');
+        setTimeout(() => toast.remove(), 300);
+      }, 3200);
+    }
+
+    // 4. Copy to Clipboard Helper
+    function copyToClipboard(text, label) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(label || text);
+      } catch (err) {
+        showToast(currentLang === 'ar' ? 'تعذر النسخ تلقائياً، يرجى النسخ يدوياً' : 'Auto-copy failed, please copy manually', 'info');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // 5. Fixed profile picture (no upload / no change allowed)
+    const profileImage = document.getElementById('profileImage');
+    const defaultAvatar = document.getElementById('defaultAvatar');
+    try { localStorage.removeItem('maxtech_profile_photo'); } catch (e) {}
+    profileImage.onload = () => {
+      profileImage.classList.remove('hidden');
+      defaultAvatar.classList.add('hidden');
+    };
+    profileImage.onerror = () => {
+      profileImage.classList.add('hidden');
+      defaultAvatar.classList.remove('hidden');
+    };
+    profileImage.draggable = false;
+    profileImage.addEventListener('contextmenu', e => e.preventDefault());
+    profileImage.src = DEFAULT_PHOTO;
+
+    // 6. Typewriter Effect for Specialties
+    let specialties = translations.ar.specialties;
+    let specIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+    let typewriterTimer = null;
+    const typewriterEl = document.getElementById('typewriterText');
+
+    function typeLoop() {
+      clearTimeout(typewriterTimer);
+      const currentWord = specialties[specIndex % specialties.length];
+      if (isDeleting) {
+        typewriterEl.textContent = currentWord.substring(0, Math.max(0, charIndex - 1));
+        charIndex--;
+      } else {
+        typewriterEl.textContent = currentWord.substring(0, charIndex + 1);
+        charIndex++;
+      }
+
+      let speed = isDeleting ? 35 : 65;
+
+      if (!isDeleting && charIndex === currentWord.length) {
+        speed = 2000;
+        isDeleting = true;
+      } else if (isDeleting && charIndex <= 0) {
+        isDeleting = false;
+        specIndex = (specIndex + 1) % specialties.length;
+        speed = 350;
+      }
+
+      typewriterTimer = setTimeout(typeLoop, speed);
+    }
+    typeLoop();
+
+    // Apply Language & Direction
+    function setLanguage(lang) {
+      currentLang = lang;
+      const t = translations[lang];
+      const isRtl = lang === 'ar';
+
+      document.documentElement.lang = lang;
+      document.documentElement.dir = isRtl ? 'rtl' : 'ltr';
+      document.title = t.pageTitle;
+      langToggleLabel.textContent = t.toggleLabel;
+
+      const heroTextBlock = document.getElementById('heroTextBlock');
+      if (heroTextBlock) {
+        heroTextBlock.className = isRtl
+          ? 'lg:col-span-7 space-y-5 text-center lg:text-right order-2 lg:order-1'
+          : 'lg:col-span-7 space-y-5 text-center lg:text-left order-2 lg:order-1';
+      }
+
+      const arrowEl = document.getElementById('typewriterArrow');
+      if (arrowEl) {
+        arrowEl.className = isRtl
+          ? 'fa-solid fa-angle-left text-cyber-green text-base'
+          : 'fa-solid fa-angle-right text-cyber-green text-base';
+      }
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key] !== undefined) {
+          const span = el.querySelector('span');
+          if (span && el.children.length === 1 && el.tagName !== 'P') {
+            span.innerHTML = t[key];
+          } else {
+            el.innerHTML = t[key];
+          }
+        }
+      });
+
+      const heroStatusText = document.getElementById('heroStatusText');
+      if (heroStatusText) heroStatusText.textContent = t.hero_status;
+
+      const heroBio = document.getElementById('heroBio');
+      if (heroBio) heroBio.innerHTML = t.hero_bio;
+
+      const aboutParagraphs = document.getElementById('aboutParagraphs');
+      if (aboutParagraphs) aboutParagraphs.innerHTML = t.about_paragraphs;
+
+      const nameInput = document.getElementById('senderName');
+      const msgInput = document.getElementById('senderMessage');
+      if (nameInput) nameInput.placeholder = t.form_name_placeholder;
+      if (msgInput) msgInput.placeholder = t.form_msg_placeholder;
+
+      specialties = t.specialties;
+      specIndex = 0;
+      charIndex = 0;
+      isDeleting = false;
+      typewriterEl.textContent = '';
+      typeLoop();
+
+      refreshYear();
+    }
+
+    langToggleBtn.addEventListener('click', () => {
+      setLanguage(currentLang === 'ar' ? 'en' : 'ar');
+    });
+
+    // 7. Interactive Terminal Logic
+    const terminalOutput = document.getElementById('terminalOutput');
+    const terminalForm = document.getElementById('terminalForm');
+    const terminalInput = document.getElementById('terminalInput');
+
+    const commandResponses = {
+      help: `
+        <div class="text-slate-300 space-y-1">
+          <p class="text-cyber-green font-bold">Available Commands:</p>
+          <p><span class="text-sky-400 w-32 inline-block">kali</span> - عرض معلومات نظام Kali Linux وبيئة العمل</p>
+          <p><span class="text-blue-400 w-32 inline-block">msfconsole</span> - تشغيل محاكاة Metasploit Framework</p>
+          <p><span class="text-cyber-green w-32 inline-block">nmap</span> - محاكاة فحص المنافذ والخدمات الأمنية</p>
+          <p><span class="text-cyber-cyan w-32 inline-block">whoami</span> - عرض الهوية والتعريف بـ MAX TECH</p>
+          <p><span class="text-cyber-cyan w-32 inline-block">skills</span> - استعراض التخصصات والمهارات التقنية</p>
+          <p><span class="text-cyber-cyan w-32 inline-block">anti-extortion</span> - معلومات الدعم الفوري ضد الابتزاز الإلكتروني</p>
+          <p><span class="text-cyber-cyan w-32 inline-block">socials</span> - عرض كافة الحسابات الرسمية</p>
+          <p><span class="text-cyber-cyan w-32 inline-block">clear</span> - تنظيف شاشة الطرفية</p>
+        </div>
+      `,
+      kali: `
+        <div class="text-slate-200 space-y-1 font-mono text-xs">
+          <pre class="text-sky-400 leading-tight overflow-x-auto">
+  ..............
+            ..,;:ccc,.
+          ......''';lxO.
+.....''''..........,:ld;        OS: Kali GNU/Linux Rolling x86_64
+           .';;;:::;,,.x,       Kernel: 6.11.2-kali-amd64
+      ..'''.            0Xxoc:,.  Shell: zsh 5.9 (MAX-TECH-SEC)
+  ....                ,ONkc;,;cokOdc',.   Arsenal: Metasploit, Nmap, Burp, Ghidra
+ .                   OMo           ':ddo. Status: Ready for Defense & Audit</pre>
+        </div>
+      `,
+      msfconsole: `
+        <div class="text-slate-200 space-y-1 font-mono text-xs">
+          <p class="text-blue-400 font-bold">=[ metasploit v6.4.x-dev                          ]</p>
+          <p class="text-slate-400">+ -- --=[ 2460 exploits - 1265 auxiliary - 430 post       ]</p>
+          <p class="text-slate-400">+ -- --=[ 1470 payloads - 49 encoders - 11 nops           ]</p>
+          <p class="text-cyber-green">msf6 &gt; use auxiliary/scanner/security/hardening_audit</p>
+          <p class="text-slate-300">[*] Target defense verification module loaded successfully.</p>
+        </div>
+      `,
+      nmap: `
+        <div class="text-slate-200 space-y-1 font-mono text-xs">
+          <p class="text-cyber-cyan">Starting Nmap 7.95 ( https://nmap.org ) - Security Audit Mode</p>
+          <p class="text-slate-400">PORT     STATE    SERVICE       VERSION</p>
+          <p class="text-cyber-green">22/tcp   filtered ssh           Hardened Key-Only Auth</p>
+          <p class="text-cyber-green">443/tcp  open     ssl/https     TLS 1.3 / HSTS Enabled</p>
+          <p class="text-slate-300">Nmap done: 1 IP address (1 host up) — 0 critical exposures found.</p>
+        </div>
+      `,
+      burp: `
+        <div class="text-slate-200 space-y-1 font-mono text-xs">
+          <p class="text-orange-400 font-bold">[Burp Suite Professional] Proxy & Web App Security Scanner</p>
+          <p class="text-slate-300">[*] Inspecting HTTP/2 traffic, XSS/SQLi vectors & session tokens...</p>
+          <p class="text-cyber-green">[+] Web application security posture verified.</p>
+        </div>
+      `,
+      ghidra: `
+        <div class="text-slate-200 space-y-1 font-mono text-xs">
+          <p class="text-rose-400 font-bold">[Ghidra SRE] Software Reverse Engineering Framework</p>
+          <p class="text-slate-300">[*] Disassembling ELF/PE binary headers & analyzing control flow graph...</p>
+          <p class="text-cyber-green">[+] Decompilation complete — Zero hidden backdoors detected.</p>
+        </div>
+      `,
+      wireshark: `
+        <div class="text-slate-200 space-y-1 font-mono text-xs">
+          <p class="text-cyan-400 font-bold">[Wireshark] Deep Packet Inspection & Network Forensics</p>
+          <p class="text-slate-300">[*] Capturing on interface eth0 — Filtering anomalous outbound packets...</p>
+          <p class="text-cyber-green">[+] Encrypted tunnel active. Traffic integrity 100%.</p>
+        </div>
+      `,
+      whoami: `
+        <div class="text-slate-200 space-y-1" dir="rtl">
+          <p><span class="text-cyber-green font-mono" dir="ltr">[IDENTITY]</span> <strong class="text-white">MAX TECH — حسام المقدم (Hussam Al-Mokadam)</strong></p>
+          <p class="text-slate-300">خبير تقني، باحث في الأمن السيبراني، ومختص في الهندسة العكسية، اختبار الاختراق، مكافحة الابتزاز الإلكتروني، وحل مشاكل الأنظمة.</p>
+        </div>
+      `,
+      skills: `
+        <div class="text-slate-200 space-y-1" dir="rtl">
+          <p class="text-cyber-green font-mono" dir="ltr">[LOADED_MODULES]</p>
+          <ul class="list-disc list-inside text-slate-300 space-y-0.5">
+            <li>الأمن السيبراني واختبار الاختراق (Cybersecurity & Pentesting)</li>
+            <li>مكافحة الابتزاز الإلكتروني وتأمين الخصوصية</li>
+            <li>الهندسة العكسية وتحليل الملفات (Reverse Engineering)</li>
+            <li>استعادة الحسابات المخترقة والمعطلة</li>
+            <li>حل جميع المشاكل التقنية عبر أنظمة Windows, Linux, Android, iOS</li>
+          </ul>
+        </div>
+      `,
+      'anti-extortion': `
+        <div class="p-3 rounded-lg bg-rose-500/10 border border-rose-500/30 text-slate-200 space-y-1" dir="rtl">
+          <p class="text-rose-400 font-bold">⚠️ بروتوكول الاستجابة السريعة للابتزاز الإلكتروني:</p>
+          <p class="text-xs text-slate-300">1. لا تقم بدفع أي مبالغ مالية ولا تحذف المحادثات أو الأدلة.</p>
+          <p class="text-xs text-slate-300">2. تواصل فوراً عبر تيليجرام <span class="font-mono text-cyber-green" dir="ltr">@xx7xx_exe</span> لتأمين حساباتك وأجهزتك والتعامل مع الحالة بسرية تامة.</p>
+        </div>
+      `,
+      socials: `
+        <div class="text-slate-200 space-y-1 font-mono text-xs">
+          <p class="text-cyber-cyan">[VERIFIED_ENDPOINTS]</p>
+          <p>• Telegram  : <a href="https://t.me/xx7xx_exe" target="_blank" rel="noopener noreferrer" class="text-cyber-green underline">@xx7xx_exe</a></p>
+          <p>• Instagram : <a href="https://instagram.com/xx7xx.exe" target="_blank" rel="noopener noreferrer" class="text-cyber-green underline">xx7xx.exe</a></p>
+          <p>• WhatsApp  : <span class="text-cyber-green">xx7xx_exe</span></p>
+          <p>• GitHub    : <a href="https://github.com/xx7xx-exe" target="_blank" rel="noopener noreferrer" class="text-cyber-green underline">xx7xx-exe</a></p>
+          <p>• YouTube   : <a href="https://youtube.com/@xx7xx_exe" target="_blank" rel="noopener noreferrer" class="text-cyber-green underline">@xx7xx_exe</a></p>
+          <p>• Facebook  : <span class="text-cyber-green">Hussam Al-Mokadam</span></p>
+        </div>
+      `
+    };
+
+    function executeCommand(rawCmd) {
+      const cmd = rawCmd.trim().toLowerCase();
+      if (!cmd) return;
+
+      if (cmd === 'clear') {
+        terminalOutput.innerHTML = '';
+        return;
+      }
+
+      const cmdLine = document.createElement('div');
+      cmdLine.innerHTML = `<span class="text-cyber-green font-bold">maxtech@kali:~$</span> <span class="text-white">${escapeHtml(rawCmd)}</span>`;
+      terminalOutput.appendChild(cmdLine);
+
+      const responseDiv = document.createElement('div');
+      if (commandResponses[cmd]) {
+        responseDiv.innerHTML = commandResponses[cmd];
+      } else {
+        responseDiv.innerHTML = `<span class="text-rose-400">bash: ${escapeHtml(cmd)}: command not found.</span> Type <span class="text-cyber-cyan">'help'</span> to see valid commands.`;
+      }
+      terminalOutput.appendChild(responseDiv);
+      terminalOutput.scrollTop = terminalOutput.scrollHeight;
+    }
+
+    function runQuickCommand(cmd) {
+      executeCommand(cmd);
+      terminalInput.focus();
+    }
+
+    function launchKaliTool(toolCmd) {
+      const termSection = document.getElementById('terminal-section');
+      if (termSection) {
+        termSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+      setTimeout(() => {
+        executeCommand(toolCmd);
+      }, 350);
+    }
+
+    terminalForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      executeCommand(terminalInput.value);
+      terminalInput.value = '';
+    });
+
+    // 8. Contact Form & WhatsApp / Email Launcher
+    const contactForm = document.getElementById('contactForm');
+    const copyTicketBtn = document.getElementById('copyTicketBtn');
+    const sendEmailBtn = document.getElementById('sendEmailBtn');
+
+    function buildFormattedTicket() {
+      const name = document.getElementById('senderName').value.trim() || (currentLang === 'ar' ? 'زائر' : 'Visitor');
+      const categoryEl = document.getElementById('issueCategory');
+      const category = categoryEl.options[categoryEl.selectedIndex]?.text || categoryEl.value;
+      const msg = document.getElementById('senderMessage').value.trim();
+      if (currentLang === 'ar') {
+        return `السلام عليكم MAX TECH،\n• الاسم: ${name}\n• نوع الطلب: ${category}\n• التفاصيل:\n${msg}`;
+      }
+      return `Hello MAX TECH,\n• Name: ${name}\n• Request Type: ${category}\n• Details:\n${msg}`;
+    }
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const ticketText = buildFormattedTicket();
+      const encodedText = encodeURIComponent(ticketText);
+      window.open(`https://wa.me/${WA_NUMBER}?text=${encodedText}`, '_blank', 'noopener,noreferrer');
+      showToast(translations[currentLang].toast_wa_ready);
+    });
+
+    sendEmailBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const categoryEl = document.getElementById('issueCategory');
+      const category = categoryEl.options[categoryEl.selectedIndex]?.text || categoryEl.value;
+      const ticketText = buildFormattedTicket();
+      const subjectPrefix = currentLang === 'ar' ? 'طلب دعم تقني' : 'Technical Support Request';
+      const subject = encodeURIComponent(`${subjectPrefix}: ${category}`);
+      const body = encodeURIComponent(ticketText);
+      window.location.href = `mailto:max.xx7xx@mail.ru?subject=${subject}&body=${body}`;
+    });
+
+    copyTicketBtn.addEventListener('click', () => {
+      const msg = document.getElementById('senderMessage').value.trim();
+      if (!msg) {
+        showToast(translations[currentLang].toast_empty_msg, 'info');
+        return;
+      }
+      copyToClipboard(buildFormattedTicket(), translations[currentLang].toast_copied);
+    });
+
+    // 9. Ambient Cursor Glow
+    const cursorGlow = document.getElementById('cursorGlow');
+    const pointerPos = { x: -1000, y: -1000 };
+    document.addEventListener('mousemove', (e) => {
+      pointerPos.x = e.clientX;
+      pointerPos.y = e.clientY;
+      if (cursorGlow) {
+        cursorGlow.style.left = `${e.clientX}px`;
+        cursorGlow.style.top = `${e.clientY}px`;
+      }
+    });
+    document.addEventListener('touchmove', (e) => {
+      if (e.touches && e.touches[0]) {
+        pointerPos.x = e.touches[0].clientX;
+        pointerPos.y = e.touches[0].clientY;
+      }
+    }, { passive: true });
+
+    // 10. Modern Cyber Neural Mesh & Encrypted Data Packets Background
+    window.onload = function () {
+      const canvas = document.getElementById('matrixCanvas');
+      const ctx = canvas.getContext('2d');
+
+      let width = 0;
+      let height = 0;
+      let nodes = [];
+      let packets = [];
+      let codeStreams = [];
+      let radarAngle = 0;
+      const hexTags = ['0x7F', 'SYN', 'ACK', 'TLS1.3', 'SHA256', 'ROOT', '0x90', 'AES', 'SEC'];
+      const cyberSnippets = [
+        '0x48 0x89 0xe5 sub rsp,0x40',
+        'nmap -sS -sV -O -p- 10.10.14.37',
+        'msf6 > exploit/multi/handler',
+        '0x7ffdf4a100: jmp rax',
+        'objdump -d -M intel target.elf',
+        'PAYLOAD_SHA256: 9f86d081884c',
+        'wireshark: tcp.flags.syn==1',
+        'ghidra.decompile(0x00401120)',
+        'ssh -i id_ed25519 root@kali',
+        '0xdeadbeef -> shell_exec()'
+      ];
+
+      function initScene() {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+
+        const nodeCount = Math.min(Math.floor((width * height) / 18000), 65);
+        nodes = [];
+        for (let i = 0; i < nodeCount; i++) {
+          const isCyan = Math.random() > 0.55;
+          nodes.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            vx: (Math.random() - 0.5) * 0.55,
+            vy: (Math.random() - 0.5) * 0.55,
+            radius: Math.random() * 1.8 + 1.2,
+            color: isCyan ? '#38bdf8' : '#00ff9d',
+            hasTag: Math.random() > 0.78,
+            tag: hexTags[Math.floor(Math.random() * hexTags.length)]
+          });
+        }
+
+        packets = [];
+        const packetCount = Math.max(8, Math.floor(nodeCount / 5));
+        for (let i = 0; i < packetCount; i++) {
+          packets.push({
+            fromIdx: Math.floor(Math.random() * nodes.length),
+            toIdx: Math.floor(Math.random() * nodes.length),
+            progress: Math.random(),
+            speed: 0.01 + Math.random() * 0.014
+          });
+        }
+
+        const streamCount = width < 640 ? 5 : 10;
+        codeStreams = [];
+        for (let i = 0; i < streamCount; i++) {
+          codeStreams.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            vx: (Math.random() - 0.5) * 0.35,
+            vy: -(0.35 + Math.random() * 0.55),
+            text: cyberSnippets[i % cyberSnippets.length],
+            alpha: 0.14 + Math.random() * 0.18,
+            isGreen: i % 2 === 0
+          });
+        }
+      }
+
+      initScene();
+      window.addEventListener('resize', initScene);
+
+      function drawCyberMesh() {
+        if (document.hidden) { requestAnimationFrame(drawCyberMesh); return; }
+        ctx.clearRect(0, 0, width, height);
+
+        const maxLinkDist = width < 640 ? 115 : 155;
+        const mouseRadius = 210;
+
+        ctx.font = '10px "JetBrains Mono", monospace';
+        for (let s of codeStreams) {
+          s.x += s.vx;
+          s.y += s.vy;
+
+          const dxP = s.x - pointerPos.x;
+          const dyP = s.y - pointerPos.y;
+          const distP = Math.hypot(dxP, dyP);
+          let boost = 0;
+          if (distP < mouseRadius && distP > 0) {
+            s.x += (dxP / distP) * 0.7;
+            boost = (1 - distP / mouseRadius) * 0.35;
+          }
+
+          if (s.y < -20) {
+            s.y = height + 20;
+            s.x = Math.random() * width;
+            s.text = cyberSnippets[Math.floor(Math.random() * cyberSnippets.length)];
+          }
+          if (s.x < -120) s.x = width + 20;
+          if (s.x > width + 120) s.x = -20;
+
+          ctx.fillStyle = s.isGreen
+            ? `rgba(0, 255, 157, ${Math.min(0.65, s.alpha + boost)})`
+            : `rgba(56, 189, 248, ${Math.min(0.65, s.alpha + boost)})`;
+          ctx.fillText(s.text, s.x, s.y);
+        }
+
+        const radarX = pointerPos.x > 0 ? pointerPos.x : width * 0.5;
+        const radarY = pointerPos.y > 0 ? pointerPos.y : height * 0.5;
+        const radarRadius = 95;
+        radarAngle = (radarAngle + 0.025) % (Math.PI * 2);
+
+        if (pointerPos.x > 0 && pointerPos.y > 0) {
+          ctx.save();
+          ctx.beginPath();
+          ctx.arc(radarX, radarY, radarRadius, 0, Math.PI * 2);
+          ctx.strokeStyle = 'rgba(0, 255, 157, 0.14)';
+          ctx.lineWidth = 1;
+          ctx.stroke();
+
+          ctx.beginPath();
+          ctx.moveTo(radarX, radarY);
+          ctx.arc(radarX, radarY, radarRadius, radarAngle, radarAngle + 0.55);
+          ctx.closePath();
+          ctx.fillStyle = 'rgba(0, 255, 157, 0.07)';
+          ctx.fill();
+          ctx.restore();
+        }
+
+        for (let i = 0; i < nodes.length; i++) {
+          const n = nodes[i];
+          n.x += n.vx;
+          n.y += n.vy;
+
+          if (n.x < 0 || n.x > width) n.vx *= -1;
+          if (n.y < 0 || n.y > height) n.vy *= -1;
+
+          const dxMouse = pointerPos.x - n.x;
+          const dyMouse = pointerPos.y - n.y;
+          const distMouse = Math.hypot(dxMouse, dyMouse);
+          if (distMouse < mouseRadius && distMouse > 0) {
+            n.x -= (dxMouse / distMouse) * 0.45;
+            n.y -= (dyMouse / distMouse) * 0.45;
+          }
+
+          for (let j = i + 1; j < nodes.length; j++) {
+            const m = nodes[j];
+            const dist = Math.hypot(n.x - m.x, n.y - m.y);
+            if (dist < maxLinkDist) {
+              const alpha = (1 - dist / maxLinkDist) * 0.3;
+              ctx.beginPath();
+              ctx.strokeStyle = `rgba(56, 189, 248, ${alpha})`;
+              ctx.lineWidth = 0.85;
+              ctx.moveTo(n.x, n.y);
+              ctx.lineTo(m.x, m.y);
+              ctx.stroke();
+            }
+          }
+
+          if (distMouse < mouseRadius) {
+            const alpha = (1 - distMouse / mouseRadius) * 0.65;
+            ctx.beginPath();
+            ctx.strokeStyle = `rgba(0, 255, 157, ${alpha})`;
+            ctx.lineWidth = 1.15;
+            ctx.moveTo(n.x, n.y);
+            ctx.lineTo(pointerPos.x, pointerPos.y);
+            ctx.stroke();
+
+            if (distMouse < radarRadius) {
+              ctx.beginPath();
+              ctx.arc(n.x, n.y, n.radius + 4, 0, Math.PI * 2);
+              ctx.strokeStyle = 'rgba(0, 255, 157, 0.45)';
+              ctx.lineWidth = 1;
+              ctx.stroke();
+            }
+          }
+
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, n.radius, 0, Math.PI * 2);
+          ctx.fillStyle = n.color;
+          ctx.fill();
+
+          if (n.hasTag) {
+            ctx.font = '9px "JetBrains Mono", monospace';
+            ctx.fillStyle = 'rgba(148, 163, 184, 0.5)';
+            ctx.fillText(n.tag, n.x + 6, n.y - 4);
+          }
+        }
+
+        for (let p of packets) {
+          if (nodes.length < 2) break;
+          const a = nodes[p.fromIdx];
+          const b = nodes[p.toIdx];
+          const dist = Math.hypot(a.x - b.x, a.y - b.y);
+
+          if (dist > maxLinkDist * 1.4 || p.fromIdx === p.toIdx) {
+            p.fromIdx = Math.floor(Math.random() * nodes.length);
+            for (let k = 0; k < nodes.length; k++) {
+              if (k !== p.fromIdx && Math.hypot(nodes[p.fromIdx].x - nodes[k].x, nodes[p.fromIdx].y - nodes[k].y) < maxLinkDist) {
+                p.toIdx = k;
+                break;
+              }
+            }
+            p.progress = 0;
+            continue;
+          }
+
+          p.progress += p.speed;
+          if (p.progress >= 1) {
+            p.fromIdx = p.toIdx;
+            p.progress = 0;
+            for (let k = 0; k < nodes.length; k++) {
+              if (k !== p.fromIdx && Math.hypot(nodes[p.fromIdx].x - nodes[k].x, nodes[p.fromIdx].y - nodes[k].y) < maxLinkDist) {
+                p.toIdx = k;
+                break;
+              }
+            }
+          }
+
+          const px = a.x + (b.x - a.x) * p.progress;
+          const py = a.y + (b.y - a.y) * p.progress;
+
+          ctx.beginPath();
+          ctx.arc(px, py, 2.3, 0, Math.PI * 2);
+          ctx.fillStyle = '#00ff9d';
+          ctx.shadowBlur = 8;
+          ctx.shadowColor = '#00ff9d';
+          ctx.fill();
+          ctx.shadowBlur = 0;
+        }
+
+        requestAnimationFrame(drawCyberMesh);
+      }
+
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        canvas.style.display = 'none';
+      } else {
+        drawCyberMesh();
+      }
+    };
+  </script>
+  <script>
+    (function () {
+      const EXTRA = {"ar": {"st1": "سنة خبرة", "st2": "خدمة رقمية وتقنية", "st3": "أنظمة تشغيل", "st4": "سرية وخصوصية", "pr1": "تواصل معي", "pr1d": "اشرح حالتك عبر واتساب أو الإيميل أو تيليجرام بالتفصيل.", "pr2": "تشخيص الحالة", "pr2d": "أحلل المشكلة بدقة وأحدد الحل الأنسب والخطوات المطلوبة.", "pr3": "التنفيذ بسرية", "pr3d": "أنفذ الحل باحترافية مع الحفاظ التام على خصوصيتك وبياناتك.", "pr4": "التسليم والمتابعة", "pr4d": "أتأكد من النتيجة وأقدم لك الدعم والنصائح لتفادي تكرار المشكلة.", "proc_title": "كيف أشتغل؟", "proc_sub": "أربع خطوات واضحة من أول تواصل حتى التسليم", "tl_up": "أحرف كبيرة", "tl_lo": "أحرف صغيرة", "tl_nu": "أرقام", "tl_sy": "رموز", "ck_len": "12 حرفاً أو أكثر", "ck_case": "أحرف كبيرة وصغيرة", "ck_num": "أرقام", "ck_sym": "رموز خاصة", "tools_title": "🧰 أدوات أمنية مجانية", "tools_sub": "الأدوات تعمل داخل متصفحك، ولا تتصل بخدمات خارجية إلا إذا أوضحت الأداة ذلك", "pw_title": "فاحص قوة كلمة المرور", "pw_note": "🔒 يعمل محلياً داخل المتصفح. ومع ذلك يُفضّل تجربة كلمة مشابهة بدل كتابة كلمة مرورك الحقيقية.", "gen_title": "مولّد كلمات مرور قوية", "gen_len": "الطول", "gen_btn": "توليد كلمة جديدة", "tp1": "فعّل التحقق بخطوتين (2FA)", "tp1d": "أضف طبقة حماية ثانية لكل حساب مهم، وفضّل تطبيق المصادقة على الرسائل النصية.", "tp2": "احذر روابط التصيّد", "tp2d": "لا تضغط على روابط مجهولة ولا تدخل بياناتك في صفحات وصلتك برسالة غير موثوقة.", "tp3": "كلمة مرور فريدة لكل حساب", "tp3d": "استخدم كلمات طويلة ومختلفة، ويفيدك مدير كلمات مرور موثوق لتخزينها.", "tp4": "حدّث أنظمتك وتطبيقاتك", "tp4d": "التحديثات تسدّ ثغرات أمنية معروفة، فلا تؤجلها.", "tp5": "احذر الشبكات العامة", "tp5d": "تجنب تسجيل الدخول للحسابات الحساسة عبر شبكات عامة غير موثوقة.", "tp6": "انسخ بياناتك احتياطياً", "tp6d": "احتفظ بنسخة احتياطية من ملفاتك وصورك المهمة في مكان منفصل وآمن.", "tips_title": "🛡️ نصائح أمنية سريعة", "tips_sub": "عادات بسيطة تحميك من معظم حالات الاختراق والاحتيال", "tp_em": "تتعرض للابتزاز الإلكتروني؟", "tp_emd": "لا تدفع أي مبلغ، ولا تحذف المحادثات أو الأدلة، والتقط لقطات شاشة، ثم تواصل معي فوراً.", "tp_btn": "تواصل الآن", "fq1": "هل بياناتي وحالتي سرية؟", "fa1": "أتعامل مع معلوماتك بسرية وأستخدمها لمتابعة طلبك فقط. إذا اخترت واتساب أو البريد، فستُرسل الرسالة عبر الخدمة المختارة وتخضع لسياساتها.", "fq2": "شو أعمل إذا تعرضت للابتزاز؟", "fa2": "لا تدفع أي مبلغ ولا تحذف المحادثات أو الأدلة، وخذ لقطات شاشة، وتواصل معي فوراً لتأمين حساباتك وأجهزتك.", "fq3": "هل فيك تسترجع حسابي المخترق؟", "fa3": "أعمل على استرجاع الحسابات المسروقة أو المعطلة على مختلف المنصات وتأمينها، ونجاح العملية يعتمد على حالة الحساب وسياسة المنصة.", "fq4": "شو لازم جهّز قبل ما أتواصل معك؟", "fa4": "نوع المشكلة، اسم المنصة أو الجهاز، ما الذي حدث ومتى، ولقطات شاشة إن وُجدت.", "fq5": "كيف بقدر أتواصل معك؟", "fa5": "عبر واتساب أو البريد الإلكتروني أو تيليجرام، وكلها موجودة بقسم التواصل أسفل الصفحة.", "fq6": "كم يستغرق تنفيذ الطلب؟", "fa6": "يختلف حسب نوع الحالة وتعقيدها، والحالات الطارئة مثل الابتزاز لها أولوية بالاستجابة.", "faq_title": "❓ أسئلة شائعة", "faq_sub": "إجابات سريعة على أكثر الأسئلة تكراراً", "avail": "متاح الآن", "nav_tools": "الأدوات الأمنية", "nav_tips": "نصائح أمنية", "nav_faq": "أسئلة شائعة"}, "en": {"st1": "Years of experience", "st2": "Digital & tech services", "st3": "Operating systems", "st4": "Confidentiality", "pr1": "Reach out", "pr1d": "Describe your case via WhatsApp, email or Telegram.", "pr2": "Diagnosis", "pr2d": "I analyze the issue precisely and define the best solution.", "pr3": "Confidential execution", "pr3d": "I carry out the fix professionally while fully protecting your privacy.", "pr4": "Delivery & follow-up", "pr4d": "I verify the result and give you support and tips to prevent recurrence.", "proc_title": "How I Work", "proc_sub": "Four clear steps from first contact to delivery", "tl_up": "Uppercase", "tl_lo": "Lowercase", "tl_nu": "Numbers", "tl_sy": "Symbols", "ck_len": "12+ characters", "ck_case": "Upper & lower case", "ck_num": "Numbers", "ck_sym": "Special symbols", "tools_title": "🧰 Free Security Tools", "tools_sub": "Tools run in your browser; external connections are disclosed when a tool requires them", "pw_title": "Password Strength Checker", "pw_note": "🔒 Runs locally in your browser. Still, try a similar password instead of typing your real one.", "gen_title": "Strong Password Generator", "gen_len": "Length", "gen_btn": "Generate new", "tp1": "Enable two-factor authentication (2FA)", "tp1d": "Add a second layer to every important account; prefer an authenticator app over SMS.", "tp2": "Beware of phishing links", "tp2d": "Never click unknown links or enter credentials on pages from untrusted messages.", "tp3": "A unique password for every account", "tp3d": "Use long, different passwords and a trusted password manager to store them.", "tp4": "Keep systems and apps updated", "tp4d": "Updates patch known vulnerabilities, so do not postpone them.", "tp5": "Be careful on public Wi-Fi", "tp5d": "Avoid signing in to sensitive accounts over untrusted public networks.", "tp6": "Back up your data", "tp6d": "Keep a backup of important files and photos in a separate, safe place.", "tips_title": "🛡️ Quick Security Tips", "tips_sub": "Simple habits that protect you from most hacks and scams", "tp_em": "Being blackmailed online?", "tp_emd": "Do not pay, do not delete chats or evidence, take screenshots, then contact me immediately.", "tp_btn": "Contact now", "fq1": "Is my case kept confidential?", "fa1": "Your information is handled confidentially and used to follow up on your request. If you choose WhatsApp or email, the message is processed by that service under its own policies.", "fq2": "What should I do if I am being blackmailed?", "fa2": "Do not pay, do not delete chats or evidence, take screenshots, and contact me right away to secure your accounts and devices.", "fq3": "Can you recover my hacked account?", "fa3": "I work on recovering stolen or locked accounts across platforms and securing them; success depends on the account state and the platform policy.", "fq4": "What should I prepare before contacting you?", "fa4": "The type of issue, the platform or device, what happened and when, and screenshots if available.", "fq5": "How can I contact you?", "fa5": "Via WhatsApp, email or Telegram — all listed in the contact section below.", "fq6": "How long does a request take?", "fa6": "It depends on the case and its complexity; urgent cases such as blackmail get priority.", "faq_title": "❓ Frequently Asked Questions", "faq_sub": "Quick answers to the most common questions", "avail": "Available now", "nav_tools": "Security Tools", "nav_tips": "Security Tips", "nav_faq": "FAQ"}};
+      const MSG = {"ar": {"weak0": "ضعيفة جداً", "weak1": "ضعيفة", "weak2": "متوسطة", "weak3": "قوية", "weak4": "قوية جداً", "common": "كلمة مرور شائعة جداً، تجنبها", "copied": "تم النسخ", "noset": "اختر نوع واحد على الأقل"}, "en": {"weak0": "Very weak", "weak1": "Weak", "weak2": "Medium", "weak3": "Strong", "weak4": "Very strong", "common": "Very common password, avoid it", "copied": "Copied", "noset": "Select at least one type"}};
+      for (const l of ['ar','en']) Object.assign(translations[l], EXTRA[l]);
+      const m = k => MSG[currentLang][k];
+      const root = document.documentElement;
+      root.classList.add('js');
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Scroll reveal
+      const secs = document.querySelectorAll('section');
+      if ('IntersectionObserver' in window && !reduce) {
+        const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.06 });
+        secs.forEach(x => { x.classList.add('reveal'); io.observe(x); });
+      }
+
+      // Counters
+      const fmt = (el, v) => { el.textContent = Math.round(v); };
+      const co = new IntersectionObserver(es => es.forEach(e => {
+        if (!e.isIntersecting) return; co.unobserve(e.target);
+        const target = +e.target.dataset.count;
+        if (reduce) { fmt(e.target, target); return; }
+        const t0 = performance.now(), dur = 1600;
+        (function step(now) { const p = Math.min((now - t0) / dur, 1); fmt(e.target, target * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); })(t0);
+      }), { threshold: 0.5 });
+      document.querySelectorAll('.counter').forEach(c => co.observe(c));
+
+      // Scroll progress + back to top
+      const bar = document.getElementById('scrollBar'), top = document.getElementById('toTopBtn');
+      function onScroll() {
+        const h = root.scrollHeight - window.innerHeight, y = window.scrollY;
+        bar.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+        top.style.display = y > 500 ? 'flex' : 'none';
+      }
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      top.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }));
+
+      // Re-apply translations (adds the new keys) and keep dynamic text in sync
+      const baseSet = window.setLanguage;
+      window.setLanguage = function (l) { baseSet(l); document.querySelectorAll('[data-en]').forEach(el => { el.dataset.ar = el.dataset.ar || el.textContent; el.textContent = l === 'en' ? el.dataset.en : el.dataset.ar; }); };
+      setLanguage(currentLang);
+    })();
+  </script>
+<script>
+  // Offline-friendly cache: network-first HTML, with cached fallback.
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}), { once: true });
+  }
+</script>
+
+<script>
+(function () {
+  var modal = document.getElementById('faqModal');
+  if (!modal) return;
+  var qEl = document.getElementById('faqModalQ'), aEl = document.getElementById('faqModalA');
+  var icEl = document.getElementById('faqModalIcon'), closeBtn = document.getElementById('faqClose');
+  var cta = document.getElementById('faqCta'), lastCard = null;
+  function open(card) {
+    lastCard = card;
+    qEl.textContent = card.querySelector('.faq-q').textContent;
+    aEl.textContent = card.querySelector('.faq-a').textContent;
+    var ic = card.querySelector('.faq-ic');
+    icEl.className = ic.className.replace(/\b(mx-auto|w-10|h-10|group-hover:scale-110|transition-transform)\b/g, '').trim() + ' w-11 h-11 rounded-xl flex items-center justify-center mb-3';
+    icEl.innerHTML = ic.innerHTML;
+    closeBtn.setAttribute('aria-label', document.documentElement.lang === 'en' ? 'Close' : 'إغلاق');
+    modal.classList.remove('hidden'); modal.classList.add('flex');
+    document.body.style.overflow = 'hidden';
+    closeBtn.focus();
+  }
+  function close() {
+    if (modal.classList.contains('hidden')) return;
+    modal.classList.add('hidden'); modal.classList.remove('flex');
+    document.body.style.overflow = '';
+    if (lastCard) lastCard.focus();
+  }
+  document.querySelectorAll('#faq .faq-card').forEach(function (c) { c.addEventListener('click', function () { open(c); }); });
+  closeBtn.addEventListener('click', close);
+  document.getElementById('faqBackdrop').addEventListener('click', close);
+  cta.addEventListener('click', function () { lastCard = null; close(); });
+  document.addEventListener('keydown', function (e) {
+    if (modal.classList.contains('hidden')) return;
+    if (e.key === 'Escape') { close(); return; }
+    if (e.key === 'Tab') {
+      var f = [closeBtn, cta], i = f.indexOf(document.activeElement);
+      e.preventDefault();
+      f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus();
+    }
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var sel=document.getElementById('issueCategory'),btn=document.getElementById('ddBtn'),list=document.getElementById('ddList'),wrap=document.getElementById('catWrap');
+  var icons={anti_extortion:'fa-shield-halved',account_recovery:'fa-key',removal:'fa-user-slash',tech_fix:'fa-screwdriver-wrench',dev:'fa-code',growth:'fa-chart-line',verify:'fa-circle-check',design:'fa-palette',topup:'fa-coins',other:'fa-comments'};
+  function build(){
+    list.innerHTML='';
+    Array.from(sel.options).forEach(function(o,i){
+      var d=document.createElement('div'),ic=document.createElement('i'),t=document.createElement('span');
+      d.setAttribute('role','option');d.tabIndex=-1;d.style.setProperty('--n',i);d.setAttribute('aria-selected',i===sel.selectedIndex);
+      ic.className='fa-solid '+icons[o.value];t.textContent=o.textContent.trim();
+      d.append(ic,t);d.onclick=function(){pick(i)};list.append(d);
+    });
+    var o=sel.options[sel.selectedIndex];
+    btn.children[0].className='fa-solid '+icons[o.value];btn.children[1].textContent=o.textContent.trim();
+  }
+  function toggle(open){
+    list.classList.toggle('open',open);btn.setAttribute('aria-expanded',open);
+    if(open)setTimeout(function(){list.children[sel.selectedIndex].focus()},50);
+  }
+  function pick(i){sel.selectedIndex=i;sel.dispatchEvent(new Event('change',{bubbles:true}));build();toggle(false);btn.focus()}
+  btn.onclick=function(){toggle(!list.classList.contains('open'))};
+  wrap.addEventListener('keydown',function(e){
+    var items=Array.from(list.children),i=items.indexOf(document.activeElement);
+    if(e.key==='Escape'){toggle(false);btn.focus()}
+    else if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(i<0)toggle(true);else items[(i+(e.key==='ArrowDown'?1:-1)+items.length)%items.length].focus()}
+    else if(i>=0&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(i)}
+    else if(e.key==='Tab')toggle(false);
+  });
+  document.addEventListener('click',function(e){if(!wrap.contains(e.target))toggle(false)});
+  new MutationObserver(build).observe(sel,{childList:true,subtree:true,characterData:true});
+  if(sel.form)sel.form.addEventListener('reset',function(){setTimeout(build)});
+  build();
+})();
+</script>
+</body>
+</html>
