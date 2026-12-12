@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تطبيقات MAX TECH</title>
+  <meta name="description" content="MAX TECH يقدم خدمات الأمن السيبراني واختبار الاختراق، برمجة المواقع والتطبيقات والأدوات، استعادة الحسابات، والحلول الرقمية والتقنية.">
+  <meta property="og:title" content="تطبيقات MAX TECH">
+  <meta property="og:description" content="اكتشف تطبيقاتنا وأدواتنا الرقمية، وحمّلها بسهولة.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://xx7xx-exe.github.io/maxtech/">
+  <meta property="og:site_name" content="MAX TECH">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:image" content="https://xx7xx-exe.github.io/maxtech/og-image.png?v=2">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MAX TECH - حسام المقدم خبير أمن سيبراني وحلول تقنية">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MAX TECH | خدمات تقنية ورقمية وبرمجة وأمن سيبراني">
+  <meta name="twitter:description" content="أمن سيبراني وبرمجة مواقع وتطبيقات وأدوات، استعادة حسابات، وحلول رقمية وتقنية.">
+  <meta name="twitter:image" content="https://xx7xx-exe.github.io/maxtech/og-image.png?v=2">
+  <link rel="canonical" href="https://xx7xx-exe.github.io/maxtech/trexmax.html">
+  
+  <script>
+    try { if (localStorage.getItem("theme") === "light") { document.documentElement.classList.remove("dark"); document.documentElement.classList.add("light"); } } catch (e) {}
+  </script>
+
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=5">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+  <link rel="manifest" href="manifest.json?v=2">
+  <meta name="theme-color" content="#060913">
+  <meta name="color-scheme" content="dark light">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Cairo, IBM Plex Sans Arabic, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"IBM Plex Sans Arabic"', '"Cairo"', 'sans-serif'],
+            display: ['"Cairo"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            cyber: {
+              bg: '#060913',
+              card: '#0c1222',
+              border: '#1a253c',
+              green: '#00ff9d',
+              cyan: '#38bdf8',
+              purple: '#a855f7',
+              danger: '#ff3b5c'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --cyber-green: #00ff9d;
+      --cyber-cyan: #38bdf8;
+      --cyber-bg: #060913;
+    }
+
+    body {
+      background-color: var(--cyber-bg);
+      color: #e2e8f0;
+      overflow-x: hidden;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #060913;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1e293b;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #00ff9d;
+    }
+
+    /* Subtle Matrix / Grid Background */
+    .cyber-grid {
+      background-size: 40px 40px;
+      background-image: 
+        linear-gradient(to right, rgba(0, 255, 157, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(56, 189, 248, 0.03) 1px, transparent 1px);
+    }
+
+    /* Glowing Effects */
+    .glow-green {
+      box-shadow: 0 0 25px rgba(0, 255, 157, 0.15);
+    }
+    .glow-green-hover:hover {
+      box-shadow: 0 0 30px rgba(0, 255, 157, 0.25);
+      border-color: rgba(0, 255, 157, 0.5);
+    }
+    .text-glow {
+      text-shadow: 0 0 18px rgba(0, 255, 157, 0.45);
+    }
+
+    /* Blinking Cursor */
+    .cursor-blink {
+      display: inline-block;
+      width: 8px;
+      height: 1.1em;
+      background-color: #00ff9d;
+      vertical-align: middle;
+      animation: blink 1s step-end infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    /* Scanner line animation on profile picture */
+    .scan-line {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #00ff9d, transparent);
+      animation: scan 3.5s linear infinite;
+      pointer-events: none;
+    }
+
+    @keyframes scan {
+      0% { top: 0%; opacity: 0; }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.9; }
+      100% { top: 100%; opacity: 0; }
+    }
+
+    /* Glass Card */
+    .glass-panel {
+      background: rgba(12, 18, 34, 0.78);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+
+    /* ===== Light Theme ===== */
+    html.light { color-scheme: light; }
+    html.light body { background-color: #f1f5f9; color: #1e293b; }
+    html.light .cyber-grid { background-image: linear-gradient(to right, rgba(15,23,42,0.045) 1px, transparent 1px), linear-gradient(to bottom, rgba(15,23,42,0.045) 1px, transparent 1px); }
+    html.light ::-webkit-scrollbar-track { background: #e2e8f0; }
+    html.light ::-webkit-scrollbar-thumb { background: #94a3b8; }
+    html.light ::-webkit-scrollbar-thumb:hover { background: #059669; }
+    html.light .glass-panel { background: rgba(255,255,255,0.82); border: 1px solid rgba(15,23,42,0.10); box-shadow: 0 1px 3px rgba(15,23,42,0.06); }
+    html.light .glow-green { box-shadow: 0 4px 24px rgba(5,150,105,0.12); }
+    html.light .glow-green-hover:hover { box-shadow: 0 6px 26px rgba(5,150,105,0.18); border-color: rgba(5,150,105,0.5); }
+    html.light .text-glow { text-shadow: none; }
+    html.light #matrixCanvas { opacity: 0.5; filter: brightness(0.5) saturate(1.6); }
+    html.light #cursorGlow { opacity: 0.12; }
+    html.light .cursor-blink { background-color: #059669; }
+    html.light .text-white { color: #0f172a; }
+    html.light .text-slate-100 { color: #0f172a; }
+    html.light .text-slate-200 { color: #1e293b; }
+    html.light .text-slate-300 { color: #334155; }
+    html.light .text-slate-400 { color: #475569; }
+    html.light .text-slate-500 { color: #64748b; }
+    html.light .text-slate-600 { color: #64748b; }
+    html.light .text-cyber-green { color: #047857; }
+    html.light .text-cyber-cyan { color: #0369a1; }
+    html.light .text-emerald-400 { color: #047857; }
+    html.light .text-rose-400 { color: #e11d48; }
+    html.light .text-rose-300 { color: #e11d48; }
+    html.light .text-amber-400 { color: #b45309; }
+    html.light .text-purple-400 { color: #7e22ce; }
+    html.light .text-blue-400 { color: #2563eb; }
+    html.light .text-blue-300 { color: #2563eb; }
+    html.light .text-pink-400 { color: #db2777; }
+    html.light .text-sky-400 { color: #0369a1; }
+    html.light .text-sky-300 { color: #0369a1; }
+    html.light .text-red-400 { color: #dc2626; }
+    html.light .text-orange-400 { color: #c2410c; }
+    html.light .text-orange-300 { color: #c2410c; }
+    html.light .text-cyan-400 { color: #0e7490; }
+    html.light .text-cyan-300 { color: #0e7490; }
+    html.light .bg-slate-900 { background-color: #eef2f7; }
+    html.light .bg-slate-800 { background-color: #e2e8f0; }
+    html.light .bg-slate-900\/95 { background-color: rgba(238,242,247,.95); }
+    html.light .bg-slate-900\/90 { background-color: rgba(238,242,247,.9); }
+    html.light .bg-slate-900\/80 { background-color: rgba(238,242,247,.9); }
+    html.light .bg-slate-900\/50 { background-color: rgba(238,242,247,.7); }
+    html.light .bg-slate-800\/90 { background-color: rgba(226,232,240,.95); }
+    html.light .bg-slate-800\/80 { background-color: rgba(226,232,240,.9); }
+    html.light .bg-slate-700\/30 { background-color: rgba(100,116,139,.12); }
+    html.light .bg-slate-950\/90 { background-color: rgba(255,255,255,.92); }
+    html.light .bg-slate-950\/75 { background-color: rgba(255,255,255,.85); }
+    html.light .bg-slate-950\/70 { background-color: rgba(248,250,252,.85); }
+    html.light .bg-cyber-card\/95 { background-color: rgba(255,255,255,.97); }
+    html.light .border-slate-700 { border-color: #cbd5e1; }
+    html.light .border-slate-800 { border-color: #e2e8f0; }
+    html.light .border-slate-700\/90 { border-color: rgba(203,213,225,.95); }
+    html.light .border-slate-700\/80 { border-color: rgba(203,213,225,.9); }
+    html.light .border-slate-800\/90 { border-color: rgba(226,232,240,.95); }
+    html.light .border-slate-800\/80 { border-color: rgba(226,232,240,.9); }
+    html.light .hover\:bg-slate-800\/60:hover { background-color: rgba(226,232,240,.85); }
+    html.light .hover\:bg-slate-700:hover, html.light .group:hover .group-hover\:bg-slate-700 { background-color: #cbd5e1; }
+    html.light .hover\:text-cyber-green:hover { color: #047857; }
+    html.light .hover\:text-cyber-bg:hover { color: #060913; }
+    html.light .hover\:text-white:hover { color: #0f172a; }
+    html.light .hover\:text-rose-400:hover { color: #e11d48; }
+    html.light .group:hover .group-hover\:text-white { color: #ffffff; }
+    html.light .group:hover .group-hover\:text-cyber-bg { color: #060913; }
+    html.light .group:hover .group-hover\:text-slate-950 { color: #020617; }
+    html.light .hover\:bg-cyber-green:hover, html.light .group:hover .group-hover\:bg-cyber-green { background-color: #00ff9d; }
+    html.light .hover\:bg-cyber-green:hover.text-cyber-green { color: #060913; }
+    /* keep-dark areas */
+    html.light .keep-dark { color-scheme: dark; }
+    html.light .keep-dark .text-white, html.light .keep-dark.text-white { color: #ffffff; }
+    html.light .keep-dark .text-slate-100, html.light .keep-dark.text-slate-100 { color: #f1f5f9; }
+    html.light .keep-dark .text-slate-200, html.light .keep-dark.text-slate-200 { color: #e2e8f0; }
+    html.light .keep-dark .text-slate-300, html.light .keep-dark.text-slate-300 { color: #cbd5e1; }
+    html.light .keep-dark .text-slate-400, html.light .keep-dark.text-slate-400 { color: #94a3b8; }
+    html.light .keep-dark .text-slate-500, html.light .keep-dark.text-slate-500 { color: #64748b; }
+    html.light .keep-dark .text-slate-600, html.light .keep-dark.text-slate-600 { color: #475569; }
+    html.light .keep-dark .text-cyber-green, html.light .keep-dark.text-cyber-green { color: #00ff9d; }
+    html.light .keep-dark .text-cyber-cyan, html.light .keep-dark.text-cyber-cyan { color: #38bdf8; }
+    html.light .keep-dark .text-emerald-400, html.light .keep-dark.text-emerald-400 { color: #34d399; }
+    html.light .keep-dark .text-rose-400, html.light .keep-dark.text-rose-400 { color: #fb7185; }
+    html.light .keep-dark .text-rose-300, html.light .keep-dark.text-rose-300 { color: #fda4af; }
+    html.light .keep-dark .text-amber-400, html.light .keep-dark.text-amber-400 { color: #fbbf24; }
+    html.light .keep-dark .text-purple-400, html.light .keep-dark.text-purple-400 { color: #c084fc; }
+    html.light .keep-dark .text-blue-400, html.light .keep-dark.text-blue-400 { color: #60a5fa; }
+    html.light .keep-dark .text-blue-300, html.light .keep-dark.text-blue-300 { color: #93c5fd; }
+    html.light .keep-dark .text-pink-400, html.light .keep-dark.text-pink-400 { color: #f472b6; }
+    html.light .keep-dark .text-sky-400, html.light .keep-dark.text-sky-400 { color: #38bdf8; }
+    html.light .keep-dark .text-sky-300, html.light .keep-dark.text-sky-300 { color: #7dd3fc; }
+    html.light .keep-dark .text-red-400, html.light .keep-dark.text-red-400 { color: #f87171; }
+    html.light .keep-dark .text-orange-400, html.light .keep-dark.text-orange-400 { color: #fb923c; }
+    html.light .keep-dark .text-orange-300, html.light .keep-dark.text-orange-300 { color: #fdba74; }
+    html.light .keep-dark .text-cyan-400, html.light .keep-dark.text-cyan-400 { color: #22d3ee; }
+    html.light .keep-dark .text-cyan-300, html.light .keep-dark.text-cyan-300 { color: #67e8f9; }
+    html.light .keep-dark .bg-slate-900, html.light .keep-dark.bg-slate-900 { background-color: #0f172a; }
+    html.light .keep-dark .bg-slate-800, html.light .keep-dark.bg-slate-800 { background-color: #1e293b; }
+    html.light .keep-dark .bg-slate-900\/95, html.light .keep-dark.bg-slate-900\/95 { background-color: rgba(15,23,42,.95); }
+    html.light .keep-dark .bg-slate-900\/90, html.light .keep-dark.bg-slate-900\/90 { background-color: rgba(15,23,42,.9); }
+    html.light .keep-dark .bg-slate-900\/80, html.light .keep-dark.bg-slate-900\/80 { background-color: rgba(15,23,42,.8); }
+    html.light .keep-dark .bg-slate-900\/50, html.light .keep-dark.bg-slate-900\/50 { background-color: rgba(15,23,42,.5); }
+    html.light .keep-dark .bg-slate-800\/90, html.light .keep-dark.bg-slate-800\/90 { background-color: rgba(30,41,59,.9); }
+    html.light .keep-dark .bg-slate-800\/80, html.light .keep-dark.bg-slate-800\/80 { background-color: rgba(30,41,59,.8); }
+    html.light .keep-dark .bg-slate-700\/30, html.light .keep-dark.bg-slate-700\/30 { background-color: rgba(51,65,85,.3); }
+    html.light .keep-dark .bg-slate-950\/90, html.light .keep-dark.bg-slate-950\/90 { background-color: rgba(2,6,23,.9); }
+    html.light .keep-dark .bg-slate-950\/75, html.light .keep-dark.bg-slate-950\/75 { background-color: rgba(2,6,23,.75); }
+    html.light .keep-dark .bg-slate-950\/70, html.light .keep-dark.bg-slate-950\/70 { background-color: rgba(2,6,23,.7); }
+    html.light .keep-dark .bg-cyber-card\/95, html.light .keep-dark.bg-cyber-card\/95 { background-color: rgba(12,18,34,.95); }
+    html.light .keep-dark .border-slate-700, html.light .keep-dark.border-slate-700 { border-color: #334155; }
+    html.light .keep-dark .border-slate-800, html.light .keep-dark.border-slate-800 { border-color: #1e293b; }
+    html.light .keep-dark .border-slate-700\/90, html.light .keep-dark.border-slate-700\/90 { border-color: rgba(51,65,85,.9); }
+    html.light .keep-dark .border-slate-700\/80, html.light .keep-dark.border-slate-700\/80 { border-color: rgba(51,65,85,.8); }
+    html.light .keep-dark .border-slate-800\/90, html.light .keep-dark.border-slate-800\/90 { border-color: rgba(30,41,59,.9); }
+    html.light .keep-dark .border-slate-800\/80, html.light .keep-dark.border-slate-800\/80 { border-color: rgba(30,41,59,.8); }
+    html.light .keep-dark .hover\:text-cyber-green:hover { color: #00ff9d; }
+    html.light .keep-dark .hover\:text-white:hover { color: #ffffff; }
+    html.light .keep-dark .glass-panel { background: rgba(12,18,34,0.78); border: 1px solid rgba(255,255,255,0.07); }
+
+    /* ===== Extra features ===== */
+    html.js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
+    html.js .reveal.in { opacity: 1; transform: none; }
+        @keyframes faqIn { from { opacity: 0; transform: translateY(10px) scale(.97); } to { opacity: 1; transform: none; } }
+    #faqModal.flex .faq-box { animation: faqIn .22s ease-out; }
+    @media (prefers-reduced-motion: reduce) { #faqModal.flex .faq-box { animation: none; } }
+    #faq .faq-card:focus-visible { outline: 2px solid #00ff9d; outline-offset: 2px; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq[open] summary i { transform: rotate(180deg); }
+    .faq[open] { border-color: rgba(0,255,157,.35); }
+    html.light .pw-seg { background-color: #cbd5e1; }
+  </style>
+<style id="light-pro">
+/* ===== Light theme refresh (affects light mode only) ===== */
+html.light body{background-color:#f4f7fb;color:#0f172a}
+html.light .cyber-grid{background-image:linear-gradient(to right,rgba(4,120,87,.055) 1px,transparent 1px),linear-gradient(to bottom,rgba(3,105,161,.045) 1px,transparent 1px),radial-gradient(900px 520px at 88% -8%,rgba(4,120,87,.09),transparent 62%),radial-gradient(760px 460px at 0% 22%,rgba(3,105,161,.07),transparent 60%);background-size:40px 40px,40px 40px,auto,auto;background-attachment:scroll,scroll,fixed,fixed}
+html.light #matrixCanvas{opacity:.4;filter:brightness(.55) saturate(1.5)}
+html.light ::selection{background:rgba(4,120,87,.22)!important;color:#0f172a!important}
+html.light ::-webkit-scrollbar-thumb{background:#a7b4c6}
+html.light ::-webkit-scrollbar-thumb:hover{background:#047857}
+
+/* البطاقات والهيدر */
+html.light .glass-panel:not(.keep-dark *){background:#fff;border:1px solid #dde5ef;box-shadow:0 1px 2px rgba(15,23,42,.04),0 12px 32px -20px rgba(15,23,42,.22)}
+html.light header.glass-panel{background:rgba(255,255,255,.88);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border:0;border-bottom:1px solid #dde5ef;box-shadow:0 1px 0 rgba(15,23,42,.03),0 8px 24px -18px rgba(15,23,42,.25)}
+html.light .glow-green-hover:hover:not(.keep-dark *){border-color:rgba(4,120,87,.5);box-shadow:0 14px 34px -16px rgba(4,120,87,.32)}
+html.light .faq[open]{border-color:rgba(4,120,87,.4)}
+
+/* الأزرار والشارات الخضراء */
+html.light .bg-cyber-green\/10:not(.keep-dark *){background-color:rgba(4,120,87,.08)}
+html.light .bg-cyber-green\/15:not(.keep-dark *){background-color:rgba(4,120,87,.10)}
+html.light .bg-cyber-green\/20:not(.keep-dark *){background-color:rgba(4,120,87,.13)}
+html.light .border-cyber-green\/30:not(.keep-dark *){border-color:rgba(4,120,87,.28)}
+html.light .border-cyber-green\/40:not(.keep-dark *){border-color:rgba(4,120,87,.36)}
+html.light .bg-cyber-green:not(.keep-dark *){background-color:#047857}
+html.light .bg-cyber-green.text-cyber-bg:not(.keep-dark *){color:#fff}
+html.light .hover\:bg-cyber-green:hover:not(.keep-dark *),html.light .group:hover .group-hover\:bg-cyber-green:not(.keep-dark *){background-color:#047857;border-color:#047857}
+html.light .hover\:text-cyber-bg:hover:not(.keep-dark *),html.light .group:hover .group-hover\:text-cyber-bg:not(.keep-dark *),html.light .hover\:bg-cyber-green:hover.text-cyber-green:not(.keep-dark *){color:#fff}
+html.light .bg-cyber-cyan\/10:not(.keep-dark *){background-color:rgba(3,105,161,.08)}
+html.light .hover\:bg-cyber-cyan\/15:hover:not(.keep-dark *){background-color:rgba(3,105,161,.12)}
+html.light .bg-slate-800\/90:not(.keep-dark *){background-color:#fff;border-color:#d3dce8}
+
+/* ===== صفحة الأدوات ===== */
+html.light main details{background:#fff;border:1px solid #dde5ef;box-shadow:0 1px 2px rgba(15,23,42,.04),0 12px 30px -22px rgba(15,23,42,.22)}
+html.light main details:hover,html.light main details[open]{border-color:rgba(4,120,87,.5);box-shadow:0 14px 34px -18px rgba(4,120,87,.3)}
+html.light summary{color:#0f172a}
+html.light main button,html.light main input,html.light main textarea,html.light main select{background:#f8fafc;color:#0f172a;border:1px solid #cdd7e4}
+html.light main button:hover{background:rgba(4,120,87,.08);border-color:#047857;color:#047857}
+html.light main input:focus,html.light main textarea:focus,html.light main select:focus{background:#fff;border-color:#047857;box-shadow:0 0 0 3px rgba(4,120,87,.14)}
+html.light main button[aria-selected=true]{background:#047857;border-color:#047857;color:#fff;box-shadow:0 6px 16px -8px rgba(4,120,87,.6)}
+html.light .mute{color:#64748b}
+html.light main a{color:#0369a1}
+html.light #bar i{background:#dbe3ee}
+</style>
+<style>
+#catWrap{--bg:#0f172a;--fg:#e2e8f0;--line:rgba(51,65,85,.8);--ac:#00ff9d;--hi:rgba(0,255,157,.13)}
+html.light #catWrap{--bg:#f8fafc;--fg:#1e293b;--line:#cdd7e4;--ac:#047857;--hi:rgba(4,120,87,.11)}
+#ddBtn,#ddList [role=option]{display:flex;align-items:center;gap:10px;width:100%;text-align:start;font-size:14px;color:var(--fg)}
+#ddBtn{padding:12px 14px;border-radius:12px;background:var(--bg);border:1px solid var(--line);transition:border-color .2s,box-shadow .2s}
+#ddBtn span{flex:1}
+#catWrap i{width:16px;text-align:center;color:var(--ac)}
+#ddBtn[aria-expanded=true],#ddBtn:focus-visible{outline:none;border-color:var(--ac);box-shadow:0 0 0 3px var(--hi)}
+#catWrap .dd-arrow{transition:transform .3s}
+#ddBtn[aria-expanded=true] .dd-arrow{transform:rotate(180deg)}
+#ddList{position:absolute;z-index:40;inset-inline:0;top:calc(100% + 6px);max-height:280px;overflow-y:auto;padding:6px;border-radius:14px;background:var(--bg);border:1px solid var(--ac);box-shadow:0 18px 40px rgba(0,0,0,.35);opacity:0;visibility:hidden;transform:translateY(-10px) scale(.97);transform-origin:top;transition:opacity .22s,transform .28s cubic-bezier(.2,.9,.3,1.3),visibility .28s}
+#ddList.open{opacity:1;visibility:visible;transform:none}
+#ddList [role=option]{padding:10px;border-radius:9px;cursor:pointer}
+#ddList.open [role=option]{animation:ddIn .3s both;animation-delay:calc(var(--n)*30ms)}
+#ddList [role=option]:hover,#ddList [role=option]:focus{background:var(--hi);outline:none}
+#ddList [aria-selected=true]{background:var(--hi);font-weight:700}
+@keyframes ddIn{from{opacity:0;transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){#catWrap *{transition:none!important;animation:none!important}}
+</style>
+<style>
+main section[id]{padding-top:1.5rem;padding-bottom:1.5rem}
+main section[id] h2{font-size:1.25rem;line-height:1.75rem}
+main section[id] h3{font-size:.95rem;line-height:1.4rem}
+main section[id] p{font-size:.75rem;line-height:1.25rem}
+main section[id] :is(.mb-8,.mb-6){margin-bottom:1rem}
+main section[id] .grid:is(.gap-4,.gap-5,.gap-6,.gap-8){gap:.75rem}
+main section[id] :is(.glass-panel,details):is(.p-5,.p-6,.p-7,.p-8,.sm\:p-5,.sm\:p-6,.sm\:p-8){padding:1rem}
+main section[id] :is(.w-11,.w-12,.w-14,.w-16):is(.h-11,.h-12,.h-14,.h-16){width:2.25rem;height:2.25rem;font-size:.875rem}
+main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
+#contact{padding-bottom:4rem}
+</style>
+<style>main section[id] #aboutParagraphs p{font-size:.95rem;line-height:1.75rem}</style>
+
+<style id="cyber-menu-modern">
+  #cyberMenuPanel{background:rgba(6,9,19,.97);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+  .cyber-menu-group{border:1px solid rgba(71,85,105,.48);border-radius:13px;background:rgba(15,23,42,.58);overflow:hidden;transition:border-color .2s,background .2s}
+  .cyber-menu-group[open]{border-color:rgba(0,255,157,.32);background:rgba(15,23,42,.82)}
+  .cyber-menu-heading{display:flex;align-items:center;gap:11px;padding:12px 13px;cursor:pointer;list-style:none;color:#e2e8f0;font-size:13px;font-weight:700;user-select:none}
+  .cyber-menu-heading::-webkit-details-marker{display:none}
+  .cyber-menu-heading:focus-visible{outline:2px solid #00ff9d;outline-offset:-3px;border-radius:12px}
+  .cyber-menu-heading-icon{width:29px;height:29px;display:grid;place-items:center;border-radius:9px;color:#00ff9d;background:rgba(0,255,157,.09);border:1px solid rgba(0,255,157,.2)}
+  .cyber-menu-heading-icon.cyan{color:#38bdf8;background:rgba(56,189,248,.09);border-color:rgba(56,189,248,.2)}
+  .cyber-menu-heading-icon.purple{color:#c084fc;background:rgba(168,85,247,.09);border-color:rgba(168,85,247,.2)}
+  .cyber-menu-chevron{font-size:10px;color:#64748b;transition:transform .22s}
+  .cyber-menu-group[open] .cyber-menu-chevron{transform:rotate(180deg);color:#00ff9d}
+  .cyber-menu-links{padding:0 9px 9px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .cyber-menu-links a{min-width:0;display:flex;align-items:center;gap:9px;padding:10px 11px;border:1px solid rgba(71,85,105,.28);border-radius:9px;color:#cbd5e1;background:rgba(2,6,23,.32);font-size:12px;line-height:1.45;transition:all .18s}
+  .cyber-menu-links a>i{width:16px;flex:0 0 16px;text-align:center;color:#00d98a;font-size:12px}
+  .cyber-menu-links a:hover,.cyber-menu-links a:focus-visible{color:#fff;background:rgba(0,255,157,.08);border-color:rgba(0,255,157,.35);outline:none;transform:translateY(-1px)}
+  .cyber-menu-contact{display:flex;align-items:center;justify-content:center;gap:10px;padding:12px 14px;border-radius:11px;background:linear-gradient(110deg,rgba(0,255,157,.16),rgba(56,189,248,.12));border:1px solid rgba(0,255,157,.38);color:#00ff9d;font-size:13px;font-weight:800;transition:filter .2s,transform .2s}
+  .cyber-menu-contact:hover{filter:brightness(1.15);transform:translateY(-1px)}
+  html.light #cyberMenuPanel{background:rgba(248,250,252,.98);border-color:rgba(4,120,87,.24)}
+  html.light #cyberMenuPanel .bg-slate-950\/70{background:rgba(226,232,240,.85)}
+  html.light #cyberMenuPanel .bg-slate-900\/95{background:rgba(248,250,252,.98)}
+  html.light .cyber-menu-group{background:rgba(255,255,255,.82);border-color:#dbe4ee}
+  html.light .cyber-menu-group[open]{background:#fff;border-color:rgba(4,120,87,.35)}
+  html.light .cyber-menu-heading{color:#1e293b}
+  html.light .cyber-menu-links a{background:#f8fafc;color:#334155;border-color:#e2e8f0}
+  html.light .cyber-menu-links a:hover{color:#065f46;background:rgba(4,120,87,.07);border-color:rgba(4,120,87,.3)}
+  html.light .cyber-menu-contact{color:#047857;background:linear-gradient(110deg,rgba(4,120,87,.1),rgba(3,105,161,.08));border-color:rgba(4,120,87,.3)}
+  @media(max-width:420px){.cyber-menu-links{grid-template-columns:1fr}.cyber-menu-links a{padding:10px 12px}}
+  @media(prefers-reduced-motion:reduce){.cyber-menu-group,.cyber-menu-chevron,.cyber-menu-links a,.cyber-menu-contact{transition:none!important}}
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "MAX TECH", "url": "https://xx7xx-exe.github.io/maxtech/", "image": "https://xx7xx-exe.github.io/maxtech/profile.jpg", "description": "MAX TECH يقدم خدمات الأمن السيبراني واختبار الاختراق، برمجة المواقع والتطبيقات والأدوات، استعادة الحسابات، والحلول الرقمية والتقنية.", "founder": {"@type": "Person", "name": "حسام المقدم"}, "telephone": "+963934668557"}</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "MAX TECH",
+    "alternateName": "ماكس تك",
+    "url": "https://xx7xx-exe.github.io/maxtech/"
+  }
+  </script>
+</head>
+<body class="cyber-grid min-h-screen relative selection:bg-cyber-green selection:text-cyber-bg">
+  <canvas id="matrixCanvas" class="fixed inset-0 pointer-events-none opacity-30 z-0"></canvas>
+  <div class="relative z-10 min-h-screen flex flex-col">
+    <header class="sticky top-0 z-40 glass-panel border-b border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+        <a href="index.html" class="flex items-center gap-2.5 group shrink-0" aria-label="العودة إلى MAX TECH">
+          <span class="w-9 h-9 rounded-lg bg-cyber-green/10 border border-cyber-green/40 flex items-center justify-center text-cyber-green"><i class="fa-solid fa-terminal text-sm"></i></span>
+          <span class="flex flex-col"><span class="font-mono font-bold text-white tracking-wider text-base sm:text-lg leading-none" dir="ltr">MAX<span class="text-cyber-green">_</span>TECH</span><span class="font-mono text-[10px] text-slate-400 tracking-widest mt-0.5" dir="ltr">SEC // OPS</span></span>
+        </a>
+        <div class="flex items-center gap-2">
+          <a href="index.html" class="inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-lg bg-cyber-green/10 hover:bg-cyber-green/20 text-cyber-green border border-cyber-green/30 font-semibold text-xs sm:text-sm transition"><i class="fa-solid fa-house"></i><span>الصفحة الرئيسية</span></a>
+          <button id="themeToggleBtn" type="button" aria-label="تبديل المظهر" class="w-10 h-10 rounded-lg bg-slate-800/80 text-slate-200 hover:text-cyber-green border border-slate-700 flex items-center justify-center"><i id="themeToggleIcon" class="fa-solid fa-sun text-sm"></i></button>
+        </div>
+      </div>
+    </header>
+    <main class="flex-1 relative z-10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-8 pb-1">
+        <a href="index.html" class="inline-flex items-center gap-2 text-slate-400 hover:text-cyber-green text-sm transition"><i class="fa-solid fa-arrow-right"></i> رجوع إلى الموقع الرئيسي</a>
+        <div class="text-center mt-7 mb-3">
+          <span class="font-mono text-xs text-amber-300 tracking-wider" dir="ltr">// MAX TECH APPLICATIONS</span>
+          <h1 class="font-display font-black text-2xl sm:text-3xl text-white mt-2">تطبيقات MAX TECH</h1>
+          <p class="text-slate-400 text-sm mt-2">اكتشف تطبيقاتنا وأدواتنا الرقمية، وحمّلها بسهولة.</p>
+        </div>
+      </div>
+    <!-- ==================== TREX MAX ANDROID APP ==================== -->
+    <section id="trexmax" class="max-w-6xl mx-auto px-4 sm:px-6 py-6">
+      <style>
+        #trexmax .trex-panel{background:linear-gradient(145deg,rgba(10,35,31,.96),rgba(8,19,25,.96));border:1px solid rgba(212,180,92,.28);box-shadow:0 12px 35px rgba(0,0,0,.18)}
+        #trexmax .trex-gold{color:#e6c779}
+        #trexmax .trex-shot{display:block;flex:0 0 auto;width:clamp(76px,11vw,112px);overflow:hidden;border:1px solid rgba(212,180,92,.22);border-radius:.75rem;background:#0b1718;transition:transform .2s,border-color .2s}
+        #trexmax .trex-shot:hover{transform:translateY(-2px);border-color:#e6c779}
+        #trexmax .trex-shot img{width:100%;height:126px;display:block;object-fit:cover}
+        #trexmax .trex-feature{border:1px solid rgba(148,163,184,.17);background:rgba(255,255,255,.035);border-radius:.8rem;padding:.65rem .75rem;min-width:0}
+        #trexmax-lightbox{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;padding:64px 56px 54px;box-sizing:border-box}
+        #trexmax-lightbox.open{display:flex}
+        #trexmax-lightbox img{display:block;width:auto;height:auto;max-width:calc(100vw - 112px);max-height:calc(100vh - 132px);max-height:calc(100dvh - 132px);object-fit:contain;border-radius:10px}
+        #trexmax-lightbox .trex-lb-control{position:fixed;z-index:2;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid rgba(230,199,121,.55);border-radius:50%;background:rgba(10,20,25,.82);color:#fff;font-size:25px;line-height:1;cursor:pointer;touch-action:manipulation}
+        #trexmax-lightbox .trex-lb-close{top:12px;left:12px;font-size:29px}
+        #trexmax-lightbox .trex-lb-prev{left:8px;top:50%;transform:translateY(-50%)}
+        #trexmax-lightbox .trex-lb-next{right:8px;top:50%;transform:translateY(-50%)}
+        #trexmax-lightbox .trex-lb-count{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);color:#fff;background:rgba(10,20,25,.78);border:1px solid rgba(230,199,121,.3);border-radius:20px;padding:5px 12px;font:12px monospace;direction:ltr}
+        @media(max-width:480px){#trexmax-lightbox{padding:60px 48px 52px}#trexmax-lightbox img{max-width:calc(100vw - 96px);max-height:calc(100vh - 124px);max-height:calc(100dvh - 124px)}#trexmax-lightbox .trex-lb-control{width:40px;height:40px}#trexmax-lightbox .trex-lb-prev{left:4px}#trexmax-lightbox .trex-lb-next{right:4px}}
+        #trexmax .trex-icon{width:clamp(76px,10vw,112px);height:clamp(76px,10vw,112px);object-fit:cover;border-radius:50%;border:2px solid rgba(230,199,121,.7);box-shadow:0 5px 22px rgba(0,0,0,.4)}
+        #trexmax .trex-gallery{display:flex;gap:.55rem;overflow-x:auto;padding:.15rem .1rem .5rem;scrollbar-width:thin}
+        @media(min-width:1024px){#trexmax .trex-gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));overflow:visible}#trexmax .trex-shot{width:100%}}
+      </style>
+      <div class="trex-panel rounded-2xl p-4 sm:p-5 relative overflow-hidden">
+        <div class="absolute -top-20 -left-20 w-56 h-56 rounded-full blur-3xl opacity-10" style="background:#e6c779"></div>
+        <div class="relative">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="font-mono text-xs trex-gold tracking-wider uppercase" dir="ltr">// ANDROID APP</span>
+            <span class="text-xs px-3 py-1 rounded-full border border-emerald-400/30 text-emerald-300 bg-emerald-400/10">متاح للتنزيل</span>
+          </div>
+
+          <div class="flex flex-col sm:flex-row-reverse items-center sm:items-start gap-4 sm:gap-5">
+            <img class="trex-icon shrink-0" src="./trexmax/app-icon.png" alt="أيقونة تطبيق TREX MAX">
+            <div class="min-w-0 flex-1 text-center sm:text-right">
+              <p class="trex-gold text-xs font-bold mb-1">من MAX TECH</p>
+              <h2 class="font-display font-black text-2xl sm:text-3xl text-white tracking-wide" dir="ltr">TREX MAX</h2>
+              <p class="text-slate-200 text-base mt-1 leading-relaxed">حاسبة نتائج التريكس والطرنيب</p>
+              <p class="text-slate-400 mt-1 leading-7 text-sm">سجّل واحسب نتائج جلسات اللعب بسهولة، وتابع نتائج الفرق والجولات، وارجع إلى سجلات ألعابك السابقة من خلال جدول واضح ومنظم.</p>
+              <div class="flex flex-wrap justify-center sm:justify-start gap-2 mt-3 text-xs">
+                <span class="px-3 py-1 rounded-full bg-slate-900/70 border border-slate-700 text-slate-200">الإصدار 1.0.9</span>
+                <span class="px-3 py-1 rounded-full bg-slate-900/70 border border-slate-700 text-slate-200">حوالي 2 ميجابايت</span>
+                <span class="px-3 py-1 rounded-full bg-slate-900/70 border border-slate-700 text-slate-200">Android</span>
+              </div>
+              <a href="./trexmax/TrexMax.apk" download class="inline-flex items-center justify-center gap-2 mt-3 px-5 py-2.5 rounded-xl font-bold text-slate-950 text-sm shadow-lg transition hover:brightness-110 hover:-translate-y-0.5" style="background:linear-gradient(100deg,#d9b866,#f0d98f)">
+                <i class="fa-brands fa-android text-lg"></i>
+                <span>تحميل التطبيق APK</span>
+                <i class="fa-solid fa-download"></i>
+              </a>
+              <p class="text-slate-500 text-xs mt-1.5">ملف تثبيت أندرويد مباشر من موقع MAX TECH.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-4">
+            <div class="trex-feature"><i class="fa-solid fa-wifi trex-gold text-base" aria-label="يعمل بدون إنترنت"></i><h3 class="text-white font-bold text-sm mt-1">بدون إنترنت</h3><p class="text-slate-400 text-xs mt-0.5">يعمل دون الحاجة إلى اتصال بالشبكة.</p></div>
+            <div class="trex-feature"><i class="fa-solid fa-shield-halved trex-gold text-base"></i><h3 class="text-white font-bold text-sm mt-1">بدون صلاحيات</h3><p class="text-slate-400 text-xs mt-0.5">لا يطلب أذونات من الجهاز بحسب وصف التطبيق.</p></div>
+            <div class="trex-feature"><i class="fa-solid fa-table-list trex-gold text-base"></i><h3 class="text-white font-bold text-sm mt-1">سجل النتائج</h3><p class="text-slate-400 text-xs mt-0.5">حفظ أسماء اللاعبين والتاريخ والنتائج السابقة.</p></div>
+            <div class="trex-feature"><i class="fa-solid fa-moon trex-gold text-base"></i><h3 class="text-white font-bold text-sm mt-1">مظهران</h3><p class="text-slate-400 text-xs mt-0.5">اختر الوضع الفاتح أو الداكن.</p></div>
+          </div>
+
+          <!-- Compact app rating: fixed display figures + per-device visitor rating -->
+          <div class="mt-4 rounded-xl border border-amber-300/20 bg-slate-950/35 px-4 py-3" id="trex-rating">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h3 class="text-white text-sm font-bold">تقييم تطبيق TREX MAX</h3>
+                <p class="text-slate-400 text-xs mt-1">التقييم المعروض</p>
+              </div>
+              <div class="flex items-center gap-2" aria-label="التقييم المعروض 4.7 من 5">
+                <strong class="text-2xl font-black trex-gold" dir="ltr">4.7</strong>
+                <div>
+                  <div class="flex gap-0.5 text-amber-300 text-sm" aria-hidden="true">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                  </div>
+                  <p class="text-slate-400 text-[11px] mt-0.5">من 5 · <span id="trex-rating-count">138</span> مقيّماً</p>
+                </div>
+              </div>
+            </div>
+            <div class="border-t border-slate-700/60 mt-3 pt-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+              <div>
+                <p class="text-white text-xs font-bold">شاركنا تقييمك</p>
+                <p id="trex-your-rating-label" class="text-slate-400 text-[11px] mt-0.5">اختر من نجمة إلى خمس نجوم</p>
+              </div>
+              <div class="flex items-center gap-1" role="group" aria-label="اختر تقييمك من خمس نجوم" dir="ltr">
+                <button type="button" class="trex-rating-star" data-rating="1" aria-label="نجمة واحدة"><i class="fa-regular fa-star"></i></button>
+                <button type="button" class="trex-rating-star" data-rating="2" aria-label="نجمتان"><i class="fa-regular fa-star"></i></button>
+                <button type="button" class="trex-rating-star" data-rating="3" aria-label="ثلاث نجوم"><i class="fa-regular fa-star"></i></button>
+                <button type="button" class="trex-rating-star" data-rating="4" aria-label="أربع نجوم"><i class="fa-regular fa-star"></i></button>
+                <button type="button" class="trex-rating-star" data-rating="5" aria-label="خمس نجوم"><i class="fa-regular fa-star"></i></button>
+              </div>
+            </div>
+            <p class="text-slate-500 text-[10px] mt-2">يمكنك تعديل تقييمك لاحقاً. تقييمك يُحفظ على هذا الجهاز فقط؛ والرقم والمتوسط أعلاه ثابتان وليسا إحصاءات مباشرة.</p>
+          </div>
+          <style>
+            #trex-rating .trex-rating-star{width:34px;height:34px;border-radius:8px;color:#e6c779;font-size:21px;display:grid;place-items:center;transition:background .18s,transform .18s}
+            #trex-rating .trex-rating-star:hover{background:rgba(230,199,121,.12);transform:translateY(-1px)}
+            #trex-rating .trex-rating-star:focus-visible{outline:2px solid #e6c779;outline-offset:2px}
+            html.light #trex-rating{background:rgba(255,255,255,.55)}
+          </style>
+          <script>
+            (function(){
+              const wrap=document.getElementById('trex-rating');
+              if(!wrap)return;
+              const key='trexmax_visitor_rating_v1';
+              const buttons=[...wrap.querySelectorAll('[data-rating]')];
+              const label=document.getElementById('trex-your-rating-label');
+              let saved=0;
+              try{saved=parseInt(localStorage.getItem(key)||'0',10)||0;}catch(e){}
+              const countLabel=document.getElementById('trex-rating-count');
+              function paint(value){
+                if(countLabel) countLabel.textContent=String(138+(value>=1&&value<=5?1:0));
+                buttons.forEach((button,index)=>{
+                  const active=index<value;
+                  button.innerHTML='<i class="fa-'+(active?'solid':'regular')+' fa-star"></i>';
+                  button.setAttribute('aria-pressed',String(index+1===value));
+                });
+                label.textContent=value?'تقييمك: '+value+' من 5 نجوم — يمكنك تغييره':'اختر من نجمة إلى خمس نجوم';
+              }
+              buttons.forEach(button=>button.addEventListener('click',()=>{
+                saved=Number(button.dataset.rating);
+                try{localStorage.setItem(key,String(saved));}catch(e){}
+                paint(saved);
+              }));
+              paint(saved>=1&&saved<=5?saved:0);
+            })();
+          </script>
+
+          <div class="mt-3 flex flex-col sm:flex-row items-center justify-between gap-3 rounded-xl border border-amber-300/20 bg-slate-950/35 px-4 py-3">
+            <div class="flex items-center gap-3 text-center sm:text-right">
+              <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-amber-300/25 bg-amber-300/10 trex-gold"><i class="fa-solid fa-mobile-screen-button"></i></span>
+              <div><p class="text-white text-sm font-bold">مصمم ليعمل على مختلف الأجهزة</p><p class="text-slate-400 text-xs mt-0.5">متوافق مع جميع الأجهزة، حتى الأجهزة ذات الإمكانيات المحدودة.</p></div>
+            </div>
+            <div class="h-px w-full sm:h-8 sm:w-px sm:mx-2 bg-amber-200/15"></div>
+            <div class="flex items-center gap-2 text-sm whitespace-nowrap"><i class="fa-solid fa-code trex-gold"></i><span class="text-slate-400">تطوير</span><strong class="text-white font-bold">حسام المقدم</strong></div>
+          </div>
+
+          <div class="mt-4">
+            <div class="flex flex-wrap items-end justify-between gap-2 mb-2">
+              <div><h3 class="text-white text-base sm:text-lg font-bold">لقطات من داخل التطبيق</h3><p class="text-slate-400 text-xs mt-0.5">اضغط على أي صورة لمشاهدتها بالحجم الكامل.</p></div>
+              <span class="text-xs trex-gold">TREX MAX · v1.0.9</span>
+            </div>
+            <div class="trex-gallery">
+              <button type="button" class="trex-shot text-right" data-trex-image="./trexmax/screen-1.jpg" aria-label="عرض شاشة أسماء اللاعبين"><img src="./trexmax/screen-1.jpg" alt="شاشة إدخال أسماء اللاعبين وترتيب الجلوس" loading="lazy"><span class="block p-1.5 text-[11px] text-slate-300">أسماء اللاعبين</span></button>
+              <button type="button" class="trex-shot text-right" data-trex-image="./trexmax/screen-2.jpg" aria-label="عرض شاشة اختيار اللعبة"><img src="./trexmax/screen-2.jpg" alt="شاشة اختيار لعبة تريكس شراكة" loading="lazy"><span class="block p-1.5 text-[11px] text-slate-300">اختيار اللعبة</span></button>
+              <button type="button" class="trex-shot text-right" data-trex-image="./trexmax/screen-3.jpg" aria-label="عرض شاشة بداية التسجيل"><img src="./trexmax/screen-3.jpg" alt="شاشة تحديد بداية التسجيل والفرق" loading="lazy"><span class="block p-1.5 text-[11px] text-slate-300">بداية التسجيل</span></button>
+              <button type="button" class="trex-shot text-right" data-trex-image="./trexmax/screen-4.jpg" aria-label="عرض شاشة تسجيل النتائج"><img src="./trexmax/screen-4.jpg" alt="شاشة تسجيل نتائج جولات التريكس" loading="lazy"><span class="block p-1.5 text-[11px] text-slate-300">تسجيل النتائج</span></button>
+              <button type="button" class="trex-shot text-right" data-trex-image="./trexmax/screen-5.jpg" aria-label="عرض جدول النتائج"><img src="./trexmax/screen-5.jpg" alt="جدول نتائج الجولات ومجموع النقاط" loading="lazy"><span class="block p-1.5 text-[11px] text-slate-300">جدول النتائج</span></button>
+              <button type="button" class="trex-shot text-right" data-trex-image="./trexmax/screen-6.jpg" aria-label="عرض معلومات التطبيق"><img src="./trexmax/screen-6.jpg" alt="صفحة معلومات تطبيق TREX MAX" loading="lazy"><span class="block p-1.5 text-[11px] text-slate-300">معلومات التطبيق</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="trexmax-lightbox" role="dialog" aria-modal="true" aria-label="معاينة صور التطبيق">
+        <button type="button" id="trexmax-lightbox-close" class="trex-lb-control trex-lb-close" aria-label="إغلاق">&times;</button>
+        <button type="button" id="trexmax-lightbox-prev" class="trex-lb-control trex-lb-prev" aria-label="الصورة السابقة">&#10094;</button>
+        <img src="" alt="صورة مكبرة من تطبيق TREX MAX">
+        <button type="button" id="trexmax-lightbox-next" class="trex-lb-control trex-lb-next" aria-label="الصورة التالية">&#10095;</button>
+        <span id="trexmax-lightbox-count" class="trex-lb-count" aria-live="polite"></span>
+      </div>
+      <script>
+        (function(){
+          const box=document.getElementById('trexmax-lightbox');
+          if(!box)return;
+          const big=box.querySelector('img');
+          const shots=Array.from(document.querySelectorAll('#trexmax [data-trex-image]'));
+          const count= document.getElementById('trexmax-lightbox-count');
+          let currentIndex=0;
+          let lightboxOpen=false;
+          let previousOverflow='';
+          let touchStartX=null;
+
+          function displayImage(index){
+            if(!shots.length)return;
+            currentIndex=(index+shots.length)%shots.length;
+            const button=shots[currentIndex];
+            big.src=button.getAttribute('data-trex-image');
+            big.alt=button.querySelector('img')?.alt || 'صورة من تطبيق TREX MAX';
+            count.textContent=(currentIndex+1)+' / '+shots.length;
+          }
+
+          function showImage(index){
+            if(lightboxOpen){displayImage(index);return;}
+            previousOverflow=document.body.style.overflow;
+            displayImage(index);
+            box.classList.add('open');
+            document.body.style.overflow='hidden';
+            lightboxOpen=true;
+            // Keep Android's Back button dedicated to closing the image preview.
+            history.pushState({trexMaxLightbox:true},'','#trexmax-image');
+          }
+
+          function hideImage(){
+            if(!lightboxOpen)return;
+            box.classList.remove('open');
+            big.src='';
+            document.body.style.overflow=previousOverflow;
+            lightboxOpen=false;
+          }
+
+          function closeImage(){
+            if(!lightboxOpen)return;
+            if(history.state && history.state.trexMaxLightbox){history.back();}
+            else hideImage();
+          }
+
+          shots.forEach((btn,index)=>btn.addEventListener('click',()=>showImage(index)));
+          document.getElementById('trexmax-lightbox-close').addEventListener('click',closeImage);
+          document.getElementById('trexmax-lightbox-prev').addEventListener('click',()=>displayImage(currentIndex-1));
+          document.getElementById('trexmax-lightbox-next').addEventListener('click',()=>displayImage(currentIndex+1));
+          box.addEventListener('click',e=>{if(e.target===box)closeImage();});
+          document.addEventListener('keydown',e=>{
+            if(!lightboxOpen)return;
+            if(e.key==='Escape')closeImage();
+            else if(e.key==='ArrowLeft')displayImage(currentIndex+1);
+            else if(e.key==='ArrowRight')displayImage(currentIndex-1);
+          });
+          box.addEventListener('touchstart',e=>{touchStartX=e.changedTouches[0].clientX;},{passive:true});
+          box.addEventListener('touchend',e=>{
+            if(touchStartX===null)return;
+            const delta=e.changedTouches[0].clientX-touchStartX;
+            if(Math.abs(delta)>45)displayImage(currentIndex+(delta<0?1:-1));
+            touchStartX=null;
+          },{passive:true});
+          window.addEventListener('popstate',()=>{if(lightboxOpen)hideImage();});
+        })();
+      </script>
+    </section>
+    <!-- ==================== END TREX MAX APP ==================== -->
+    </main>
+    <footer class="relative z-10 border-t border-slate-800/80 bg-slate-950/80 py-6 mt-8">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+        <span class="font-mono" dir="ltr">MAX TECH // Hussam Al-Mokadam</span>
+        <span>جميع الحقوق محفوظة © 2026 — حسام المقدم</span>
+        <a href="index.html" class="text-cyber-green hover:underline">العودة إلى الصفحة الرئيسية</a>
+      </div>
+    </footer>
+  </div>
+  <script>
+    (function(){
+      const root=document.documentElement,btn=document.getElementById('themeToggleBtn'),icon=document.getElementById('themeToggleIcon');
+      function render(){icon.className=root.classList.contains('light')?'fa-solid fa-moon text-sm':'fa-solid fa-sun text-sm';}
+      btn.addEventListener('click',()=>{const light=!root.classList.contains('light');root.classList.toggle('light',light);root.classList.toggle('dark',!light);try{localStorage.setItem('theme',light?'light':'dark')}catch(e){}render()});render();
+    })();
+  </script>
+</body>
+</html>
