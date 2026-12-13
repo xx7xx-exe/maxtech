@@ -1,5 +1,5 @@
-const CACHE_NAME = 'maxtech-shell-v2';
-const APP_SHELL = ['./', './index.html', './tools.html', './privacy.html', './404.html'];
+const CACHE_NAME = 'maxtech-shell-v3';
+const APP_SHELL = ['./', './index.html', './apps.html', './tools.html', './privacy.html', './404.html'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)).then(() => self.skipWaiting()));
 });
