@@ -28,12 +28,12 @@
   </script>
 <script src="https://cdn.tailwindcss.com"></script>
   
-  <!-- Google Fonts: Cairo, IBM Plex Sans Arabic, JetBrains Mono -->
+  
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
   
-  <!-- Font Awesome 6 Icons -->
+  
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
   <script>
@@ -75,7 +75,7 @@
       overflow-x: hidden;
     }
 
-    /* Custom Scrollbar */
+    
     ::-webkit-scrollbar {
       width: 8px;
       height: 8px;
@@ -91,7 +91,7 @@
       background: #00ff9d;
     }
 
-    /* Subtle Matrix / Grid Background */
+    
     .cyber-grid {
       background-size: 40px 40px;
       background-image: 
@@ -99,7 +99,7 @@
         linear-gradient(to bottom, rgba(56, 189, 248, 0.03) 1px, transparent 1px);
     }
 
-    /* Glowing Effects */
+    
     .glow-green {
       box-shadow: 0 0 25px rgba(0, 255, 157, 0.15);
     }
@@ -111,7 +111,7 @@
       text-shadow: 0 0 18px rgba(0, 255, 157, 0.45);
     }
 
-    /* Blinking Cursor */
+    
     .cursor-blink {
       display: inline-block;
       width: 8px;
@@ -126,7 +126,7 @@
       50% { opacity: 0; }
     }
 
-    /* Scanner line animation on profile picture */
+    
     .scan-line {
       position: absolute;
       top: 0;
@@ -145,7 +145,7 @@
       100% { top: 100%; opacity: 0; }
     }
 
-    /* Glass Card */
+    
     .glass-panel {
       background: rgba(12, 18, 34, 0.78);
       backdrop-filter: blur(12px);
@@ -156,7 +156,7 @@
       *, *::before, *::after { animation: none !important; transition: none !important; }
     }
 
-    /* ===== Light Theme ===== */
+    
     html.light { color-scheme: light; }
     html.light body { background-color: #f1f5f9; color: #1e293b; }
     html.light .cyber-grid { background-image: linear-gradient(to right, rgba(15,23,42,0.045) 1px, transparent 1px), linear-gradient(to bottom, rgba(15,23,42,0.045) 1px, transparent 1px); }
@@ -224,7 +224,7 @@
     html.light .group:hover .group-hover\:text-slate-950 { color: #020617; }
     html.light .hover\:bg-cyber-green:hover, html.light .group:hover .group-hover\:bg-cyber-green { background-color: #00ff9d; }
     html.light .hover\:bg-cyber-green:hover.text-cyber-green { color: #060913; }
-    /* keep-dark areas */
+    
     html.light .keep-dark { color-scheme: dark; }
     html.light .keep-dark .text-white, html.light .keep-dark.text-white { color: #ffffff; }
     html.light .keep-dark .text-slate-100, html.light .keep-dark.text-slate-100 { color: #f1f5f9; }
@@ -273,7 +273,7 @@
     html.light .keep-dark .hover\:text-white:hover { color: #ffffff; }
     html.light .keep-dark .glass-panel { background: rgba(12,18,34,0.78); border: 1px solid rgba(255,255,255,0.07); }
 
-    /* ===== Extra features ===== */
+    
     html.js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
     html.js .reveal.in { opacity: 1; transform: none; }
     .faq summary::-webkit-details-marker { display: none; }
@@ -299,7 +299,7 @@ html.light main button,html.light main input,html.light main textarea,html.light
 html.light main button[aria-selected=true]{color:#fff;background:#047857;border-color:#047857}html.light #bar i{background:#cbd5e1}
 </style>
 <style id="light-pro">
-/* ===== Light theme refresh (affects light mode only) ===== */
+
 html.light body{background-color:#f4f7fb;color:#0f172a}
 html.light .cyber-grid{background-image:linear-gradient(to right,rgba(4,120,87,.055) 1px,transparent 1px),linear-gradient(to bottom,rgba(3,105,161,.045) 1px,transparent 1px),radial-gradient(900px 520px at 88% -8%,rgba(4,120,87,.09),transparent 62%),radial-gradient(760px 460px at 0% 22%,rgba(3,105,161,.07),transparent 60%);background-size:40px 40px,40px 40px,auto,auto;background-attachment:scroll,scroll,fixed,fixed}
 html.light #matrixCanvas{opacity:.4;filter:brightness(.55) saturate(1.5)}
@@ -307,13 +307,13 @@ html.light ::selection{background:rgba(4,120,87,.22)!important;color:#0f172a!imp
 html.light ::-webkit-scrollbar-thumb{background:#a7b4c6}
 html.light ::-webkit-scrollbar-thumb:hover{background:#047857}
 
-/* البطاقات والهيدر */
+
 html.light .glass-panel:not(.keep-dark *){background:#fff;border:1px solid #dde5ef;box-shadow:0 1px 2px rgba(15,23,42,.04),0 12px 32px -20px rgba(15,23,42,.22)}
 html.light header.glass-panel{background:rgba(255,255,255,.88);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border:0;border-bottom:1px solid #dde5ef;box-shadow:0 1px 0 rgba(15,23,42,.03),0 8px 24px -18px rgba(15,23,42,.25)}
 html.light .glow-green-hover:hover:not(.keep-dark *){border-color:rgba(4,120,87,.5);box-shadow:0 14px 34px -16px rgba(4,120,87,.32)}
 html.light .faq[open]{border-color:rgba(4,120,87,.4)}
 
-/* الأزرار والشارات الخضراء */
+
 html.light .bg-cyber-green\/10:not(.keep-dark *){background-color:rgba(4,120,87,.08)}
 html.light .bg-cyber-green\/15:not(.keep-dark *){background-color:rgba(4,120,87,.10)}
 html.light .bg-cyber-green\/20:not(.keep-dark *){background-color:rgba(4,120,87,.13)}
@@ -327,7 +327,7 @@ html.light .bg-cyber-cyan\/10:not(.keep-dark *){background-color:rgba(3,105,161,
 html.light .hover\:bg-cyber-cyan\/15:hover:not(.keep-dark *){background-color:rgba(3,105,161,.12)}
 html.light .bg-slate-800\/90:not(.keep-dark *){background-color:#fff;border-color:#d3dce8}
 
-/* ===== صفحة الأدوات ===== */
+
 html.light main details{background:#fff;border:1px solid #dde5ef;box-shadow:0 1px 2px rgba(15,23,42,.04),0 12px 30px -22px rgba(15,23,42,.22)}
 html.light main details:hover,html.light main details[open]{border-color:rgba(4,120,87,.5);box-shadow:0 14px 34px -18px rgba(4,120,87,.3)}
 html.light summary{color:#0f172a}
@@ -389,7 +389,9 @@ main>details>summary>i{display:block!important;box-sizing:border-box;padding:0;m
 main>details>summary>i::before{display:block;width:100%;height:38px;line-height:38px;text-align:center}
 </style>
 <link rel="icon" href="favicon.ico?v=6" sizes="any">
-  <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=6"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=3"><link rel="manifest" href="manifest.json?v=3"></head>
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=6"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=3"><link rel="manifest" href="manifest.json?v=3">  <meta name="author" content="Hussam Al-Mokadam - MAX TECH">
+  <meta name="designer" content="MAX TECH">
+</head>
 <body class="cyber-grid font-sans min-h-screen relative selection:bg-cyber-green selection:text-cyber-bg">
 <canvas id="matrixCanvas" class="fixed inset-0 pointer-events-none opacity-45 z-0"></canvas>
 <div id="cursorGlow" class="fixed w-96 h-96 rounded-full pointer-events-none z-0 opacity-20 blur-3xl transition-transform duration-200 hidden md:block"
@@ -588,7 +590,7 @@ main>details>summary>i::before{display:block;width:100%;height:38px;line-height:
 
 <footer class="relative z-10 text-center py-8"><a href="index.html" class="font-mono text-sm text-cyber-cyan">&larr; MAX_TECH</a><span class="mx-3 text-slate-600">|</span><a href="privacy.html" class="font-mono text-sm text-cyber-cyan">سياسة الخصوصية</a><span class="mx-3 text-slate-600">|</span><a href="apps.html" class="font-mono text-sm text-cyber-cyan">التطبيقات</a></footer>
 
-<!-- ===== OSINT tools (public-data only) ===== -->
+
 <details id="ipintel" data-tab="OSINT"><summary>معلومات عنوان IP (IP Intelligence)</summary>
 <p class="mute">يعرض بيانات الشبكة العامة مثل الدولة ومزوّد الخدمة وASN. لا يحدد عنوان المنزل أو هوية المستخدم.</p>
 <label>عنوان IP</label><input id="oiIp" class="ltr" placeholder="8.8.8.8"><button id="oiIpRun" type="button">تحليل IP</button><pre id="oiIpOut" class="ltr" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre></details>
@@ -619,7 +621,7 @@ main>details>summary>i::before{display:block;width:100%;height:38px;line-height:
 <details id="docmeta" data-tab="OSINT"><summary>فاحص بيانات المستندات (Document Metadata Inspector)</summary>
 <p class="mute">يعرض معلومات الملف محلياً ويحاول استخراج حقول PDF الشائعة. قد لا تُقرأ كل الصيغ أو كل البيانات الوصفية.</p><input id="dmFile" type="file" accept=".pdf,.docx,.odt,.txt,.rtf"><pre id="dmOut" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre></details>
 
-<!-- ===== Social media tools ===== -->
+
 <details id="socialprofile" data-tab="السوشيال ميديا"><summary>محلل الملف الاجتماعي (Social Profile Analyzer)</summary>
 <p class="mute">تحليل إرشادي اعتماداً على الأرقام العامة التي تدخلها أنت؛ لا يسحب بيانات خاصة ولا يقيّم هوية صاحب الحساب.</p><input id="spUrl" class="ltr" placeholder="رابط الحساب العام"><input id="spFollowers" type="number" min="0" placeholder="عدد المتابعين"><input id="spFollowing" type="number" min="0" placeholder="عدد الذين تتابعهم"><input id="spPosts" type="number" min="0" placeholder="عدد المنشورات"><button id="spRun" type="button">حلّل الملف</button><pre id="spOut" style="white-space:pre-wrap"></pre></details>
 <details id="usersearch" data-tab="السوشيال ميديا"><summary>بحث اسم المستخدم عبر المنصات (Username Cross-Platform Search)</summary>
@@ -668,7 +670,6 @@ main>details>summary>i::before{display:block;width:100%;height:38px;line-height:
       });
       render();
     })();
-// 9. Ambient Cursor Glow
     const cursorGlow = document.getElementById('cursorGlow');
     const pointerPos = { x: -1000, y: -1000 };
     document.addEventListener('mousemove', (e) => {
@@ -686,7 +687,6 @@ main>details>summary>i::before{display:block;width:100%;height:38px;line-height:
       }
     }, { passive: true });
 
-    // 10. Modern Cyber Neural Mesh & Encrypted Data Packets Background
     window.onload = function () {
       const canvas = document.getElementById('matrixCanvas');
       const ctx = canvas.getContext('2d');
@@ -934,7 +934,6 @@ main>details>summary>i::before{display:block;width:100%;height:38px;line-height:
 const $=id=>document.getElementById(id);
 try{if(localStorage.getItem('theme')==='light')document.documentElement.classList.add('light')}catch(e){}
 
-// التبويبات والبحث والرابط المباشر
 const cards=[...document.querySelectorAll('details[data-tab]')];
 let tab=cards[0].dataset.tab;
 const names=[...new Set(cards.map(c=>c.dataset.tab))];
@@ -950,7 +949,6 @@ document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=async()=>{const el
   try{await navigator.clipboard.writeText(el.value);b.textContent='تم النسخ'}catch(e){el.select();b.textContent='انسخ يدوياً'}
   setTimeout(()=>b.textContent='نسخ',1500)});
 
-// مولّد كلمات المرور
 function rnd(n){const lim=Math.floor(4294967296/n)*n,a=new Uint32Array(1);do crypto.getRandomValues(a);while(a[0]>=lim);return a[0]%n}
 function generate(){const sets=[...document.querySelectorAll('.opt:checked')].map(c=>c.value),all=sets.join('');
   if(!sets.length){$('genOut').value='';$('genOut').placeholder=T('اختر نوعاً واحداً على الأقل');return}
@@ -959,7 +957,6 @@ function generate(){const sets=[...document.querySelectorAll('.opt:checked')].ma
 $('genBtn').onclick=generate;$('len').oninput=()=>{$('lenVal').textContent=$('len').value;generate()};
 document.querySelectorAll('.opt').forEach(c=>c.onchange=generate);generate();
 
-// فاحص القوة
 const COMMON=['123456','12345678','123456789','password','qwerty','abc123','111111','iloveyou','admin','welcome','letmein','000000','123123','password1','qwerty123'];
 $('pw').oninput=()=>{const v=$('pw').value,U=/[A-Z]/.test(v),L=/[a-z]/.test(v),N=/\d/.test(v),S=/[^A-Za-z0-9]/.test(v);
   const common=COMMON.includes(v.toLowerCase()),classes=[U,L,N,S].filter(Boolean).length;
@@ -976,7 +973,6 @@ $('eye').onclick=()=>{const show=$('pw').type==='password';$('pw').type=show?'te
 
 function parse(s){s=s.trim();if(!s)return null;try{const u=new URL(/^[a-z][a-z0-9+.-]*:\/\//i.test(s)?s:'https://'+s);return /^https?:$/.test(u.protocol)?u:null}catch(e){return null}}
 
-// فاحص الروابط
 $('urlBtn').onclick=()=>{const raw=$('url').value.trim(),u=parse(raw),out=$('urlRes');
   if(!u){out.textContent='الرابط غير صالح. الصقه كاملاً.';return}
   const h=u.hostname,w=[];
@@ -989,12 +985,10 @@ $('urlBtn').onclick=()=>{const raw=$('url').value.trim(),u=parse(raw),out=$('url
   out.textContent='الموقع الفعلي: '+h+'\n'+(w.length?w.map(x=>'تنبيه: '+x).join('\n'):'لا توجد ملاحظات على شكل الرابط');
   out.style.whiteSpace='pre-line'};
 
-// منظّف روابط التتبع
 $('cleanBtn').onclick=()=>{const u=parse($('dirty').value);if(!u){$('cleanOut').value=T('رابط غير صالح');return}
   [...u.searchParams.keys()].filter(k=>/^(utm_.*|fbclid|gclid|igsh|igshid|mc_eid|msclkid|ttclid)$/i.test(k)).forEach(k=>u.searchParams.delete(k));
   $('cleanOut').value=u.href};
 
-// مسح بيانات الصور
 let cleanImageUrl=null;
 $('img').onchange=()=>{const f=$('img').files[0],out=$('imgRes');if(cleanImageUrl){URL.revokeObjectURL(cleanImageUrl);cleanImageUrl=null}out.replaceChildren();if(!f)return;
   if(!['image/jpeg','image/png','image/webp'].includes(f.type)){out.textContent='صيغة غير مدعومة. اختر JPG أو PNG أو WebP.';return}
@@ -1006,7 +1000,6 @@ $('img').onchange=()=>{const f=$('img').files[0],out=$('imgRes');if(cleanImageUr
     c.toBlob(b=>{if(!b){out.textContent='تعذّر إنشاء النسخة النظيفة.';return}cleanImageUrl=URL.createObjectURL(b);const a=document.createElement('a');a.href=cleanImageUrl;a.download='clean-image.png';a.textContent='تنزيل النسخة النظيفة (PNG)';out.replaceChildren(a)},'image/png')};
   im.src=src};
 
-// مساعد الابتزاز
 document.querySelectorAll('[data-age]').forEach(b=>b.onclick=()=>{
   const steps=['لا تدفع ولا ترسل أي صور أو معلومات إضافية','صوّر المحادثات والحساب والروابط واحتفظ بها، ولا تحذف شيئاً','بعد حفظ الأدلة أبلغ المنصة واحظر الحساب','أبلغ الشرطة أو وحدة الجرائم الإلكترونية في بلدك','أمّن حساباتك: كلمة مرور جديدة وتحقق بخطوتين'];
   if(b.dataset.age==='minor')steps.unshift('أخبر الآن شخصاً بالغاً تثق به، فأنت لست مسؤولاً عما يحدث');
@@ -1016,7 +1009,6 @@ document.querySelectorAll('[data-age]').forEach(b=>b.onclick=()=>{
   const a=document.createElement('a');a.href='https://wa.me/963934668557?text='+encodeURIComponent('مرحباً، أحتاج مساعدة بخصوص ابتزاز إلكتروني');a.target='_blank';a.rel='noopener';a.textContent='تواصل مع MAX TECH';
   $('helpRes').replaceChildren(ol,p,a)});
 
-// اختبار التصيّد
 const QS=[['مبروك! ربحت هاتفاً. ادفع رسوم الشحن خلال ساعة.',true,'جائزة مفاجئة واستعجال وطلب دفع.'],
  ['صديقك: أرسلت لك كوداً بالغلط، ابعته لي بسرعة.',true,'الكود يخص حسابك، ومن يأخذه قد يسرقه.'],
  ['رمز الدخول 481920. لا تشاركه مع أحد.',false,'رسالة معتادة إذا كنت أنت من طلب الرمز. وإن لم تطلبه فلا تشاركه وراجع حسابك.'],
@@ -1029,7 +1021,6 @@ function answer(v){const ok=v===QS[qi][1];if(ok)score++;$('qScam').disabled=$('q
 $('qScam').onclick=()=>answer(true);$('qSafe').onclick=()=>answer(false);
 $('qNext').onclick=()=>{qi=(qi+1)%QS.length;if(!qi)score=0;ask()};ask();
 
-// بصمة الملف
 let job=0;
 function compare(){const e=$('expected').value.trim().toLowerCase(),h=$('hashOut').value;$('hashRes').textContent=e&&h?(e===h?'البصمتان متطابقتان':'البصمتان مختلفتان'):''}
 $('file').onchange=async()=>{const f=$('file').files[0],id=++job;$('hashOut').value='';$('hashRes').textContent='';if(!f)return;
@@ -1039,11 +1030,9 @@ $('file').onchange=async()=>{const f=$('file').files[0],id=++job;$('hashOut').va
   catch(e){$('hashRes').textContent='تعذّر الحساب. افتح الصفحة عبر https.'}};
 $('expected').oninput=compare;
 
-// عبارات المرور
 $('phBtn').onclick=()=>{const C='bcdfghjklmnpqrstvwyz',V='aeiou',p=x=>x[rnd(x.length)];
   $('phOut').value=Array.from({length:5},()=>p(C)+p(V)+p(C)+p(V)).join('-')};$('phBtn').onclick();
 
-// محلل الرسائل
 const SIGNS=[['استعجال',/بسرعة|فورا|عاجل|خلال (ساعة|24)|آخر فرصة|urgent|immediately/i],
  ['تهديد',/سيتم (حذف|إغلاق|ايقاف|إيقاف)|سنحذف|رح (ننشر|أنشر)|سأنشر|suspended/i],
  ['طلب مال',/حو[ّ]?ل|ادفع|رسوم|بطاقة|مبلغ|bitcoin|usdt|gift card/i],
@@ -1055,7 +1044,6 @@ $('msgBtn').onclick=()=>{const t=$('msg').value.replace(/[\u064B-\u0652]/g,'');
   const f=SIGNS.filter(x=>x[1].test(t)).map(x=>'علامة: '+x[0]);
   $('msgRes').textContent=f.length?f.join('\n')+'\nتأكد من المرسل بطريقة أخرى قبل أي خطوة.':'لم تظهر علامات معروفة'};
 
-// التشفير AES-GCM
 async function aesKey(pass,salt){const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pass),'PBKDF2',false,['deriveKey']);
   return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
 async function run(enc){const text=$('plain').value,pass=$('key').value,out=$('cipher');out.value='';
@@ -1219,7 +1207,6 @@ $('qrBtn').onclick=async()=>{const v=$('qrIn').value.trim(),o=$('qrOut');o.repla
 $('qrFile').onchange=async()=>{const f=$('qrFile').files[0],o=$('qrText');if(!f)return;o.textContent='جارٍ قراءة الصورة';if(!['image/jpeg','image/png','image/webp'].includes(f.type)||f.size>20*1024*1024){o.textContent='اختر صورة JPG أو PNG أو WebP لا يتجاوز حجمها 20 ميغابايت.';return}const im=new Image(),url=URL.createObjectURL(f);im.onload=async()=>{try{if(im.naturalWidth*im.naturalHeight>25000000)throw 0;await loadQrLibrary('read');const c=document.createElement('canvas'),k=Math.min(1,1800/Math.max(im.width,im.height));c.width=Math.max(1,Math.round(im.width*k));c.height=Math.max(1,Math.round(im.height*k));const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(im,0,0,c.width,c.height);const r=jsQR(x.getImageData(0,0,c.width,c.height).data,c.width,c.height);o.textContent=r?r.data:'لم أجد رمز QR واضحاً'}catch(e){o.textContent='تعذّرت القراءة. جرّب صورة أوضح وأصغر.'}finally{URL.revokeObjectURL(url)}};im.onerror=()=>{URL.revokeObjectURL(url);o.textContent='تعذّرت قراءة الصورة.'};im.src=url};
 </script>
 <script>
-// TOTP: توليد رموز RFC 6238 محلياً باستخدام Web Crypto (HMAC-SHA1).
 (function(){
   const byId = id => document.getElementById(id);
   const secretEl=byId('totpSecret'), codeEl=byId('totpCode'), resultEl=byId('totpResult'), statusEl=byId('totpStatus');
@@ -1246,7 +1233,6 @@ $('qrFile').onchange=async()=>{const f=$('qrFile').files[0],o=$('qrText');if(!f)
  const $=id=>document.getElementById(id);
  const say=(id,msg)=>{const e=$(id);if(e)e.textContent=msg};
  const safeUrl=(raw)=>{const u=new URL(raw);if(!['http:','https:'].includes(u.protocol))throw new Error('استخدم رابطاً يبدأ بـ http أو https.');return u};
- // Line-oriented diff using LCS, bounded to keep the page responsive.
  $('diffRun').addEventListener('click',()=>{
    const a=$('diffA').value.split(/\r?\n/),b=$('diffB').value.split(/\r?\n/);
    if(a.length>250||b.length>250){say('diffOut','الحد الأقصى 250 سطراً لكل نص.');return;}
@@ -1256,7 +1242,6 @@ $('qrFile').onchange=async()=>{const f=$('qrFile').files[0],o=$('qrText');if(!f)
    while(i<a.length||j<b.length){if(i<a.length&&j<b.length&&a[i]===b[j]){out.push('  '+a[i]);i++;j++;}else if(j<b.length&&(i===a.length||dp[i][j+1]>=dp[i+1][j])){out.push('+ '+b[j++]);}else out.push('- '+a[i++]);}
    $('diffOut').textContent=out.join('\n')||'لا يوجد اختلاف.';
  });
- // File encryption: MAXTECH1 | 16-byte salt | 12-byte IV | AES-GCM ciphertext.
  const magic=new TextEncoder().encode('MAXTECH1');
  async function derive(pass,salt){const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pass),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:310000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);}
  function downloadBlob(blob,name){const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500);}
@@ -1274,15 +1259,11 @@ $('qrFile').onchange=async()=>{const f=$('qrFile').files[0],o=$('qrText');if(!f)
    downloadBlob(new Blob([output],{type:'application/octet-stream'}),name);say('fcOut',mode==='enc'?'تم التشفير وتنزيل الملف.':'تم فك التشفير وتنزيل الملف.');
  }catch(e){say('fcOut','تعذرت العملية: '+(e.name==='OperationError'?'كلمة المرور غير صحيحة أو الملف تالف.':e.message));}}
  $('fcEncrypt').addEventListener('click',()=>fileCrypt('enc'));$('fcDecrypt').addEventListener('click',()=>fileCrypt('dec'));
- // Security header inspection is direct browser fetch; CORS restrictions are reported, never bypassed.
  $('hsRun').addEventListener('click',async()=>{try{const u=safeUrl($('hsUrl').value.trim());say('hsOut','جارٍ الاتصال…');const r=await fetch(u.href,{method:'GET',mode:'cors',credentials:'omit',redirect:'follow'});const names=['content-security-policy','strict-transport-security','x-content-type-options','x-frame-options','referrer-policy','permissions-policy','cross-origin-opener-policy','cross-origin-resource-policy'];let lines=['URL النهائي: '+r.url,'HTTP status: '+r.status+' '+r.statusText,'','الترويسات:'];for(const n of names){const v=r.headers.get(n);lines.push((v?'[موجود] ':'[غير متاح/مفقود] ')+n+(v?' : '+v:''));}say('hsOut',lines.join('\n'));}catch(e){say('hsOut',e.name==='TypeError'?'تعذر قراءة الاستجابة. غالباً يمنع الموقع CORS أو أن الاتصال فشل. لا يمكن تجاوز ذلك من صفحة المتصفح وحدها.':e.message);}});
- // DNS-over-HTTPS.
  $('dnsRun').addEventListener('click',async()=>{try{let host=$('dnsName').value.trim().replace(/^https?:\/\//i,'').split('/')[0];if(!host||/[\s?#]/.test(host))throw new Error('أدخل اسم نطاق صحيحاً مثل example.com.');const type=$('dnsType').value;say('dnsOut','جارٍ الاستعلام…');const u='https://cloudflare-dns.com/dns-query?name='+encodeURIComponent(host)+'&type='+encodeURIComponent(type);const r=await fetch(u,{headers:{accept:'application/dns-json'}});if(!r.ok)throw new Error('خدمة DNS أعادت HTTP '+r.status);const data=await r.json();const lines=['النطاق: '+host,'نوع السجل: '+type,'حالة DNS: '+(data.Status===0?'نجاح (NOERROR)':'رمز الحالة '+data.Status),''];(data.Answer||[]).forEach(x=>lines.push('TTL '+x.TTL+'  '+x.data));if(!data.Answer?.length)lines.push('لم تُرجع الخدمة سجلات إجابة لهذا النوع.');say('dnsOut',lines.join('\n'));}catch(e){say('dnsOut','تعذر الاستعلام: '+e.message);}});
- // HTML entities, safe decoding through a textarea text context.
  $('heEncode').addEventListener('click',()=>{const v=$('heIn').value;$('heOut').value=v.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');});
  $('heDecode').addEventListener('click',()=>{const t=document.createElement('textarea');t.innerHTML=$('heIn').value;$('heOut').value=t.value;});
  $('heCopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('heOut').value);say('heCopy','تم النسخ');}catch(e){$('heOut').select();say('heCopy','حدد النتيجة وانسخها يدوياً.');}});
- // Robots.txt and Sitemap: direct fetch only; cross-origin servers may deny CORS.
  $('rbRun').addEventListener('click',async()=>{try{const u=safeUrl($('rbUrl').value.trim());u.hash='';u.search='';const base=u.origin; say('rbOut','جارٍ جلب robots.txt…');const rr=await fetch(base+'/robots.txt',{mode:'cors',credentials:'omit'});if(!rr.ok)throw new Error('تعذر جلب robots.txt: HTTP '+rr.status);const txt=await rr.text();const maps=[...txt.matchAll(/^\s*Sitemap:\s*(\S+)/gim)].map(m=>m[1]);let lines=['robots.txt: تم الوصول بنجاح','',txt.slice(0,12000)||'(الملف فارغ)'];let targets=maps.length?maps:[base+'/sitemap.xml'];lines.push('','ملفات Sitemap المكتشفة: '+targets.length);
    for(const target of targets.slice(0,5)){try{const sr=await fetch(target,{mode:'cors',credentials:'omit'});if(!sr.ok){lines.push(target+' — HTTP '+sr.status);continue;}const xml=await sr.text();const doc=new DOMParser().parseFromString(xml,'application/xml');if(doc.querySelector('parsererror')){lines.push(target+' — استجابة ليست XML صالحاً.');continue;}const locs=doc.getElementsByTagName('loc');lines.push(target+' — '+locs.length+' عنوان URL'+(locs.length?'\n  '+Array.from(locs).slice(0,5).map(x=>x.textContent.trim()).join('\n  '):''));}catch(e){lines.push(target+' — تعذرت القراءة بسبب CORS أو الشبكة.');}}
    say('rbOut',lines.join('\n'));
@@ -1340,7 +1321,6 @@ document.querySelectorAll('details[data-tab]').forEach(function(d){var i=d.query
 </script>
 
 <script>
-// MAX TECH OSINT + Social tools. Public data only; no private account access.
 (()=>{
  const $=id=>document.getElementById(id), set=(id,v)=>{const e=$(id);if(e)e.textContent=v}, val=id=>($(id)?.value||'').trim();
  const link=(url,label)=>{const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=label;return a};
@@ -1350,57 +1330,32 @@ document.querySelectorAll('details[data-tab]').forEach(function(d){var i=d.query
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const safeUrl=s=>{try{const u=new URL(s);return /^https?:$/.test(u.protocol)?u:null}catch(e){return null}};
  const dns=async(name,type)=>{const u='https://cloudflare-dns.com/dns-query?name='+encodeURIComponent(name)+'&type='+type;const r=await fetch(u,{headers:{accept:'application/dns-json'}});if(!r.ok)throw Error('DNS query failed');return r.json()};
- // IP Intelligence
  $('oiIpRun').onclick=async()=>{const ip=val('oiIp');if(!validIP(ip)){set('oiIpOut','أدخل عنوان IPv4 أو IPv6 صحيحاً.');return}set('oiIpOut','جارٍ الاستعلام عن بيانات الشبكة العامة…');try{const r=await fetch('https://ipwho.is/'+encodeURIComponent(ip));const d=await r.json();if(!d.success)throw Error(d.message||'Lookup failed');set('oiIpOut',['IP: '+d.ip,'الدولة: '+[d.country,d.country_code].filter(Boolean).join(' (' )+(d.country_code?')':''),'المنطقة/المدينة: '+[d.region,d.city].filter(Boolean).join(' / '),'مزود الخدمة: '+(d.connection?.isp||'غير متاح'),'المنظمة: '+(d.connection?.org||'غير متاح'),'ASN: '+(d.connection?.asn||'غير متاح'),'نوع الاتصال: '+(d.connection?.type||'غير متاح'),'تنبيه: الموقع تقريبي لعنوان الشبكة وليس موقع شخص أو جهاز بدقة.'].join('\n'))}catch(e){set('oiIpOut','تعذّر الاستعلام. قد تكون الخدمة غير متاحة أو حظرت الطلب. '+e.message)}};
- // URL redirect chain
  $('orRun').onclick=()=>{const start=val('orStart'),raw=[start,...val('orChain').split(/\n+/)].filter(Boolean),out=[];if(!start){set('orOut','أدخل الرابط الأصلي.');return}raw.forEach((x,i)=>{const u=safeUrl(x.trim());if(!u){out.push((i+1)+'. رابط غير صالح: '+x);return}out.push((i+1)+'. '+u.href+'\n   النطاق: '+u.hostname+' | البروتوكول: '+u.protocol+' | HTTPS: '+(u.protocol==='https:'?'نعم':'لا'))});const hosts=raw.map(x=>safeUrl(x.trim())?.hostname).filter(Boolean);if(new Set(hosts).size>1)out.push('تنبيه: تغيّر النطاق بين بعض الخطوات. تحقق من الوجهة النهائية يدوياً.');set('orOut',out.join('\n'))};
- // image OSINT
  function imageInfo(file,outId,linksId){const out=$(outId),box=$(linksId);out.textContent='';box.replaceChildren();if(!file)return;const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{URL.revokeObjectURL(u);out.textContent=['الاسم: '+file.name,'الحجم: '+(file.size/1024).toFixed(1)+' KB','النوع: '+(file.type||'غير معروف'),'الأبعاد: '+im.naturalWidth+' × '+im.naturalHeight,'ملاحظة: لا يمكن استنتاج هوية الشخص أو مكانه من هذه المعلومات.'].join('\n');const q=encodeURIComponent(file.name.replace(/\.[^.]+$/,''));box.append(link('https://lens.google.com/','Google Lens'),document.createTextNode(' · '),link('https://www.bing.com/visualsearch','Bing Visual Search'),document.createTextNode(' · '),link('https://tineye.com/','TinEye'));};im.onerror=()=>{URL.revokeObjectURL(u);out.textContent='تعذرت قراءة الصورة.'};im.src=u;}
  $('ioFile').onchange=()=>imageInfo($('ioFile').files[0],'ioOut','ioLinks');
- // Email domain intelligence
  $('edRun').onclick=async()=>{const d=domainOf(val('edDomain'));if(!d){set('edOut','أدخل نطاقاً صحيحاً مثل example.com.');return}set('edOut','جارٍ فحص سجلات DNS العامة…');try{const [mx,txt,dm]=await Promise.all([dns(d,'MX'),dns(d,'TXT'),dns('_dmarc.'+d,'TXT')]);const rows=['النطاق: '+d,'سجلات MX:',...(mx.Answer||[]).map(x=>'  '+x.data),'سجلات TXT / SPF:',...(txt.Answer||[]).map(x=>'  '+x.data).filter(x=>/spf|v=spf/i.test(x)),'DMARC:',...(dm.Answer||[]).map(x=>'  '+x.data)];if(!(mx.Answer||[]).length)rows.push('لم تظهر سجلات MX في هذه الاستجابة.');if(!(dm.Answer||[]).length)rows.push('لم يظهر سجل DMARC.');set('edOut',rows.join('\n'))}catch(e){set('edOut','تعذّر الوصول إلى DNS-over-HTTPS. '+e.message)}};
- // GitHub public user lookup
  $('ghRun').onclick=async()=>{const u=val('ghUser').replace(/^@/,'');if(!/^[a-z\d](?:[a-z\d-]{0,37}[a-z\d])?$/i.test(u)){set('ghOut','اسم مستخدم GitHub غير صالح.');return}const box=$('ghOut');box.textContent='جارٍ البحث…';try{const [a,b]=await Promise.all([fetch('https://api.github.com/users/'+encodeURIComponent(u)),fetch('https://api.github.com/users/'+encodeURIComponent(u)+'/repos?per_page=100&sort=updated')]);if(!a.ok)throw Error(a.status===404?'لم يتم العثور على الحساب.':'GitHub API: '+a.status);const d=await a.json(),repos=b.ok?await b.json():[];box.replaceChildren();const pre=document.createElement('pre');pre.style.whiteSpace='pre-wrap';pre.textContent=['الاسم: '+(d.name||'غير معلن'),'المستخدم: @'+d.login,'النبذة: '+(d.bio||'غير معلنة'),'الموقع: '+(d.location||'غير معلن'),'المستودعات العامة: '+d.public_repos,'المتابعون: '+d.followers,'يتابع: '+d.following,'آخر تحديث ضمن أول 100 مستودع: '+(repos[0]?.updated_at||'غير متاح')].join('\n');box.append(pre,link(d.html_url,'فتح الملف العام على GitHub'));}catch(e){box.textContent='تعذّر جلب البيانات: '+e.message+'. قد تكون وصلت إلى حد الطلبات العام.'}};
- // Phone number parsing with free open-source library
  $('phRun').onclick=async()=>{const n=val('phNumber');if(!/^\+?[\d\s().-]{7,22}$/.test(n)){set('phoneOut','أدخل رقماً مع رمز الدولة، مثل +1… أو +963…');return}set('phoneOut','جارٍ تحميل محلّل أرقام مفتوح المصدر…');try{if(!window.libphonenumber){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/libphonenumber-js@1.11.20/bundle/libphonenumber-js.min.js';s.onload=resolve;s.onerror=reject;document.head.append(s)})}const P=window.libphonenumber;const p=P.parsePhoneNumber(n);set('phoneOut',['الصيغة الدولية: '+p.number,'الدولة/المنطقة: '+(p.country||'غير محددة'),'الصيغة الوطنية: '+p.formatNational(),'صالح حسب قواعد الترقيم: '+(p.isValid()?'نعم':'لا أو غير معروف'),'النوع: '+(p.getType?.()||'غير متاح'),'لا يمكن لهذه النتيجة تحديد مالك الرقم أو موقعه أو شركة الاتصالات الحالية.'].join('\n'))}catch(e){set('phoneOut','تعذّر تحليل الرقم. تأكد من كتابة رمز الدولة والاتصال لتحميل المكتبة.')}};
- // Email OSINT
  $('eoRun').onclick=async()=>{const email=val('eoEmail').toLowerCase(),m=email.match(/^([^\s@]+)@([^\s@]+\.[^\s@]+)$/);if(!m){set('eoOut','صيغة البريد غير صحيحة.');return}const d=m[2];set('eoOut','البريد بصيغة صحيحة مبدئياً: '+email+'\nالنطاق: '+d+'\nجارٍ فحص سجلات MX…');try{const x=await dns(d,'MX');const mx=(x.Answer||[]).map(a=>a.data);set('eoOut',['البريد: '+email,'النطاق: '+d,'سجلات MX: '+(mx.length?mx.join(' | '):'لم تظهر سجلات MX'),'هذه المعلومات لا تثبت وجود صندوق البريد أو أن صاحبه يستخدمه.'].join('\n'))}catch(e){set('eoOut','العنوان صحيح شكلياً، لكن تعذّر فحص MX. لا يمكن تأكيد وجود صندوق البريد.')}};
- // MAC vendor lookup
  $('macRun').onclick=async()=>{let m=val('macIn').toUpperCase().replace(/[^0-9A-F]/g,'');if(m.length!==12){set('macOut','أدخل عنوان MAC كاملاً من 12 خانة hex.');return}const mac=m.match(/.{2}/g).join(':');set('macOut','جارٍ البحث عن الشركة المصنّعة…');try{const r=await fetch('https://api.macvendors.com/'+encodeURIComponent(mac));if(!r.ok)throw Error('not found');set('macOut','MAC: '+mac+'\nالشركة المسجلة: '+await r.text()+'\nقد تكون العناوين العشوائية أو المحلية غير قابلة للربط بمصنّع.')}catch(e){set('macOut','لم تتوفر نتيجة آلية. جرّب قاعدة IEEE أو MAC Vendors يدوياً: https://macvendors.com/\nهذا البحث لا يكشف مالك الجهاز أو موقعه.')}};
- // Public person professional search
  $('poRun').onclick=()=>{const n=val('poName'),f=val('poField');if(!n){set('poOut','أدخل اسماً عاماً أو مهنياً.');return}const q=encodeURIComponent('"'+n+'" '+f);links('poOut',[['https://www.google.com/search?q='+q,'بحث ويب عام'],['https://www.linkedin.com/search/results/people/?keywords='+encodeURIComponent(n+' '+f),'LinkedIn أشخاص'],['https://github.com/search?q='+encodeURIComponent(n)+'&type=users','GitHub public profiles'],['https://scholar.google.com/scholar?q='+q,'Google Scholar']])};
- // Email exposure - user initiated external lookup
  $('ebRun').onclick=()=>{const e=val('ebEmail');if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)){set('ebOut','أدخل بريداً صحيح الصيغة.');return}links('ebOut',[['https://haveibeenpwned.com/','Have I Been Pwned (أدخل البريد بنفسك)'],['https://monitor.mozilla.org/','Mozilla Monitor']]);};
- // IP reputation external sources
  $('irRun').onclick=()=>{const ip=val('irIp');if(!validIP(ip)){set('irOut','أدخل IP صحيحاً.');return}links('irOut',[['https://www.abuseipdb.com/check/'+encodeURIComponent(ip),'AbuseIPDB'],['https://www.virustotal.com/gui/ip-address/'+encodeURIComponent(ip),'VirusTotal'],['https://talosintelligence.com/reputation_center/lookup?search='+encodeURIComponent(ip),'Cisco Talos']])};
- // URL reputation external sources
  $('urRun').onclick=()=>{const u=safeUrl(val('urUrl'));if(!u){set('urOut','أدخل رابط HTTP أو HTTPS صالحاً.');return}const e=encodeURIComponent(u.href);links('urOut',[['https://www.virustotal.com/gui/home/url','VirusTotal (ألصق الرابط بنفسك)'],['https://urlhaus.abuse.ch/browse/','URLhaus'],['https://transparencyreport.google.com/safe-browsing/search?url='+e,'Google Safe Browsing']])};
- // Document metadata, best-effort local extraction
  $('dmFile').onchange=async()=>{const f=$('dmFile').files[0];if(!f)return;const out=$('dmOut');out.textContent='جارٍ قراءة الملف محلياً…';const base=['الاسم: '+f.name,'الحجم: '+(f.size/1024).toFixed(1)+' KB','النوع: '+(f.type||'غير معروف'),'آخر تعديل: '+new Date(f.lastModified).toLocaleString()];try{if(f.size>20*1024*1024)throw Error('الحد الأقصى 20 MB.');if(f.name.toLowerCase().endsWith('.pdf')){const b=new Uint8Array(await f.arrayBuffer());let t='';for(let i=0;i<b.length;i++)t+=String.fromCharCode(b[i]);for(const k of ['Title','Author','Subject','Creator','Producer','CreationDate','ModDate']){const re=new RegExp('/'+k+'\\s*\\(([^)]{0,500})\\)');const m=t.match(re);if(m)base.push(k+': '+m[1])}if(base.length===4)base.push('لم تُستخرج حقول PDF نصية شائعة؛ قد تكون البيانات مشفرة أو بصيغة أخرى.')}else if(/\.docx$/i.test(f.name)||/\.odt$/i.test(f.name)){if(!window.JSZip)await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js';s.onload=resolve;s.onerror=reject;document.head.append(s)});const zip=await JSZip.loadAsync(await f.arrayBuffer());const path=f.name.toLowerCase().endsWith('.docx')?'docProps/core.xml':'meta.xml';const z=zip.file(path);if(!z)throw Error('لم توجد بيانات وصفية معيارية داخل المستند.');const xml=new DOMParser().parseFromString(await z.async('text'),'application/xml');if(xml.querySelector('parsererror'))throw Error('تعذرت قراءة بيانات المستند الوصفية.');for(const key of ['title','creator','subject','description','keywords','lastModifiedBy','created','modified']){const el=xml.getElementsByTagNameNS('*',key)[0]||xml.getElementsByTagName(key)[0];if(el&&el.textContent.trim())base.push(key+': '+el.textContent.trim())}if(base.length===4)base.push('لم تُعثر على حقول وصفية شائعة.')}else if(/\.(txt|rtf)$/i.test(f.name)){base.push('ملف نصي/RTF؛ لم يتم تعديل محتواه.')}else base.push('الصيغة لا تدعم استخراجاً كاملاً في هذه النسخة؛ المعلومات أعلاه تخص الملف نفسه.');out.textContent=base.join('\n')+'\n\nافحص البيانات قبل مشاركة المستند؛ قد يحتوي على معلومات شخصية.'}catch(e){out.textContent=e.message}};
- // Social profile analyzer
  $('spRun').onclick=()=>{const f=Number(val('spFollowers')),g=Number(val('spFollowing')),p=Number(val('spPosts'));if(!Number.isFinite(f)||f<=0){set('spOut','أدخل عدد متابعين أكبر من صفر.');return}set('spOut',['نسبة المتابعة إلى المتابعين: '+(g/f).toFixed(2),'المنشورات لكل 1000 متابع: '+(p/f*1000).toFixed(1),'الرابط: '+(safeUrl(val('spUrl'))?.href||'لم يُدخل رابط صالح'),'هذه مؤشرات وصفية فقط ولا تقيس جودة الجمهور أو مصداقية الحساب.'].join('\n'))};
- // Username cross-platform search
  $('usRun').onclick=()=>{const u=val('usName').replace(/^@/,'');if(!/^[a-zA-Z0-9._-]{2,30}$/.test(u)){set('usOut','استخدم 2–30 حرفاً/رقماً أو . _ - بدون @.');return}const e=encodeURIComponent(u);links('usOut',[['https://www.instagram.com/'+e+'/','Instagram'],['https://www.tiktok.com/@'+e,'TikTok'],['https://www.youtube.com/@'+e,'YouTube'],['https://x.com/'+e,'X'],['https://www.facebook.com/'+e,'Facebook'],['https://github.com/'+e,'GitHub'],['https://www.reddit.com/user/'+e+'/','Reddit'],['https://www.twitch.tv/'+e,'Twitch']])};
- // Engagement rate
  $('erRun').onclick=()=>{const f=Number(val('erFollowers')),l=Number(val('erLikes')),c=Number(val('erComments')),s=Number(val('erShares')||0);if(f<=0||[l,c,s].some(x=>x<0)){set('erOut','أدخل متابعين أكبر من صفر ومقاييس غير سالبة.');return}set('erOut','معدل التفاعل = '+((l+c+s)/f*100).toFixed(2)+'%\n(الإعجابات + التعليقات + المشاركات) ÷ المتابعين × 100. استخدم متوسط عدة منشورات للمقارنة بشكل أفضل.')};
- // Follower quality indicators
  $('fqRun').onclick=()=>{const f=Number(val('fqFollowers')),g=Number(val('fqFollowing')),l=Number(val('fqLikes')),c=Number(val('fqComments'));if(f<=0||[g,l,c].some(x=>x<0)){set('fqOut','أدخل أرقاماً صحيحة.');return}set('fqOut',['نسبة المتابعة/المتابعين: '+(g/f).toFixed(2),'التفاعل الظاهر: '+((l+c)/f*100).toFixed(2)+'%','متوسط التفاعل لكل متابع: '+((l+c)/f).toFixed(4),'هذه ليست أداة كشف بوتات؛ لا يمكن تصنيف أصالة المتابعين من هذه النسب وحدها.'].join('\n'))};
- // Bio generator
  $('bgRun').onclick=()=>{const n=val('bgName'),topic=val('bgNiche'),v=val('bgValue'),cta=val('bgCta');if(!topic&&!v){set('bgOut','أدخل المجال أو القيمة التي تقدمها.');return}const style=val('bgStyle');const lines=style==='pro'?[`${n?n+' | ':''}${topic}`,v,cta?'للتواصل: '+cta:'']:style==='friendly'?[`أهلاً! ${n?n+' هنا. ':''}مهتم بـ ${topic}.`,v,cta?'خلّينا نتواصل: '+cta:'']:[`🎯 ${topic}`,`✨ ${v}`,cta?`👇 ${cta}`:''];set('bgOut',lines.filter(Boolean).join('\n'))};$('bgCopy').onclick=()=>navigator.clipboard?.writeText($('bgOut').textContent).then(()=>set('bgCopy','تم النسخ')).catch(()=>{});
- // Post planner
  $('psAdd').onclick=()=>{const title=val('psTitle'),date=val('psDate'),time=val('psTime');if(!title||!date||!time){set('psList','أكمل العنوان والتاريخ والوقت.');return}const li=document.createElement('li');li.textContent=date+' '+time+' — '+title+' ';const b=document.createElement('button');b.textContent='حذف';b.onclick=()=>li.remove();li.append(b);$('psList').append(li);$('psTitle').value=''};
- // Hashtag suggestions
  $('htRun').onclick=()=>{const t=val('htTopic').replace(/[^\p{L}\p{N}\s]/gu,' ').trim();if(!t){set('htOut','أدخل موضوعاً.');return}const words=t.split(/\s+/).filter(Boolean).slice(0,4),base=words.map(x=>'#'+x.replace(/\s/g,'')),lang=val('htLang');const ar=['#محتوى','#تعلم','#نصائح','#ابداع','#مجتمع'];const en=['#content','#learn','#tips','#creative','#community'];const out=[...base,...(lang==='ar'?ar:lang==='en'?en:[...ar,...en])];set('htOut',[...new Set(out)].join('  '))};
- // Image resizer
  let resizedBlob=null;$('srRun').onclick=()=>{const f=$('srFile').files[0];if(!f){set('srOut','اختر صورة أولاً.');return}const [w,h]=val('srPreset').split(',').map(Number),u=URL.createObjectURL(f),im=new Image();im.onload=()=>{URL.revokeObjectURL(u);const c=$('srCanvas'),x=c.getContext('2d');c.width=w;c.height=h;const scale=Math.max(w/im.width,h/im.height),sw=w/scale,sh=h/scale,sx=(im.width-sw)/2,sy=(im.height-sh)/2;x.clearRect(0,0,w,h);x.drawImage(im,sx,sy,sw,sh,0,0,w,h);c.toBlob(b=>{resizedBlob=b;set('srOut','تم تجهيز الصورة بالمقاس المطلوب. تم الاقتصاص من الوسط عند اختلاف النسبة.')},'image/png')};im.onerror=()=>{URL.revokeObjectURL(u);set('srOut','تعذرت قراءة الصورة.')};im.src=u};$('srSave').onclick=()=>{if(!resizedBlob){set('srOut','جهّز الصورة أولاً.');return}const a=document.createElement('a');a.href=URL.createObjectURL(resizedBlob);a.download='maxtech-social-image.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
- // Social phishing message checker
  $('sfRun').onclick=()=>{const t=val('sfText');if(!t){set('sfOut','الصق نص الرسالة أو الرابط.');return}const urls=t.match(/https?:\/\/[^\s<>()]+|(?:www\.)?[a-z0-9-]+\.[a-z]{2,}(?:\/[^\s]*)?/gi)||[],flags=[];if(/كود|رمز تحقق|otp|verification code|password|كلمة المرور/i.test(t))flags.push('طلب رمز تحقق أو كلمة مرور: لا تشاركها مطلقاً.');if(/اربح|فزت|جائزة|مبروك|urgent|عاجل|خلال ساعة|سيتم إغلاق/i.test(t))flags.push('لغة استعجال أو جائزة/تهديد.');urls.forEach(x=>{const u=safeUrl(x.startsWith('http')?x:'https://'+x);if(!u){flags.push('رابط غير واضح: '+x);return}if(u.protocol==='http:')flags.push('الرابط يستخدم HTTP غير المشفر: '+u.hostname);if(u.hostname.includes('xn--'))flags.push('نطاق Punycode قد يخفي تشابهاً بصرياً: '+u.hostname);if(u.username||u.password)flags.push('بيانات دخول مضمنة في الرابط: '+u.hostname);if(/bit\.ly|tinyurl|t\.co|cutt\.ly/i.test(u.hostname))flags.push('رابط مختصر يخفي الوجهة: '+u.hostname)});set('sfOut',(flags.length?flags.map(x=>'⚠ '+x).join('\n'):'لم تُكتشف مؤشرات شائعة؛ هذا لا يعني أن الرسالة آمنة.')+'\nعدد الروابط المكتشفة: '+urls.length+'\nلا تفتح الرابط من هنا؛ افحصه بمصدر موثوق إذا لزم.')};
- // Impersonation checklist
  $('imRun').onclick=()=>{const a=safeUrl(val('imOfficial')),b=safeUrl(val('imSuspect'));if(!a||!b){set('imOut','أدخل رابطين صالحين للمقارنة.');return}set('imOut',['الحساب المرجعي: '+a.href,'الحساب المشتبه: '+b.href,'النطاقان: '+a.hostname+' / '+b.hostname,'تطابق النطاق: '+(a.hostname===b.hostname?'نعم':'لا'),'ملاحظاتك: '+(val('imNotes')||'لا توجد'),'تحقق يدوياً من تاريخ الحساب، الروابط الرسمية، أسلوب النشر، شارة التوثيق، ووسائل التواصل الرسمية. اختلاف النطاق وحده لا يثبت الانتحال.'].join('\n'))};
- // YouTube metrics
  $('yaRun').onclick=()=>{const s=Number(val('yaSubs')),v=Number(val('yaViews')),l=Number(val('yaLikes')),c=Number(val('yaComments'));if(s<=0){set('yaOut','أدخل عدد مشتركين أكبر من صفر.');return}set('yaOut',['المشاهدات/المشتركين: '+(v/s*100).toFixed(2)+'%','التفاعل/المشاهدات: '+(v?((l+c)/v*100).toFixed(2)+'%':'غير محسوب'),'المشتركون: '+s,'هذه تقديرات من الأرقام المدخلة وليست بيانات API أو تحليلات داخلية.'].join('\n'))};
  const platformCalc=(prefix)=>{const f=Number(val(prefix+'Followers')),l=Number(val(prefix+'Likes')),c=Number(val(prefix+'Comments'));if(f<=0){set(prefix+'Out','أدخل عدد متابعين أكبر من صفر.');return}const lines=['معدل التفاعل التقريبي: '+((l+c)/f*100).toFixed(2)+'%','متوسط التفاعل لكل متابع: '+((l+c)/f).toFixed(4)];const reach=Number(val('igReach'));if(prefix==='ig'&&reach>0)lines.push('الإعجابات والتعليقات ÷ الوصول: '+((l+c)/reach*100).toFixed(2)+'%');if(prefix==='tt'){const v=Number(val('ttViews'));if(v>0)lines.push('التفاعل ÷ المشاهدات: '+((l+c)/v*100).toFixed(2)+'%')}lines.push('الأرقام المدخلة يدوياً؛ ليست بيانات خاصة أو اتصالاً رسمياً بالمنصة.');set(prefix+'Out',lines.join('\n'))};$('igRun').onclick=()=>platformCalc('ig');$('ttRun').onclick=()=>platformCalc('tt');
- // Extend existing Arabic/English dictionary, then refresh visible text when English is active.
  if(typeof LD!=='undefined')Object.assign(LD,{
  'معلومات عنوان IP (IP Intelligence)':'IP Intelligence','محلل تحويلات الروابط (URL Redirect Analyzer)':'URL Redirect Analyzer','مساعد OSINT للصور (Image OSINT Assistant)':'Image OSINT Assistant','معلومات نطاق البريد (Email Domain Intelligence)':'Email Domain Intelligence','استكشاف GitHub (GitHub OSINT)':'GitHub OSINT','معلومات رقم الهاتف (Phone Number Intelligence)':'Phone Number Intelligence','فحص عنوان البريد (Email OSINT)':'Email OSINT','البحث عن مُصنّع MAC (MAC Address Lookup)':'MAC Address Lookup','بحث مهني عن شخصية عامة (Public Person OSINT)':'Public Person OSINT','فحص ظهور البريد في التسريبات (Email Exposure Checker)':'Email Exposure Checker','سمعة عنوان IP (IP Reputation Checker)':'IP Reputation Checker','سمعة الرابط (URL Reputation Checker)':'URL Reputation Checker','فاحص بيانات المستندات (Document Metadata Inspector)':'Document Metadata Inspector','محلل الملف الاجتماعي (Social Profile Analyzer)':'Social Profile Analyzer','بحث اسم المستخدم عبر المنصات (Username Cross-Platform Search)':'Username Cross-Platform Search','حاسبة معدل التفاعل (Engagement Rate Calculator)':'Engagement Rate Calculator','مؤشرات جودة الجمهور (Follower Quality Analyzer)':'Follower Quality Analyzer','فاحص صورة الملف (Profile Image Inspector)':'Profile Image Inspector','مولّد النبذة التعريفية (Bio Generator)':'Bio Generator','مخطط جدولة المنشورات (Post Scheduler Planner)':'Post Scheduler Planner','مقترح الهاشتاغات (Hashtag Research Tool)':'Hashtag Research Tool','مغيّر مقاسات صور السوشيال (Social Media Image Resizer)':'Social Media Image Resizer','فاحص روابط التصيّد الاجتماعي (Social Phishing Link Checker)':'Social Phishing Link Checker','مساعد التحقق من انتحال الحساب (Impersonation Checker)':'Impersonation Checker','محلل قناة YouTube (YouTube Channel Analyzer)':'YouTube Channel Analyzer','مؤشرات Instagram العامة (Instagram Profile Insights)':'Instagram Profile Insights','مؤشرات TikTok العامة (TikTok Profile Insights)':'TikTok Profile Insights','OSINT':'OSINT','السوشيال ميديا':'Social Media'
  });

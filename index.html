@@ -34,15 +34,15 @@
   <meta name="theme-color" content="#060913">
   <meta name="color-scheme" content="dark light">
 
-  <!-- Tailwind CSS -->
+  
   <script src="https://cdn.tailwindcss.com"></script>
   
-  <!-- Google Fonts: Cairo, IBM Plex Sans Arabic, JetBrains Mono -->
+  
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
   
-  <!-- Font Awesome 6 Icons -->
+  
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
   <script>
@@ -84,7 +84,7 @@
       overflow-x: hidden;
     }
 
-    /* Custom Scrollbar */
+    
     ::-webkit-scrollbar {
       width: 8px;
       height: 8px;
@@ -100,7 +100,7 @@
       background: #00ff9d;
     }
 
-    /* Subtle Matrix / Grid Background */
+    
     .cyber-grid {
       background-size: 40px 40px;
       background-image: 
@@ -108,7 +108,7 @@
         linear-gradient(to bottom, rgba(56, 189, 248, 0.03) 1px, transparent 1px);
     }
 
-    /* Glowing Effects */
+    
     .glow-green {
       box-shadow: 0 0 25px rgba(0, 255, 157, 0.15);
     }
@@ -120,7 +120,7 @@
       text-shadow: 0 0 18px rgba(0, 255, 157, 0.45);
     }
 
-    /* Blinking Cursor */
+    
     .cursor-blink {
       display: inline-block;
       width: 8px;
@@ -135,7 +135,7 @@
       50% { opacity: 0; }
     }
 
-    /* Scanner line animation on profile picture */
+    
     .scan-line {
       position: absolute;
       top: 0;
@@ -154,7 +154,7 @@
       100% { top: 100%; opacity: 0; }
     }
 
-    /* Glass Card */
+    
     .glass-panel {
       background: rgba(12, 18, 34, 0.78);
       backdrop-filter: blur(12px);
@@ -165,7 +165,7 @@
       *, *::before, *::after { animation: none !important; transition: none !important; }
     }
 
-    /* ===== Light Theme ===== */
+    
     html.light { color-scheme: light; }
     html.light body { background-color: #f1f5f9; color: #1e293b; }
     html.light .cyber-grid { background-image: linear-gradient(to right, rgba(15,23,42,0.045) 1px, transparent 1px), linear-gradient(to bottom, rgba(15,23,42,0.045) 1px, transparent 1px); }
@@ -233,7 +233,7 @@
     html.light .group:hover .group-hover\:text-slate-950 { color: #020617; }
     html.light .hover\:bg-cyber-green:hover, html.light .group:hover .group-hover\:bg-cyber-green { background-color: #00ff9d; }
     html.light .hover\:bg-cyber-green:hover.text-cyber-green { color: #060913; }
-    /* keep-dark areas */
+    
     html.light .keep-dark { color-scheme: dark; }
     html.light .keep-dark .text-white, html.light .keep-dark.text-white { color: #ffffff; }
     html.light .keep-dark .text-slate-100, html.light .keep-dark.text-slate-100 { color: #f1f5f9; }
@@ -282,7 +282,7 @@
     html.light .keep-dark .hover\:text-white:hover { color: #ffffff; }
     html.light .keep-dark .glass-panel { background: rgba(12,18,34,0.78); border: 1px solid rgba(255,255,255,0.07); }
 
-    /* ===== Extra features ===== */
+    
     html.js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
     html.js .reveal.in { opacity: 1; transform: none; }
         @keyframes faqIn { from { opacity: 0; transform: translateY(10px) scale(.97); } to { opacity: 1; transform: none; } }
@@ -295,7 +295,7 @@
     html.light .pw-seg { background-color: #cbd5e1; }
   </style>
 <style id="light-pro">
-/* ===== Light theme refresh (affects light mode only) ===== */
+
 html.light body{background-color:#f4f7fb;color:#0f172a}
 html.light .cyber-grid{background-image:linear-gradient(to right,rgba(4,120,87,.055) 1px,transparent 1px),linear-gradient(to bottom,rgba(3,105,161,.045) 1px,transparent 1px),radial-gradient(900px 520px at 88% -8%,rgba(4,120,87,.09),transparent 62%),radial-gradient(760px 460px at 0% 22%,rgba(3,105,161,.07),transparent 60%);background-size:40px 40px,40px 40px,auto,auto;background-attachment:scroll,scroll,fixed,fixed}
 html.light #matrixCanvas{opacity:.4;filter:brightness(.55) saturate(1.5)}
@@ -303,13 +303,13 @@ html.light ::selection{background:rgba(4,120,87,.22)!important;color:#0f172a!imp
 html.light ::-webkit-scrollbar-thumb{background:#a7b4c6}
 html.light ::-webkit-scrollbar-thumb:hover{background:#047857}
 
-/* البطاقات والهيدر */
+
 html.light .glass-panel:not(.keep-dark *){background:#fff;border:1px solid #dde5ef;box-shadow:0 1px 2px rgba(15,23,42,.04),0 12px 32px -20px rgba(15,23,42,.22)}
 html.light header.glass-panel{background:rgba(255,255,255,.88);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border:0;border-bottom:1px solid #dde5ef;box-shadow:0 1px 0 rgba(15,23,42,.03),0 8px 24px -18px rgba(15,23,42,.25)}
 html.light .glow-green-hover:hover:not(.keep-dark *){border-color:rgba(4,120,87,.5);box-shadow:0 14px 34px -16px rgba(4,120,87,.32)}
 html.light .faq[open]{border-color:rgba(4,120,87,.4)}
 
-/* الأزرار والشارات الخضراء */
+
 html.light .bg-cyber-green\/10:not(.keep-dark *){background-color:rgba(4,120,87,.08)}
 html.light .bg-cyber-green\/15:not(.keep-dark *){background-color:rgba(4,120,87,.10)}
 html.light .bg-cyber-green\/20:not(.keep-dark *){background-color:rgba(4,120,87,.13)}
@@ -323,7 +323,7 @@ html.light .bg-cyber-cyan\/10:not(.keep-dark *){background-color:rgba(3,105,161,
 html.light .hover\:bg-cyber-cyan\/15:hover:not(.keep-dark *){background-color:rgba(3,105,161,.12)}
 html.light .bg-slate-800\/90:not(.keep-dark *){background-color:#fff;border-color:#d3dce8}
 
-/* ===== صفحة الأدوات ===== */
+
 html.light main details{background:#fff;border:1px solid #dde5ef;box-shadow:0 1px 2px rgba(15,23,42,.04),0 12px 30px -22px rgba(15,23,42,.22)}
 html.light main details:hover,html.light main details[open]{border-color:rgba(4,120,87,.5);box-shadow:0 14px 34px -18px rgba(4,120,87,.3)}
 html.light summary{color:#0f172a}
@@ -408,27 +408,29 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
     "url": "https://xx7xx-exe.github.io/maxtech/"
   }
   </script>
+  <meta name="author" content="Hussam Al-Mokadam - MAX TECH">
+  <meta name="designer" content="MAX TECH">
 </head>
 <body class="cyber-grid min-h-screen relative selection:bg-cyber-green selection:text-cyber-bg">
 
-  <!-- Modern Cyber Neural Network & Packet Mesh Canvas -->
+  
   <canvas id="matrixCanvas" class="fixed inset-0 pointer-events-none opacity-45 z-0"></canvas>
 
-  <!-- Cursor Ambient Glow -->
+  
   <div id="cursorGlow" class="fixed w-96 h-96 rounded-full pointer-events-none z-0 opacity-20 blur-3xl transition-transform duration-200 hidden md:block"
        style="background: radial-gradient(circle, rgba(0,255,157,0.35) 0%, rgba(56,189,248,0.1) 50%, transparent 70%); transform: translate(-50%, -50%);"></div>
 
-  <!-- Toast Notification Container -->
+  
   <div id="toastContainer" class="fixed bottom-5 left-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
 
   <div id="scrollBar" style="position:fixed;top:0;left:0;height:3px;width:0;z-index:60;background:linear-gradient(90deg,#00ff9d,#38bdf8,#a855f7);pointer-events:none"></div>
   <button id="toTopBtn" type="button" aria-label="Top" class="glass-panel text-cyber-green hover:text-cyber-bg hover:bg-cyber-green transition-all" style="position:fixed;bottom:20px;right:20px;z-index:50;width:44px;height:44px;border-radius:9999px;display:none;align-items:center;justify-content:center"><i class="fa-solid fa-arrow-up"></i></button>
 
   <div id="pageWrapper" class="transition-all duration-300 origin-top-right">
-  <!-- ==================== HEADER / NAVBAR ==================== -->
+  
   <header class="sticky top-0 z-40 glass-panel border-b border-slate-800/80">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
-      <!-- Brand Logo -->
+      
       <a href="#" class="flex items-center gap-2.5 group shrink-0">
         <div class="w-9 h-9 rounded-lg bg-cyber-green/10 border border-cyber-green/40 flex items-center justify-center text-cyber-green group-hover:bg-cyber-green group-hover:text-cyber-bg transition-all duration-300">
           <i class="fa-solid fa-terminal text-sm"></i>
@@ -441,7 +443,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
         </div>
       </a>
 
-      <!-- Desktop Navigation -->
+      
       <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
         <a href="#services" data-i18n="nav_services" class="hover:text-cyber-green transition-colors">جميع الخدمات</a>
         <a href="#about" data-i18n="nav_about" class="hover:text-cyber-green transition-colors">نبذة عني</a>
@@ -450,7 +452,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
         <a href="#socials" data-i18n="nav_socials" class="hover:text-cyber-green transition-colors">الحسابات الرسمية</a>
       </nav>
 
-      <!-- Action & Mobile Menu Button -->
+      
       <div class="flex items-center gap-2 shrink-0">
         <span class="hidden md:flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-green/10 border border-cyber-green/30 text-cyber-green text-xs font-semibold"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyber-green opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-cyber-green"></span></span><span data-i18n="avail">متاح الآن</span></span>
         <button id="themeToggleBtn" type="button" aria-label="تبديل الوضع الفاتح / الداكن" title="Light / Dark" class="w-10 h-10 rounded-lg bg-slate-800/90 hover:bg-cyber-cyan/15 text-cyber-cyan border border-slate-700 hover:border-cyber-cyan/50 transition-all duration-300 flex items-center justify-center">
@@ -470,7 +472,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       </div>
     </div>
 
-    <!-- Cyber Modern Navigation -->
+    
     <div id="mobileMenu" class="hidden lg:hidden" aria-label="القائمة الرئيسية">
       <div class="mx-3 sm:mx-6 mb-4 rounded-2xl overflow-hidden border border-cyber-green/20 shadow-2xl shadow-black/30" id="cyberMenuPanel">
         <div class="flex items-center justify-between px-4 py-3 border-b border-slate-700/70 bg-slate-950/70">
@@ -524,13 +526,13 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
 
   <main class="relative z-10">
 
-    <!-- ==================== HERO SECTION ==================== -->
+    
     <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-8 pb-16 md:pt-16 md:pb-24">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
         
-        <!-- Text Content (7 cols) -->
+        
         <div id="heroTextBlock" class="lg:col-span-7 space-y-5 text-center lg:text-right order-2 lg:order-1">
-          <!-- Status Badge -->
+          
           <div class="inline-flex flex-wrap items-center justify-center gap-2 px-3.5 py-1.5 rounded-full bg-cyber-green/10 border border-cyber-green/30 text-cyber-green text-xs font-medium max-w-full">
             <span class="relative flex h-2 w-2 shrink-0">
               <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyber-green opacity-75"></span>
@@ -543,9 +545,9 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
 
           <div><a href="tools.html#sextortion" onclick="this.href='tools.html?lang='+(typeof currentLang!=='undefined'?currentLang:'ar')+'#sextortion'" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-cyber-danger/40 bg-cyber-danger/10 hover:bg-cyber-danger/20 text-xs font-semibold text-slate-200 transition-colors"><span class="w-2 h-2 rounded-full bg-cyber-danger animate-pulse"></span><span data-en="Being blackmailed or hacked?">تعرضت لابتزاز أو اختراق؟</span><i class="fa-solid fa-shield-halved text-cyber-danger"></i></a>
           </div>
-          <!-- Main Heading -->
+          
           <div class="space-y-2 relative">
-            <!-- Subtle Kali Dragon Watermark -->
+            
             <svg viewBox="0 0 120 120" class="w-28 h-28 absolute -top-6 right-0 lg:-right-6 text-cyber-cyan/10 pointer-events-none select-none" fill="currentColor" aria-hidden="true">
               <path d="M96 24c-11-6-25-5-36 2-8 5-14 13-16 22-6-2-13 0-17 5-5 6-4 15 2 20 4 3 9 4 14 3 2 9 8 17 17 21 12 5 26 2 35-7 3-3 1-8-3-8-6 0-12-3-16-8-4-6-4-14 1-19 4-4 10-6 15-4 5 2 10-2 9-7-1-7-5-13-11-17zm-19 25c-3 0-5-2-5-5s2-5 5-5 5 2 5 5-2 5-5 5z"/>
               <path d="M22 86c14 12 34 16 52 10 10-3 19-10 25-18-9 6-20 8-31 6-14-3-26-12-32-25-5 8-9 17-14 27z" opacity="0.6"/>
@@ -560,7 +562,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
             <p class="text-slate-400 font-mono text-sm sm:text-base" dir="ltr">Hussam Al-Mokadam</p>
           </div>
 
-          <!-- Typewriter Dynamic Specialty -->
+          
           <div class="h-9 flex items-center justify-center lg:justify-start">
             <div class="inline-flex items-center gap-2 text-lg sm:text-xl md:text-2xl font-bold text-slate-100">
               <i id="typewriterArrow" class="fa-solid fa-angle-left text-cyber-green text-base"></i>
@@ -569,12 +571,12 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
             </div>
           </div>
 
-          <!-- Bio Summary -->
+          
           <p id="heroBio" class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
             خبير تقني متخصص في <span class="text-white font-semibold">الأمن السيبراني واختبار الاختراق</span>، <span class="text-cyber-green font-semibold">مكافحة الابتزاز الإلكتروني</span>، <span class="text-white font-semibold">الهندسة العكسية</span>، واستعادة الحسابات المخترقة. أقدّم حلولاً جذرية واحترافية لجميع المشاكل البرمجية والتقنية عبر مختلف أنظمة التشغيل بأعلى درجات السرية والأمان.
           </p>
 
-          <!-- CTA Buttons -->
+          
           <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
             <a href="#contact" data-i18n="hero_cta_contact" class="px-6 py-3.5 rounded-xl bg-cyber-green text-cyber-bg font-display font-bold text-sm sm:text-base hover:brightness-110 transition-all shadow-lg shadow-cyber-green/20 flex items-center gap-2.5">
               <i class="fa-solid fa-paper-plane"></i>
@@ -586,7 +588,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
             </a>
           </div>
 
-          <!-- Kali Linux & Pentesting Arsenal Interactive Badges -->
+          
           <div class="pt-3">
             <div class="flex items-center justify-center lg:justify-start gap-2 mb-2 text-[11px] font-mono text-slate-400" dir="ltr">
               <i class="fa-solid fa-dragon text-cyber-cyan"></i>
@@ -615,15 +617,15 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           </div>
         </div>
 
-        <!-- Profile Picture Frame (5 cols) -->
+        
         <div class="lg:col-span-5 flex flex-col items-center justify-center order-1 lg:order-2">
           <div class="relative group">
-            <!-- Outer Glowing Ring -->
+            
             <div class="absolute -inset-1.5 rounded-3xl bg-gradient-to-tr from-cyber-green via-cyber-cyan to-purple-500 opacity-40 blur-md group-hover:opacity-75 transition-opacity duration-500"></div>
             
-            <!-- Photo Container -->
+            
             <div class="keep-dark relative w-60 h-60 sm:w-72 sm:h-72 rounded-3xl bg-cyber-card border-2 border-cyber-green/50 overflow-hidden shadow-2xl flex items-center justify-center">
-              <!-- Default Technical Avatar (Shown until user uploads photo) -->
+              
               <div id="defaultAvatar" class="flex flex-col items-center justify-center text-center p-6 select-none">
                 <div class="w-24 h-24 rounded-full bg-cyber-green/10 border border-cyber-green/40 flex items-center justify-center text-cyber-green mb-3">
                   <i class="fa-solid fa-user-secret text-5xl"></i>
@@ -631,13 +633,13 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
                 <span class="font-mono text-xs text-cyber-green tracking-widest" dir="ltr">XX7XX.exe</span>
               </div>
 
-              <!-- User Uploaded Image -->
+              
               <img id="profileImage" src="" alt="MAX TECH" width="800" height="800" class="hidden w-full h-full object-cover" />
 
-              <!-- Animated Green Scanner Line -->
+              
               <div class="scan-line"></div>
 
-              <!-- Corner Cyber Brackets -->
+              
               <div class="absolute top-3 right-3 w-4 h-4 border-t-2 border-r-2 border-cyber-green pointer-events-none"></div>
               <div class="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-cyber-green pointer-events-none"></div>
               <div class="absolute bottom-3 right-3 w-4 h-4 border-b-2 border-r-2 border-cyber-green pointer-events-none"></div>
@@ -651,7 +653,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       </div>
     </section>
 
-    <!-- ==================== ALL SERVICES ==================== -->
+    
     <section id="services" class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
       <div class="mb-6">
         <span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 01. ALL SERVICES</span>
@@ -812,7 +814,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       </div>
     </section>
 
-    <!-- ==================== ABOUT & CORE PILLARS ==================== -->
+    
     <section id="about" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
       <div class="glass-panel rounded-2xl p-6 sm:p-10 border border-slate-800/90 relative overflow-hidden">
         <div class="absolute top-0 left-0 w-40 h-40 bg-cyber-cyan/5 rounded-full blur-2xl pointer-events-none"></div>
@@ -837,7 +839,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
             </p>
           </div>
 
-          <!-- 3 Key Highlights -->
+          
           <div class="space-y-3">
             <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center gap-4">
               <div class="w-11 h-11 rounded-lg bg-cyber-green/10 border border-cyber-green/30 flex items-center justify-center text-cyber-green shrink-0">
@@ -873,7 +875,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       </div>
     </section>
 
-    <!-- ==================== SKILLS & SERVICES MATRIX ==================== -->
+    
     <section id="skills" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
       <div class="mb-8">
         <span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 03. EXPERTISE & CAPABILITIES</span>
@@ -883,7 +885,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
         
-        <!-- Skill 1 -->
+        
         <div class="glass-panel rounded-2xl p-4 glow-green-hover transition-all duration-300 flex flex-col justify-between group">
           <div>
             <div class="w-9 h-9 rounded-xl bg-cyber-green/10 border border-cyber-green/30 flex items-center justify-center text-cyber-green mb-3 group-hover:scale-110 transition-transform">
@@ -900,7 +902,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           </div>
         </div>
 
-        <!-- Skill 2 -->
+        
         <div class="glass-panel rounded-2xl p-4 glow-green-hover transition-all duration-300 flex flex-col justify-between group">
           <div>
             <div class="w-9 h-9 rounded-xl bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400 mb-3 group-hover:scale-110 transition-transform">
@@ -917,7 +919,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           </div>
         </div>
 
-        <!-- Skill 3 -->
+        
         <div class="glass-panel rounded-2xl p-4 glow-green-hover transition-all duration-300 flex flex-col justify-between group">
           <div>
             <div class="w-9 h-9 rounded-xl bg-cyber-cyan/10 border border-cyber-cyan/30 flex items-center justify-center text-cyber-cyan mb-3 group-hover:scale-110 transition-transform">
@@ -934,7 +936,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           </div>
         </div>
 
-        <!-- Skill 4 -->
+        
         <div class="glass-panel rounded-2xl p-4 glow-green-hover transition-all duration-300 flex flex-col justify-between group">
           <div>
             <div class="w-9 h-9 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 mb-3 group-hover:scale-110 transition-transform">
@@ -951,7 +953,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           </div>
         </div>
 
-        <!-- Skill 5 -->
+        
         <div class="glass-panel rounded-2xl p-4 glow-green-hover transition-all duration-300 flex flex-col justify-between group">
           <div>
             <div class="w-9 h-9 rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400 mb-3 group-hover:scale-110 transition-transform">
@@ -968,7 +970,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           </div>
         </div>
 
-        <!-- Skill 6 -->
+        
         <div class="glass-panel rounded-2xl p-4 glow-green-hover transition-all duration-300 flex flex-col justify-between group">
           <div>
             <div class="w-9 h-9 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 mb-3 group-hover:scale-110 transition-transform">
@@ -988,7 +990,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       </div>
     </section>
 
-    <!-- ==================== STATS ==================== -->
+    
     <section id="stats" class="max-w-6xl mx-auto px-4 sm:px-6 py-6"><div class="grid grid-cols-2 lg:grid-cols-4 gap-4"><div class="glass-panel rounded-2xl p-5 text-center"><i class="fa-solid fa-clock-rotate-left text-cyber-cyan mb-2"></i>
 <div class="font-mono font-bold text-3xl sm:text-4xl text-cyber-green" dir="ltr"><span class="counter" data-count="11">0</span>+</div>
 <p data-i18n="st1" class="text-slate-400 text-xs sm:text-sm mt-1">سنة خبرة</p></div><div class="glass-panel rounded-2xl p-5 text-center"><i class="fa-solid fa-layer-group text-cyber-cyan mb-2"></i>
@@ -999,7 +1001,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
 <div class="font-mono font-bold text-3xl sm:text-4xl text-cyber-green" dir="ltr"><span class="counter" data-count="100">0</span>%</div>
 <p data-i18n="st4" class="text-slate-400 text-xs sm:text-sm mt-1">سرية وخصوصية</p></div></div></section>
 
-        <!-- ==================== PROCESS / TOOLS / TIPS / FAQ ==================== -->
+        
     <section id="process" class="max-w-6xl mx-auto px-4 sm:px-6 py-8"><div class="mb-6"><span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 04. HOW I WORK</span>
 <h2 data-i18n="proc_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">كيف أشتغل؟</h2>
 <p data-i18n="proc_sub" class="text-slate-400 text-sm mt-1">أربع خطوات واضحة من أول تواصل حتى التسليم</p></div>
@@ -1013,7 +1015,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
 <div class="w-10 h-10 mx-auto rounded-xl bg-cyber-green/10 border border-cyber-green/30 flex items-center justify-center text-cyber-green mb-3"><i class="fa-solid fa-circle-check"></i></div>
 <h3 data-i18n="pr4" class="font-display font-bold text-white text-sm sm:text-base mb-1">التسليم والمتابعة</h3><p data-i18n="pr4d" class="text-slate-400 text-xs sm:text-sm leading-relaxed">أتأكد من النتيجة وأقدم لك الدعم والنصائح لتفادي تكرار المشكلة.</p></div></div></section>
 
-    <!-- ==================== INTERACTIVE TERMINAL SECTION ==================== -->
+    
     <section id="terminal-section" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
       <div class="mb-6">
         <span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 05. INTERACTIVE SHELL</span>
@@ -1021,9 +1023,9 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
         <p data-i18n="terminal_sub" class="text-slate-400 text-sm mt-1">اكتب أمراً أو اضغط على أحد الأوامر الجاهزة بالأسفل لاستكشاف بيانات MAX TECH</p>
       </div>
 
-      <!-- Terminal Window -->
+      
       <div class="keep-dark rounded-2xl overflow-hidden border border-slate-700/90 bg-[#050811] shadow-2xl glow-green">
-        <!-- Terminal Top Bar -->
+        
         <div class="bg-slate-900/95 px-4 py-3 border-b border-slate-800 flex items-center justify-between" dir="ltr">
           <div class="flex items-center gap-2">
             <span class="w-3 h-3 rounded-full bg-rose-500"></span>
@@ -1034,7 +1036,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           <button id="clearTermBtn" type="button" onclick="runQuickCommand('clear')" class="font-mono text-xs text-slate-400 hover:text-cyber-green transition-colors">clear</button>
         </div>
 
-        <!-- Quick Command Chips -->
+        
         <div class="bg-slate-900/50 px-4 py-2.5 border-b border-slate-800/80 flex flex-wrap items-center gap-2" dir="ltr">
           <span class="font-mono text-xs text-slate-500 mr-1">Commands:</span>
           <button type="button" onclick="runQuickCommand('help')" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-cyber-green/20 text-cyber-green font-mono text-xs border border-slate-700 hover:border-cyber-green/50 transition-all">help</button>
@@ -1048,7 +1050,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           <button type="button" onclick="runQuickCommand('clear')" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 font-mono text-xs border border-slate-700 transition-all">clear</button>
         </div>
 
-        <!-- Terminal Output Area -->
+        
         <div id="terminalOutput" class="p-4 sm:p-6 font-mono text-xs sm:text-sm h-72 sm:h-80 overflow-y-auto space-y-3 leading-relaxed" dir="ltr">
           <div class="text-slate-400">
             Welcome to <span class="text-cyber-green font-bold">MAX TECH Security Shell v2.6</span>.<br>
@@ -1056,7 +1058,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           </div>
         </div>
 
-        <!-- Terminal Input Line -->
+        
         <form id="terminalForm" class="px-4 sm:px-6 py-3.5 bg-slate-950/90 border-t border-slate-800/80 flex items-center gap-2 font-mono text-xs sm:text-sm" dir="ltr">
           <span class="text-cyber-green font-bold shrink-0">maxtech@kali:~$</span>
           <input type="text" id="terminalInput" autocomplete="off" spellcheck="false" placeholder="Enter command (e.g., help, skills, socials)..." 
@@ -1133,7 +1135,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
 </div></div></section>
 
 
-    <!-- MAX TECH applications page -->
+    
     <section id="trexmax-download-cta" class="max-w-6xl mx-auto px-4 sm:px-6 py-6">
       <a href="apps.html" class="group flex flex-col sm:flex-row items-center justify-between gap-4 rounded-2xl border border-amber-300/25 bg-gradient-to-l from-[#102b27] via-[#0b1c22] to-[#0b1220] p-5 sm:p-6 shadow-xl transition-all hover:-translate-y-0.5 hover:border-amber-300/50">
         <span class="flex items-center gap-4 text-center sm:text-right">
@@ -1144,12 +1146,12 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       </a>
     </section>
 
-    <!-- ==================== DIRECT CONTACT & TICKET DISPATCH ==================== -->
+    
     <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
       <div class="glass-panel rounded-2xl p-6 sm:p-10 border border-slate-800 relative overflow-hidden">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           
-          <!-- Contact Info (5 cols) -->
+          
           <div class="lg:col-span-5 space-y-6">
             <div>
               <span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 09. SECURE CONTACT</span>
@@ -1179,7 +1181,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
             </div>
           </div>
 
-          <!-- Interactive Ticket Form (7 cols) -->
+          
           <div class="lg:col-span-7 bg-slate-950/70 rounded-2xl p-6 border border-slate-800/90">
             <form id="contactForm" class="space-y-4">
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -1233,7 +1235,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       </div>
     </section>
 
-    <!-- ==================== SOCIAL MEDIA & ACCOUNTS ==================== -->
+    
     <section id="socials" class="max-w-6xl mx-auto px-4 sm:px-6 py-8 pb-20">
       <div class="mb-6">
         <span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 10. VERIFIED CHANNELS</span>
@@ -1243,7 +1245,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
 
       <div class="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
         
-        <!-- Telegram -->
+        
         <a href="https://t.me/xx7xx_exe" target="_blank" rel="noopener noreferrer" class="relative glass-panel rounded-2xl p-4 sm:p-5 text-center border border-slate-800 hover:border-sky-400/60 hover:-translate-y-0.5 transition-all flex flex-col items-center gap-2.5 group">
           <div class="flex flex-col items-center gap-2.5 min-w-0 w-full">
             <div class="w-11 h-11 mx-auto rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center text-xl group-hover:bg-sky-500 group-hover:text-white transition-colors">
@@ -1259,7 +1261,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           </span>
         </a>
 
-        <!-- Instagram -->
+        
         <a href="https://instagram.com/xx7xx.exe" target="_blank" rel="noopener noreferrer" class="relative glass-panel rounded-2xl p-4 sm:p-5 text-center border border-slate-800 hover:border-pink-500/60 hover:-translate-y-0.5 transition-all flex flex-col items-center gap-2.5 group">
           <div class="flex flex-col items-center gap-2.5 min-w-0 w-full">
             <div class="w-11 h-11 mx-auto rounded-xl bg-pink-500/15 text-pink-400 flex items-center justify-center text-xl group-hover:bg-pink-500 group-hover:text-white transition-colors">
@@ -1275,7 +1277,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           </span>
         </a>
 
-        <!-- WhatsApp -->
+        
         <a href="https://wa.me/963934668557" target="_blank" rel="noopener noreferrer" class="relative glass-panel rounded-2xl p-4 sm:p-5 text-center border border-slate-800 hover:border-emerald-500/60 hover:-translate-y-0.5 transition-all flex flex-col items-center gap-2.5 group">
           <div class="flex flex-col items-center gap-2.5 min-w-0 w-full">
             <div class="w-11 h-11 mx-auto rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-xl group-hover:bg-emerald-500 group-hover:text-white transition-colors">
@@ -1291,7 +1293,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           </span>
         </a>
 
-        <!-- GitHub -->
+        
         <a href="https://github.com/xx7xx-exe" target="_blank" rel="noopener noreferrer" class="relative glass-panel rounded-2xl p-4 sm:p-5 text-center border border-slate-800 hover:border-slate-400/60 hover:-translate-y-0.5 transition-all flex flex-col items-center gap-2.5 group">
           <div class="flex flex-col items-center gap-2.5 min-w-0 w-full">
             <div class="w-11 h-11 mx-auto rounded-xl bg-slate-700/30 text-slate-200 flex items-center justify-center text-xl group-hover:bg-white group-hover:text-slate-950 transition-colors">
@@ -1307,7 +1309,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           </span>
         </a>
 
-        <!-- YouTube -->
+        
         <a href="https://youtube.com/@xx7xx_exe" target="_blank" rel="noopener noreferrer" class="relative glass-panel rounded-2xl p-4 sm:p-5 text-center border border-slate-800 hover:border-red-500/60 hover:-translate-y-0.5 transition-all flex flex-col items-center gap-2.5 group">
           <div class="flex flex-col items-center gap-2.5 min-w-0 w-full">
             <div class="w-11 h-11 mx-auto rounded-xl bg-red-500/15 text-red-400 flex items-center justify-center text-xl group-hover:bg-red-500 group-hover:text-white transition-colors">
@@ -1323,7 +1325,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           </span>
         </a>
 
-        <!-- Facebook -->
+        
         <a href="https://www.facebook.com/exe.xvx" target="_blank" rel="noopener noreferrer" class="relative glass-panel rounded-2xl p-4 sm:p-5 text-center border border-slate-800 hover:border-blue-500/60 hover:-translate-y-0.5 transition-all flex flex-col items-center gap-2.5 group">
           <div class="flex flex-col items-center gap-2.5 min-w-0 w-full">
             <div class="w-11 h-11 mx-auto rounded-xl bg-blue-500/15 text-blue-400 flex items-center justify-center text-xl group-hover:bg-blue-500 group-hover:text-white transition-colors">
@@ -1344,7 +1346,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
 
   </main>
 
-  <!-- ==================== FOOTER ==================== -->
+  
   <footer class="relative z-10 border-t border-slate-800/80 bg-slate-950/90 py-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
       <div class="flex items-center gap-2 font-mono" dir="ltr">
@@ -1363,7 +1365,6 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
   </div>
 
   <script>
-    // Light / Dark theme toggle
     (function () {
       const root = document.documentElement;
       const btn = document.getElementById('themeToggleBtn');
@@ -1383,9 +1384,8 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
     })();
   </script>
 
-  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  
   <script>
-    // Safe HTML Escape Function for Terminal Input
     function escapeHtml(str) {
       return String(str)
         .replace(/&/g, '&amp;')
@@ -1395,7 +1395,6 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
         .replace(/'/g, '&#39;');
     }
 
-    // Language & RTL/LTR System (Arabic / English)
     const translations = {
       ar: {
         pageTitle: 'MAX TECH | خدمات تقنية ورقمية وبرمجة وأمن سيبراني',
@@ -1627,7 +1626,6 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       }
     };
 
-    // ضع رقمك هنا بالصيغة الدولية بدون + ولا أصفار (مثال: 963934668557)
     const WA_NUMBER = '963934668557';
     const DEFAULT_PHOTO = 'profile.jpg?v=2';
 
@@ -1637,14 +1635,12 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
 
     
 
-    // 1. Set Current Year
     function refreshYear() {
       const yearEl = document.getElementById('currentYear');
       if (yearEl) yearEl.textContent = new Date().getFullYear();
     }
     refreshYear();
 
-    // 2. Mobile Menu Toggle
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
     const mobileMenuIcon = mobileMenuBtn ? mobileMenuBtn.querySelector('i') : null;
@@ -1673,7 +1669,6 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       });
     }
 
-    // 3. Toast Notification System
     function showToast(message, type = 'success') {
       const container = document.getElementById('toastContainer');
       const toast = document.createElement('div');
@@ -1696,7 +1691,6 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       }, 3200);
     }
 
-    // 4. Copy to Clipboard Helper
     function copyToClipboard(text, label) {
       const textarea = document.createElement('textarea');
       textarea.value = text;
@@ -1713,7 +1707,6 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       document.body.removeChild(textarea);
     }
 
-    // 5. Fixed profile picture (no upload / no change allowed)
     const profileImage = document.getElementById('profileImage');
     const defaultAvatar = document.getElementById('defaultAvatar');
     try { localStorage.removeItem('maxtech_profile_photo'); } catch (e) {}
@@ -1729,7 +1722,6 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
     profileImage.addEventListener('contextmenu', e => e.preventDefault());
     profileImage.src = DEFAULT_PHOTO;
 
-    // 6. Typewriter Effect for Specialties
     let specialties = translations.ar.specialties;
     let specIndex = 0;
     let charIndex = 0;
@@ -1763,7 +1755,6 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
     }
     typeLoop();
 
-    // Apply Language & Direction
     function setLanguage(lang) {
       currentLang = lang;
       const t = translations[lang];
@@ -1828,7 +1819,6 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       setLanguage(currentLang === 'ar' ? 'en' : 'ar');
     });
 
-    // 7. Interactive Terminal Logic
     const terminalOutput = document.getElementById('terminalOutput');
     const terminalForm = document.getElementById('terminalForm');
     const terminalInput = document.getElementById('terminalInput');
@@ -1981,7 +1971,6 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       terminalInput.value = '';
     });
 
-    // 8. Contact Form & WhatsApp / Email Launcher
     const contactForm = document.getElementById('contactForm');
     const copyTicketBtn = document.getElementById('copyTicketBtn');
     const sendEmailBtn = document.getElementById('sendEmailBtn');
@@ -2025,7 +2014,6 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       copyToClipboard(buildFormattedTicket(), translations[currentLang].toast_copied);
     });
 
-    // 9. Ambient Cursor Glow
     const cursorGlow = document.getElementById('cursorGlow');
     const pointerPos = { x: -1000, y: -1000 };
     document.addEventListener('mousemove', (e) => {
@@ -2043,7 +2031,6 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       }
     }, { passive: true });
 
-    // 10. Modern Cyber Neural Mesh & Encrypted Data Packets Background
     window.onload = function () {
       const canvas = document.getElementById('matrixCanvas');
       const ctx = canvas.getContext('2d');
@@ -2296,14 +2283,12 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       root.classList.add('js');
       const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-      // Scroll reveal
       const secs = document.querySelectorAll('section');
       if ('IntersectionObserver' in window && !reduce) {
         const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.06 });
         secs.forEach(x => { x.classList.add('reveal'); io.observe(x); });
       }
 
-      // Counters
       const fmt = (el, v) => { el.textContent = Math.round(v); };
       const co = new IntersectionObserver(es => es.forEach(e => {
         if (!e.isIntersecting) return; co.unobserve(e.target);
@@ -2314,7 +2299,6 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       }), { threshold: 0.5 });
       document.querySelectorAll('.counter').forEach(c => co.observe(c));
 
-      // Scroll progress + back to top
       const bar = document.getElementById('scrollBar'), top = document.getElementById('toTopBtn');
       function onScroll() {
         const h = root.scrollHeight - window.innerHeight, y = window.scrollY;
@@ -2324,14 +2308,12 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
       top.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }));
 
-      // Re-apply translations (adds the new keys) and keep dynamic text in sync
       const baseSet = window.setLanguage;
       window.setLanguage = function (l) { baseSet(l); document.querySelectorAll('[data-en]').forEach(el => { el.dataset.ar = el.dataset.ar || el.textContent; el.textContent = l === 'en' ? el.dataset.en : el.dataset.ar; }); };
       setLanguage(currentLang);
     })();
   </script>
 <script>
-  // Offline-friendly cache: network-first HTML, with cached fallback.
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
     window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}), { once: true });
   }
