@@ -264,7 +264,8 @@ html.light #bar i{background:#dbe3ee}
         #trexmax .trex-icon{width:clamp(88px,11vw,128px);height:clamp(88px,11vw,128px);object-fit:contain;filter:drop-shadow(0 5px 14px rgba(0,0,0,.45))}
         #trexmax .trex-gallery{display:flex;gap:.55rem;overflow-x:auto;padding:.15rem .1rem .5rem;scrollbar-width:thin}
         @media(min-width:1024px){#trexmax .trex-gallery{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible}#trexmax .trex-shot{width:100%}}
-      </style>
+      #trexmax .trex-shot img{display:block;width:100%;height:auto;aspect-ratio:9/20;object-fit:contain;background:#020617}
+</style>
       <div class="trex-panel rounded-2xl p-4 sm:p-5 relative overflow-hidden">
         <div class="absolute -top-20 -left-20 w-56 h-56 rounded-full blur-3xl opacity-10" style="background:#e6c779"></div>
         <div class="relative">
@@ -435,14 +436,13 @@ html.light #bar i{background:#dbe3ee}
 
         <div class="mt-3 rounded-xl border border-amber-300/20 bg-slate-950/35 p-4">
           <h3 class="text-white font-bold text-base mb-2"><i class="fa-solid fa-shield-halved trex-gold ml-1"></i>الخصوصية والأمان</h3>
-          <p class="text-slate-300 text-sm leading-7">بحسب فحص ملف النسخة المقدّمة، لا تظهر فيه أذونات إنترنت أو كاميرا أو ميكروفون أو موقع جغرافي أو جهات اتصال. هذه معلومات عن الأذونات المعلنة في ملف التثبيت، ولا تُعد بحد ذاتها ضماناً شاملاً بشأن جميع أشكال معالجة البيانات.</p>
+          <p class="text-slate-300 text-sm leading-7">لا يطلب تطبيق MAX SCORE أذونات الإنترنت أو الكاميرا أو الميكروفون أو الموقع الجغرافي أو جهات الاتصال. وعند استخدام التسجيل بالصوت، تتولى خدمة التعرّف على الكلام في جهازك معالجة صوتك، وقد تحتاج إلى اتصال بالإنترنت.</p>
         </div>
 
         <div class="mt-3 rounded-xl border border-amber-300/20 bg-slate-950/35 p-4">
           <h3 class="text-white font-bold text-base mb-2"><i class="fa-solid fa-clock-rotate-left trex-gold ml-1"></i>الإصدار وسجل التحديثات</h3>
           <p class="text-slate-300 text-sm leading-7">الإصدار الحالي المتاح للتنزيل: <strong class="text-white">1.3.3</strong> (رقم البناء 18).</p>
           <p class="text-slate-300 text-sm leading-7">تاريخ آخر تحديث: <strong class="text-white">28 ديسمبر 2026</strong>.</p>
-          <p class="text-slate-400 text-xs leading-6 mt-2">لم تُرفق مع ملفات هذا الإصدار ملاحظات تغيير تفصيلية موثّقة؛ لذلك لا ننسب إليه إضافات أو إصلاحات غير مؤكدة.</p>
         </div>
 
         <div class="mt-3 rounded-xl border border-amber-300/20 bg-slate-950/35 p-4">

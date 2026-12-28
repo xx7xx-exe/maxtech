@@ -127,6 +127,29 @@ html.light #bar i{background:#dbe3ee}
   <meta name="author" content="Hussam Al-Mokadam - MAX TECH">
   <meta name="designer" content="MAX TECH">
 <link rel="stylesheet" href="tailwind.css">
+<style>
+main section span.font-mono.uppercase{display:none}
+main section:not(:first-of-type){padding-top:1.25rem;padding-bottom:1.25rem}
+#socials{padding-bottom:3rem}
+#socials .grid a{padding:.8rem .35rem}
+#socials .grid a .w-11{width:3.25rem;height:3.25rem;border-radius:999px;font-size:1.7rem;color:#fff}
+#socials a[href*="t.me"] .w-11{background:#229ed9}
+#socials a[href*="instagram"] .w-11{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+#socials a[href*="wa.me"] .w-11{background:#25d366}
+#socials a[href*="github"] .w-11{background:#24292f}
+#socials a[href*="youtube"] .w-11{background:#f00}
+#socials a[href*="facebook"] .w-11{background:#1877f2}
+@media(max-width:639px){
+ #services .grid,#socials .grid,#faq .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}
+ #services .grid>div,#faq .faq-card{padding:.75rem .35rem}
+ #services h3,#faq .faq-q,#socials h3{font-size:12px;line-height:1.5}
+ #services .grid p,#socials .grid p{display:none}
+ #process .grid>div{padding:.75rem .5rem}
+ #tips .grid.grid-cols-2{display:flex;overflow-x:auto;gap:.6rem;scroll-snap-type:x mandatory;padding-bottom:.5rem}
+ #tips .grid.grid-cols-2>div{flex:0 0 72%;scroll-snap-align:start}
+ #terminalOutput{height:12rem}
+}
+</style>
 </head>
 <body class="cyber-grid min-h-screen relative selection:bg-cyber-green selection:text-cyber-bg">
 
@@ -369,7 +392,15 @@ html.light #bar i{background:#dbe3ee}
     </section>
 
     
-    <section id="services" class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+    <section id="stats" class="max-w-6xl mx-auto px-4 sm:px-6 py-6"><div class="grid grid-cols-3 lg:grid-cols-3 gap-4"><div class="glass-panel rounded-2xl p-5 text-center"><i class="fa-solid fa-clock-rotate-left text-cyber-cyan mb-2"></i>
+<div class="font-mono font-bold text-3xl sm:text-4xl text-cyber-green" dir="ltr"><span class="counter" data-count="11">0</span>+</div>
+<p data-i18n="st1" class="text-slate-400 text-xs sm:text-sm mt-1">سنة خبرة</p></div><div class="glass-panel rounded-2xl p-5 text-center"><i class="fa-solid fa-layer-group text-cyber-cyan mb-2"></i>
+<div class="font-mono font-bold text-3xl sm:text-4xl text-cyber-green" dir="ltr"><span class="counter" data-count="12">0</span></div>
+<p data-i18n="st2" class="text-slate-400 text-xs sm:text-sm mt-1">خدمة رقمية وتقنية</p></div><div class="glass-panel rounded-2xl p-5 text-center"><i class="fa-solid fa-microchip text-cyber-cyan mb-2"></i>
+<div class="font-mono font-bold text-3xl sm:text-4xl text-cyber-green" dir="ltr"><span class="counter" data-count="4">0</span></div>
+<p data-i18n="st3" class="text-slate-400 text-xs sm:text-sm mt-1">أنظمة تشغيل</p></div></div></section>
+
+<section id="services" class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
       <div class="mb-6">
         <span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 01. ALL SERVICES</span>
         <h2 data-i18n="services_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">🛠 جميع الخدمات الرقمية والتقنية</h2>
@@ -529,6 +560,26 @@ html.light #bar i{background:#dbe3ee}
       </div>
     </section>
 
+<section id="tools" class="max-w-6xl mx-auto px-4 sm:px-6 py-12"><div class="mb-8"><span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 05. SECURITY TOOLKIT</span>
+<h2 data-i18n="tools_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">🧰 أدوات أمنية مجانية</h2>
+<p data-i18n="tools_sub" class="text-slate-400 text-sm mt-1">الأدوات تعمل داخل متصفحك، ولا تتصل بخدمات خارجية إلا إذا أوضحت الأداة ذلك</p></div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+<a href="tools.html#gen" onclick="this.href='tools.html?lang='+(typeof currentLang!=='undefined'?currentLang:'ar')+'#gen'" class="glass-panel rounded-2xl p-4 glow-green-hover transition-all flex flex-col items-center gap-2 text-center text-sm font-semibold text-white"><i class="fa-solid fa-key text-cyber-green text-xl"></i><span data-en="Password generator">مولّد كلمات المرور</span></a>
+<a href="tools.html#strength" onclick="this.href='tools.html?lang='+(typeof currentLang!=='undefined'?currentLang:'ar')+'#strength'" class="glass-panel rounded-2xl p-4 glow-green-hover transition-all flex flex-col items-center gap-2 text-center text-sm font-semibold text-white"><i class="fa-solid fa-gauge-high text-cyber-green text-xl"></i><span data-en="Strength checker">فاحص قوة كلمة المرور</span></a>
+<a href="tools.html#link" onclick="this.href='tools.html?lang='+(typeof currentLang!=='undefined'?currentLang:'ar')+'#link'" class="glass-panel rounded-2xl p-4 glow-green-hover transition-all flex flex-col items-center gap-2 text-center text-sm font-semibold text-white"><i class="fa-solid fa-link text-cyber-green text-xl"></i><span data-en="Link checker">فاحص الروابط المشبوهة</span></a>
+<a href="tools.html#sextortion" onclick="this.href='tools.html?lang='+(typeof currentLang!=='undefined'?currentLang:'ar')+'#sextortion'" class="glass-panel rounded-2xl p-4 glow-green-hover transition-all flex flex-col items-center gap-2 text-center text-sm font-semibold text-white"><i class="fa-solid fa-shield-halved text-cyber-green text-xl"></i><span data-en="Extortion help">مساعد حالات الابتزاز</span></a>
+</div><div class="mt-4 text-center"><a href="tools.html" onclick="this.href='tools.html?lang='+(typeof currentLang!=='undefined'?currentLang:'ar')" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-cyber-green/10 hover:bg-cyber-green text-cyber-green hover:text-cyber-bg border border-cyber-green/40 text-xs font-semibold transition-all"><i class="fa-solid fa-toolbox text-[11px]"></i>كل الأدوات</a></div></section>
+
+<section id="trexmax-download-cta" class="max-w-6xl mx-auto px-4 sm:px-6 py-6">
+      <a href="apps.html" class="group flex flex-col sm:flex-row items-center justify-between gap-4 rounded-2xl border border-amber-300/25 bg-gradient-to-l from-[#102b27] via-[#0b1c22] to-[#0b1220] p-5 sm:p-6 shadow-xl transition-all hover:-translate-y-0.5 hover:border-amber-300/50">
+        <span class="flex items-center gap-4 text-center sm:text-right">
+          <span class="w-12 h-12 shrink-0 rounded-xl flex items-center justify-center border border-amber-300/30 bg-amber-300/10 text-amber-200 text-xl"><i class="fa-solid fa-cubes-stacked"></i></span>
+          <span><strong class="block text-white text-base sm:text-lg">تطبيقات من تطوير MAX TECH</strong><small class="block text-slate-400 mt-1">تعرّف على تطبيقاتنا واكتشف الجديد منها.</small></span>
+        </span>
+        <span class="inline-flex items-center gap-2 rounded-xl px-5 py-2.5 font-bold text-sm text-slate-950 shadow-lg transition group-hover:brightness-110" style="background:linear-gradient(100deg,#d9b866,#f0d98f)">استكشف التطبيقات <i class="fa-solid fa-arrow-left"></i></span>
+      </a>
+    </section>
+
 <section id="process" class="max-w-6xl mx-auto px-4 sm:px-6 py-8"><div class="mb-6"><span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 02. HOW I WORK</span>
 <h2 data-i18n="proc_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">كيف أشتغل؟</h2>
 <p data-i18n="proc_sub" class="text-slate-400 text-sm mt-1">أربع خطوات واضحة من أول تواصل حتى التسليم</p></div>
@@ -602,13 +653,56 @@ html.light #bar i{background:#dbe3ee}
       </div>
     </section>
 
-<section id="stats" class="max-w-6xl mx-auto px-4 sm:px-6 py-6"><div class="grid grid-cols-3 lg:grid-cols-3 gap-4"><div class="glass-panel rounded-2xl p-5 text-center"><i class="fa-solid fa-clock-rotate-left text-cyber-cyan mb-2"></i>
-<div class="font-mono font-bold text-3xl sm:text-4xl text-cyber-green" dir="ltr"><span class="counter" data-count="11">0</span>+</div>
-<p data-i18n="st1" class="text-slate-400 text-xs sm:text-sm mt-1">سنة خبرة</p></div><div class="glass-panel rounded-2xl p-5 text-center"><i class="fa-solid fa-layer-group text-cyber-cyan mb-2"></i>
-<div class="font-mono font-bold text-3xl sm:text-4xl text-cyber-green" dir="ltr"><span class="counter" data-count="12">0</span></div>
-<p data-i18n="st2" class="text-slate-400 text-xs sm:text-sm mt-1">خدمة رقمية وتقنية</p></div><div class="glass-panel rounded-2xl p-5 text-center"><i class="fa-solid fa-microchip text-cyber-cyan mb-2"></i>
-<div class="font-mono font-bold text-3xl sm:text-4xl text-cyber-green" dir="ltr"><span class="counter" data-count="4">0</span></div>
-<p data-i18n="st3" class="text-slate-400 text-xs sm:text-sm mt-1">أنظمة تشغيل</p></div></div></section>
+<section id="tips" class="max-w-6xl mx-auto px-4 sm:px-6 py-8"><div class="mb-6"><span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 06. SECURITY TIPS</span>
+<h2 data-i18n="tips_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">🛡️ نصائح أمنية سريعة</h2>
+<p data-i18n="tips_sub" class="text-slate-400 text-sm mt-1">عادات بسيطة تحميك من معظم حالات الاختراق والاحتيال</p></div>
+<div class="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4"><div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300"><div class="flex flex-col items-center gap-2.5"><div class="w-10 h-10 mx-auto rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400"><i class="fa-solid fa-mobile-screen-button"></i></div>
+<div><h3 data-i18n="tp1" class="font-display font-bold text-white text-sm sm:text-base mb-1">فعّل التحقق بخطوتين (2FA)</h3><p data-i18n="tp1d" class="text-slate-400 text-xs sm:text-sm leading-relaxed">أضف طبقة حماية ثانية لكل حساب مهم، وفضّل تطبيق المصادقة على الرسائل النصية.</p></div></div></div><div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300"><div class="flex flex-col items-center gap-2.5"><div class="w-10 h-10 mx-auto rounded-xl bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400"><i class="fa-solid fa-fish"></i></div>
+<div><h3 data-i18n="tp2" class="font-display font-bold text-white text-sm sm:text-base mb-1">احذر روابط التصيّد</h3><p data-i18n="tp2d" class="text-slate-400 text-xs sm:text-sm leading-relaxed">لا تضغط على روابط مجهولة ولا تدخل بياناتك في صفحات وصلتك برسالة غير موثوقة.</p></div></div></div><div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300"><div class="flex flex-col items-center gap-2.5"><div class="w-10 h-10 mx-auto rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400"><i class="fa-solid fa-key"></i></div>
+<div><h3 data-i18n="tp3" class="font-display font-bold text-white text-sm sm:text-base mb-1">كلمة مرور فريدة لكل حساب</h3><p data-i18n="tp3d" class="text-slate-400 text-xs sm:text-sm leading-relaxed">استخدم كلمات طويلة ومختلفة، ويفيدك مدير كلمات مرور موثوق لتخزينها.</p></div></div></div></div>
+<div class="mt-6 rounded-2xl p-5 bg-rose-500/10 border border-rose-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div class="flex items-start gap-3"><i class="fa-solid fa-triangle-exclamation text-rose-400 mt-1"></i><div><h3 data-i18n="tp_em" class="font-bold text-rose-400 text-base">تتعرض للابتزاز الإلكتروني؟</h3>
+<p data-i18n="tp_emd" class="text-slate-300 text-sm mt-1">لا تدفع أي مبلغ، ولا تحذف المحادثات أو الأدلة، والتقط لقطات شاشة، ثم تواصل معي فوراً.</p></div></div>
+<a href="https://wa.me/963934668557" target="_blank" rel="noopener noreferrer" class="shrink-0 px-5 py-2.5 rounded-xl bg-rose-500 hover:brightness-110 font-bold text-sm flex items-center justify-center gap-2 transition-all" style="color:#fff"><i class="fa-brands fa-whatsapp"></i><span data-i18n="tp_btn" class="">تواصل الآن</span></a></div></section>
+
+<section id="faq" class="max-w-6xl mx-auto px-4 sm:px-6 py-8"><div class="mb-6"><span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 07. FAQ</span>
+<h2 data-i18n="faq_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">❓ أسئلة شائعة</h2>
+<p data-i18n="faq_sub" class="text-slate-400 text-sm mt-1">إجابات سريعة على أكثر الأسئلة تكراراً</p></div>
+<div class="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
+<button type="button" class="faq-card relative w-full glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group flex flex-col items-center justify-center gap-3" aria-haspopup="dialog" aria-controls="faqModal"><i class="fa-solid fa-plus absolute top-2.5 left-2.5 text-[10px] text-cyber-green/70" aria-hidden="true"></i>
+<div class="faq-ic w-10 h-10 mx-auto rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 group-hover:scale-110 transition-transform"><i class="fa-solid fa-lock"></i></div>
+<span data-i18n="fq1" class="faq-q block font-display font-bold text-white text-sm sm:text-base leading-snug">هل بياناتي وحالتي سرية؟</span>
+<p data-i18n="fa1" class="faq-a hidden">أتعامل مع معلوماتك بسرية وأستخدمها لمتابعة طلبك فقط. إذا اخترت واتساب أو البريد، فستُرسل الرسالة عبر الخدمة المختارة وتخضع لسياساتها.</p></button>
+<button type="button" class="faq-card relative w-full glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group flex flex-col items-center justify-center gap-3" aria-haspopup="dialog" aria-controls="faqModal"><i class="fa-solid fa-plus absolute top-2.5 left-2.5 text-[10px] text-cyber-green/70" aria-hidden="true"></i>
+<div class="faq-ic w-10 h-10 mx-auto rounded-xl bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400 group-hover:scale-110 transition-transform"><i class="fa-solid fa-shield-halved"></i></div>
+<span data-i18n="fq2" class="faq-q block font-display font-bold text-white text-sm sm:text-base leading-snug">شو أعمل إذا تعرضت للابتزاز؟</span>
+<p data-i18n="fa2" class="faq-a hidden">لا تدفع أي مبلغ ولا تحذف المحادثات أو الأدلة، وخذ لقطات شاشة، وتواصل معي فوراً لتأمين حساباتك وأجهزتك.</p></button>
+<button type="button" class="faq-card relative w-full glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group flex flex-col items-center justify-center gap-3" aria-haspopup="dialog" aria-controls="faqModal"><i class="fa-solid fa-plus absolute top-2.5 left-2.5 text-[10px] text-cyber-green/70" aria-hidden="true"></i>
+<div class="faq-ic w-10 h-10 mx-auto rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 group-hover:scale-110 transition-transform"><i class="fa-solid fa-key"></i></div>
+<span data-i18n="fq3" class="faq-q block font-display font-bold text-white text-sm sm:text-base leading-snug">هل فيك تسترجع حسابي المخترق؟</span>
+<p data-i18n="fa3" class="faq-a hidden">أعمل على استرجاع الحسابات المسروقة أو المعطلة على مختلف المنصات وتأمينها، ونجاح العملية يعتمد على حالة الحساب وسياسة المنصة.</p></button>
+<button type="button" class="faq-card relative w-full glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group flex flex-col items-center justify-center gap-3" aria-haspopup="dialog" aria-controls="faqModal"><i class="fa-solid fa-plus absolute top-2.5 left-2.5 text-[10px] text-cyber-green/70" aria-hidden="true"></i>
+<div class="faq-ic w-10 h-10 mx-auto rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 group-hover:scale-110 transition-transform"><i class="fa-solid fa-list-check"></i></div>
+<span data-i18n="fq4" class="faq-q block font-display font-bold text-white text-sm sm:text-base leading-snug">شو لازم جهّز قبل ما أتواصل معك؟</span>
+<p data-i18n="fa4" class="faq-a hidden">نوع المشكلة، اسم المنصة أو الجهاز، ما الذي حدث ومتى، ولقطات شاشة إن وُجدت.</p></button>
+<button type="button" class="faq-card relative w-full glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group flex flex-col items-center justify-center gap-3" aria-haspopup="dialog" aria-controls="faqModal"><i class="fa-solid fa-plus absolute top-2.5 left-2.5 text-[10px] text-cyber-green/70" aria-hidden="true"></i>
+<div class="faq-ic w-10 h-10 mx-auto rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400 group-hover:scale-110 transition-transform"><i class="fa-solid fa-comments"></i></div>
+<span data-i18n="fq5" class="faq-q block font-display font-bold text-white text-sm sm:text-base leading-snug">كيف بقدر أتواصل معك؟</span>
+<p data-i18n="fa5" class="faq-a hidden">عبر واتساب أو البريد الإلكتروني أو تيليجرام، وكلها موجودة بقسم التواصل أسفل الصفحة.</p></button>
+<button type="button" class="faq-card relative w-full glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group flex flex-col items-center justify-center gap-3" aria-haspopup="dialog" aria-controls="faqModal"><i class="fa-solid fa-plus absolute top-2.5 left-2.5 text-[10px] text-cyber-green/70" aria-hidden="true"></i>
+<div class="faq-ic w-10 h-10 mx-auto rounded-xl bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 group-hover:scale-110 transition-transform"><i class="fa-solid fa-clock"></i></div>
+<span data-i18n="fq6" class="faq-q block font-display font-bold text-white text-sm sm:text-base leading-snug">كم يستغرق تنفيذ الطلب؟</span>
+<p data-i18n="fa6" class="faq-a hidden">يختلف حسب نوع الحالة وتعقيدها، والحالات الطارئة مثل الابتزاز لها أولوية بالاستجابة.</p></button>
+</div>
+<div id="faqModal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="faqModalQ">
+<div id="faqBackdrop" class="absolute inset-0 bg-slate-950/70 backdrop-blur-sm"></div>
+<div class="faq-box relative glass-panel rounded-2xl p-5 sm:p-6 w-full max-w-md border border-cyber-green/30 glow-green max-h-[85vh] overflow-y-auto">
+<button id="faqClose" type="button" class="absolute top-3 left-3 w-8 h-8 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700/80 flex items-center justify-center transition-colors" aria-label="إغلاق"><i class="fa-solid fa-xmark text-sm"></i></button>
+<div id="faqModalIcon" class="w-11 h-11 rounded-xl flex items-center justify-center mb-3"></div>
+<h3 id="faqModalQ" class="font-display font-bold text-white text-base sm:text-lg mb-2 pr-1 pl-8"></h3>
+<p id="faqModalA" class="text-slate-400 text-sm leading-relaxed"></p>
+<a id="faqCta" href="#contact" class="mt-5 w-full px-5 py-2.5 rounded-xl bg-cyber-green/15 hover:bg-cyber-green text-cyber-green hover:text-slate-950 font-bold text-sm flex items-center justify-center gap-2 transition-colors"><i class="fa-solid fa-paper-plane"></i><span data-i18n="tp_btn">تواصل الآن</span></a>
+</div></div></section>
 
 <section id="terminal-section" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
       <div class="mb-6">
@@ -663,77 +757,6 @@ html.light #bar i{background:#dbe3ee}
         </form>
       </div>
     </section>
-
-<section id="tools" class="max-w-6xl mx-auto px-4 sm:px-6 py-12"><div class="mb-8"><span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 05. SECURITY TOOLKIT</span>
-<h2 data-i18n="tools_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">🧰 أدوات أمنية مجانية</h2>
-<p data-i18n="tools_sub" class="text-slate-400 text-sm mt-1">الأدوات تعمل داخل متصفحك، ولا تتصل بخدمات خارجية إلا إذا أوضحت الأداة ذلك</p></div>
-<div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
-<a href="tools.html#gen" onclick="this.href='tools.html?lang='+(typeof currentLang!=='undefined'?currentLang:'ar')+'#gen'" class="glass-panel rounded-2xl p-4 glow-green-hover transition-all flex flex-col items-center gap-2 text-center text-sm font-semibold text-white"><i class="fa-solid fa-key text-cyber-green text-xl"></i><span data-en="Password generator">مولّد كلمات المرور</span></a>
-<a href="tools.html#strength" onclick="this.href='tools.html?lang='+(typeof currentLang!=='undefined'?currentLang:'ar')+'#strength'" class="glass-panel rounded-2xl p-4 glow-green-hover transition-all flex flex-col items-center gap-2 text-center text-sm font-semibold text-white"><i class="fa-solid fa-gauge-high text-cyber-green text-xl"></i><span data-en="Strength checker">فاحص قوة كلمة المرور</span></a>
-<a href="tools.html#link" onclick="this.href='tools.html?lang='+(typeof currentLang!=='undefined'?currentLang:'ar')+'#link'" class="glass-panel rounded-2xl p-4 glow-green-hover transition-all flex flex-col items-center gap-2 text-center text-sm font-semibold text-white"><i class="fa-solid fa-link text-cyber-green text-xl"></i><span data-en="Link checker">فاحص الروابط المشبوهة</span></a>
-<a href="tools.html#sextortion" onclick="this.href='tools.html?lang='+(typeof currentLang!=='undefined'?currentLang:'ar')+'#sextortion'" class="glass-panel rounded-2xl p-4 glow-green-hover transition-all flex flex-col items-center gap-2 text-center text-sm font-semibold text-white"><i class="fa-solid fa-shield-halved text-cyber-green text-xl"></i><span data-en="Extortion help">مساعد حالات الابتزاز</span></a>
-</div><div class="mt-4 text-center"><a href="tools.html" onclick="this.href='tools.html?lang='+(typeof currentLang!=='undefined'?currentLang:'ar')" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-cyber-green/10 hover:bg-cyber-green text-cyber-green hover:text-cyber-bg border border-cyber-green/40 text-xs font-semibold transition-all"><i class="fa-solid fa-toolbox text-[11px]"></i>كل الأدوات</a></div></section>
-
-<section id="trexmax-download-cta" class="max-w-6xl mx-auto px-4 sm:px-6 py-6">
-      <a href="apps.html" class="group flex flex-col sm:flex-row items-center justify-between gap-4 rounded-2xl border border-amber-300/25 bg-gradient-to-l from-[#102b27] via-[#0b1c22] to-[#0b1220] p-5 sm:p-6 shadow-xl transition-all hover:-translate-y-0.5 hover:border-amber-300/50">
-        <span class="flex items-center gap-4 text-center sm:text-right">
-          <span class="w-12 h-12 shrink-0 rounded-xl flex items-center justify-center border border-amber-300/30 bg-amber-300/10 text-amber-200 text-xl"><i class="fa-solid fa-cubes-stacked"></i></span>
-          <span><strong class="block text-white text-base sm:text-lg">تطبيقات من تطوير MAX TECH</strong><small class="block text-slate-400 mt-1">تعرّف على تطبيقاتنا واكتشف الجديد منها.</small></span>
-        </span>
-        <span class="inline-flex items-center gap-2 rounded-xl px-5 py-2.5 font-bold text-sm text-slate-950 shadow-lg transition group-hover:brightness-110" style="background:linear-gradient(100deg,#d9b866,#f0d98f)">استكشف التطبيقات <i class="fa-solid fa-arrow-left"></i></span>
-      </a>
-    </section>
-
-<section id="tips" class="max-w-6xl mx-auto px-4 sm:px-6 py-8"><div class="mb-6"><span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 06. SECURITY TIPS</span>
-<h2 data-i18n="tips_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">🛡️ نصائح أمنية سريعة</h2>
-<p data-i18n="tips_sub" class="text-slate-400 text-sm mt-1">عادات بسيطة تحميك من معظم حالات الاختراق والاحتيال</p></div>
-<div class="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4"><div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300"><div class="flex flex-col items-center gap-2.5"><div class="w-10 h-10 mx-auto rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400"><i class="fa-solid fa-mobile-screen-button"></i></div>
-<div><h3 data-i18n="tp1" class="font-display font-bold text-white text-sm sm:text-base mb-1">فعّل التحقق بخطوتين (2FA)</h3><p data-i18n="tp1d" class="text-slate-400 text-xs sm:text-sm leading-relaxed">أضف طبقة حماية ثانية لكل حساب مهم، وفضّل تطبيق المصادقة على الرسائل النصية.</p></div></div></div><div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300"><div class="flex flex-col items-center gap-2.5"><div class="w-10 h-10 mx-auto rounded-xl bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400"><i class="fa-solid fa-fish"></i></div>
-<div><h3 data-i18n="tp2" class="font-display font-bold text-white text-sm sm:text-base mb-1">احذر روابط التصيّد</h3><p data-i18n="tp2d" class="text-slate-400 text-xs sm:text-sm leading-relaxed">لا تضغط على روابط مجهولة ولا تدخل بياناتك في صفحات وصلتك برسالة غير موثوقة.</p></div></div></div><div class="glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300"><div class="flex flex-col items-center gap-2.5"><div class="w-10 h-10 mx-auto rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400"><i class="fa-solid fa-key"></i></div>
-<div><h3 data-i18n="tp3" class="font-display font-bold text-white text-sm sm:text-base mb-1">كلمة مرور فريدة لكل حساب</h3><p data-i18n="tp3d" class="text-slate-400 text-xs sm:text-sm leading-relaxed">استخدم كلمات طويلة ومختلفة، ويفيدك مدير كلمات مرور موثوق لتخزينها.</p></div></div></div></div>
-<div class="mt-6 rounded-2xl p-5 bg-rose-500/10 border border-rose-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-<div class="flex items-start gap-3"><i class="fa-solid fa-triangle-exclamation text-rose-400 mt-1"></i><div><h3 data-i18n="tp_em" class="font-bold text-rose-400 text-base">تتعرض للابتزاز الإلكتروني؟</h3>
-<p data-i18n="tp_emd" class="text-slate-300 text-sm mt-1">لا تدفع أي مبلغ، ولا تحذف المحادثات أو الأدلة، والتقط لقطات شاشة، ثم تواصل معي فوراً.</p></div></div>
-<a href="https://wa.me/963934668557" target="_blank" rel="noopener noreferrer" class="shrink-0 px-5 py-2.5 rounded-xl bg-rose-500 hover:brightness-110 font-bold text-sm flex items-center justify-center gap-2 transition-all" style="color:#fff"><i class="fa-brands fa-whatsapp"></i><span data-i18n="tp_btn" class="">تواصل الآن</span></a></div></section>
-
-<section id="faq" class="max-w-6xl mx-auto px-4 sm:px-6 py-8"><div class="mb-6"><span class="font-mono text-xs text-cyber-green tracking-wider uppercase" dir="ltr">// 07. FAQ</span>
-<h2 data-i18n="faq_title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">❓ أسئلة شائعة</h2>
-<p data-i18n="faq_sub" class="text-slate-400 text-sm mt-1">إجابات سريعة على أكثر الأسئلة تكراراً</p></div>
-<div class="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
-<button type="button" class="faq-card relative w-full glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group flex flex-col items-center justify-center gap-3" aria-haspopup="dialog" aria-controls="faqModal"><i class="fa-solid fa-plus absolute top-2.5 left-2.5 text-[10px] text-cyber-green/70" aria-hidden="true"></i>
-<div class="faq-ic w-10 h-10 mx-auto rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 group-hover:scale-110 transition-transform"><i class="fa-solid fa-lock"></i></div>
-<span data-i18n="fq1" class="faq-q block font-display font-bold text-white text-sm sm:text-base leading-snug">هل بياناتي وحالتي سرية؟</span>
-<p data-i18n="fa1" class="faq-a hidden">أتعامل مع معلوماتك بسرية وأستخدمها لمتابعة طلبك فقط. إذا اخترت واتساب أو البريد، فستُرسل الرسالة عبر الخدمة المختارة وتخضع لسياساتها.</p></button>
-<button type="button" class="faq-card relative w-full glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group flex flex-col items-center justify-center gap-3" aria-haspopup="dialog" aria-controls="faqModal"><i class="fa-solid fa-plus absolute top-2.5 left-2.5 text-[10px] text-cyber-green/70" aria-hidden="true"></i>
-<div class="faq-ic w-10 h-10 mx-auto rounded-xl bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400 group-hover:scale-110 transition-transform"><i class="fa-solid fa-shield-halved"></i></div>
-<span data-i18n="fq2" class="faq-q block font-display font-bold text-white text-sm sm:text-base leading-snug">شو أعمل إذا تعرضت للابتزاز؟</span>
-<p data-i18n="fa2" class="faq-a hidden">لا تدفع أي مبلغ ولا تحذف المحادثات أو الأدلة، وخذ لقطات شاشة، وتواصل معي فوراً لتأمين حساباتك وأجهزتك.</p></button>
-<button type="button" class="faq-card relative w-full glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group flex flex-col items-center justify-center gap-3" aria-haspopup="dialog" aria-controls="faqModal"><i class="fa-solid fa-plus absolute top-2.5 left-2.5 text-[10px] text-cyber-green/70" aria-hidden="true"></i>
-<div class="faq-ic w-10 h-10 mx-auto rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 group-hover:scale-110 transition-transform"><i class="fa-solid fa-key"></i></div>
-<span data-i18n="fq3" class="faq-q block font-display font-bold text-white text-sm sm:text-base leading-snug">هل فيك تسترجع حسابي المخترق؟</span>
-<p data-i18n="fa3" class="faq-a hidden">أعمل على استرجاع الحسابات المسروقة أو المعطلة على مختلف المنصات وتأمينها، ونجاح العملية يعتمد على حالة الحساب وسياسة المنصة.</p></button>
-<button type="button" class="faq-card relative w-full glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group flex flex-col items-center justify-center gap-3" aria-haspopup="dialog" aria-controls="faqModal"><i class="fa-solid fa-plus absolute top-2.5 left-2.5 text-[10px] text-cyber-green/70" aria-hidden="true"></i>
-<div class="faq-ic w-10 h-10 mx-auto rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 group-hover:scale-110 transition-transform"><i class="fa-solid fa-list-check"></i></div>
-<span data-i18n="fq4" class="faq-q block font-display font-bold text-white text-sm sm:text-base leading-snug">شو لازم جهّز قبل ما أتواصل معك؟</span>
-<p data-i18n="fa4" class="faq-a hidden">نوع المشكلة، اسم المنصة أو الجهاز، ما الذي حدث ومتى، ولقطات شاشة إن وُجدت.</p></button>
-<button type="button" class="faq-card relative w-full glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group flex flex-col items-center justify-center gap-3" aria-haspopup="dialog" aria-controls="faqModal"><i class="fa-solid fa-plus absolute top-2.5 left-2.5 text-[10px] text-cyber-green/70" aria-hidden="true"></i>
-<div class="faq-ic w-10 h-10 mx-auto rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400 group-hover:scale-110 transition-transform"><i class="fa-solid fa-comments"></i></div>
-<span data-i18n="fq5" class="faq-q block font-display font-bold text-white text-sm sm:text-base leading-snug">كيف بقدر أتواصل معك؟</span>
-<p data-i18n="fa5" class="faq-a hidden">عبر واتساب أو البريد الإلكتروني أو تيليجرام، وكلها موجودة بقسم التواصل أسفل الصفحة.</p></button>
-<button type="button" class="faq-card relative w-full glass-panel rounded-2xl p-4 sm:p-5 text-center glow-green-hover transition-all duration-300 group flex flex-col items-center justify-center gap-3" aria-haspopup="dialog" aria-controls="faqModal"><i class="fa-solid fa-plus absolute top-2.5 left-2.5 text-[10px] text-cyber-green/70" aria-hidden="true"></i>
-<div class="faq-ic w-10 h-10 mx-auto rounded-xl bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 group-hover:scale-110 transition-transform"><i class="fa-solid fa-clock"></i></div>
-<span data-i18n="fq6" class="faq-q block font-display font-bold text-white text-sm sm:text-base leading-snug">كم يستغرق تنفيذ الطلب؟</span>
-<p data-i18n="fa6" class="faq-a hidden">يختلف حسب نوع الحالة وتعقيدها، والحالات الطارئة مثل الابتزاز لها أولوية بالاستجابة.</p></button>
-</div>
-<div id="faqModal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="faqModalQ">
-<div id="faqBackdrop" class="absolute inset-0 bg-slate-950/70 backdrop-blur-sm"></div>
-<div class="faq-box relative glass-panel rounded-2xl p-5 sm:p-6 w-full max-w-md border border-cyber-green/30 glow-green max-h-[85vh] overflow-y-auto">
-<button id="faqClose" type="button" class="absolute top-3 left-3 w-8 h-8 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700/80 flex items-center justify-center transition-colors" aria-label="إغلاق"><i class="fa-solid fa-xmark text-sm"></i></button>
-<div id="faqModalIcon" class="w-11 h-11 rounded-xl flex items-center justify-center mb-3"></div>
-<h3 id="faqModalQ" class="font-display font-bold text-white text-base sm:text-lg mb-2 pr-1 pl-8"></h3>
-<p id="faqModalA" class="text-slate-400 text-sm leading-relaxed"></p>
-<a id="faqCta" href="#contact" class="mt-5 w-full px-5 py-2.5 rounded-xl bg-cyber-green/15 hover:bg-cyber-green text-cyber-green hover:text-slate-950 font-bold text-sm flex items-center justify-center gap-2 transition-colors"><i class="fa-solid fa-paper-plane"></i><span data-i18n="tp_btn">تواصل الآن</span></a>
-</div></div></section>
 
 <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
       <div class="glass-panel rounded-2xl p-6 sm:p-10 border border-slate-800 relative overflow-hidden">
