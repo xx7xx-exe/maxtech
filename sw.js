@@ -1,24 +1,19 @@
-const CACHE_NAME = 'maxtech-shell-v3';
-const APP_SHELL = ['./', './index.html', './apps.html', './tools.html', './privacy.html', './404.html'];
-self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)).then(() => self.skipWaiting()));
-});
-self.addEventListener('activate', event => {
-  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('maxtech-shell-') && key !== CACHE_NAME).map(key => caches.delete(key)))).then(() => self.clients.claim()));
-});
-self.addEventListener('fetch', event => {
-  const request = event.request;
-  const url = new URL(request.url);
-  if (request.method !== 'GET' || url.origin !== self.location.origin) return;
-  if (request.mode === 'navigate') {
-    event.respondWith(fetch(request).then(response => {
-      if (response.ok) { const copy = response.clone(); caches.open(CACHE_NAME).then(cache => cache.put(request, copy)); }
-      return response;
-    }).catch(async () => (await caches.match(request)) || (await caches.match('./index.html'))));
-    return;
+const CACHE_NAME = 'maxtech-shell-v15';
+const APP_SHELL = ["./", "./index.html", "./apps.html", "./tools.html", "./privacy.html", "./404.html", "./tailwind.css", "./shared-1.css", "./shared-2.css", "./shared-3.css", "./vendor/fa/css/all.min.css", "./vendor/fa/webfonts/fa-brands-400.woff2", "./vendor/fa/webfonts/fa-regular-400.woff2", "./vendor/fa/webfonts/fa-solid-900.woff2", "./vendor/fa/webfonts/fa-v4compatibility.woff2", "./vendor/fonts/cairo-arabic-400-normal.woff2", "./vendor/fonts/cairo-arabic-600-normal.woff2", "./vendor/fonts/cairo-arabic-700-normal.woff2", "./vendor/fonts/cairo-arabic-800-normal.woff2", "./vendor/fonts/cairo-arabic-900-normal.woff2", "./vendor/fonts/cairo-latin-400-normal.woff2", "./vendor/fonts/cairo-latin-600-normal.woff2", "./vendor/fonts/cairo-latin-700-normal.woff2", "./vendor/fonts/cairo-latin-800-normal.woff2", "./vendor/fonts/cairo-latin-900-normal.woff2", "./vendor/fonts/cairo-latin-ext-400-normal.woff2", "./vendor/fonts/cairo-latin-ext-600-normal.woff2", "./vendor/fonts/cairo-latin-ext-700-normal.woff2", "./vendor/fonts/cairo-latin-ext-800-normal.woff2", "./vendor/fonts/cairo-latin-ext-900-normal.woff2", "./vendor/fonts/fonts.css", "./vendor/fonts/ibm-plex-sans-arabic-arabic-300-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-cyrillic-ext-300-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-cyrillic-ext-400-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-cyrillic-ext-500-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-cyrillic-ext-600-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-cyrillic-ext-700-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-latin-300-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-latin-400-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-latin-500-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-latin-600-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-latin-700-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-latin-ext-300-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-latin-ext-400-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-latin-ext-500-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-latin-ext-600-normal.woff2", "./vendor/fonts/ibm-plex-sans-arabic-latin-ext-700-normal.woff2", "./vendor/fonts/jetbrains-mono-cyrillic-400-normal.woff2", "./vendor/fonts/jetbrains-mono-cyrillic-500-normal.woff2", "./vendor/fonts/jetbrains-mono-cyrillic-700-normal.woff2", "./vendor/fonts/jetbrains-mono-cyrillic-ext-400-normal.woff2", "./vendor/fonts/jetbrains-mono-cyrillic-ext-500-normal.woff2", "./vendor/fonts/jetbrains-mono-cyrillic-ext-700-normal.woff2", "./vendor/fonts/jetbrains-mono-greek-400-normal.woff2", "./vendor/fonts/jetbrains-mono-greek-500-normal.woff2", "./vendor/fonts/jetbrains-mono-greek-700-normal.woff2", "./vendor/fonts/jetbrains-mono-latin-400-normal.woff2", "./vendor/fonts/jetbrains-mono-latin-500-normal.woff2", "./vendor/fonts/jetbrains-mono-latin-700-normal.woff2", "./vendor/fonts/jetbrains-mono-latin-ext-400-normal.woff2", "./vendor/fonts/jetbrains-mono-latin-ext-500-normal.woff2", "./vendor/fonts/jetbrains-mono-latin-ext-700-normal.woff2", "./vendor/fonts/jetbrains-mono-vietnamese-400-normal.woff2", "./vendor/fonts/jetbrains-mono-vietnamese-500-normal.woff2", "./vendor/fonts/jetbrains-mono-vietnamese-700-normal.woff2", "./vendor/js/jsQR.js", "./vendor/js/jszip.min.js", "./vendor/js/libphonenumber-js.min.js", "./vendor/js/qrcode.js"];
+self.addEventListener('install', e => e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(APP_SHELL)).then(() => self.skipWaiting())));
+self.addEventListener('activate', e => e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('maxtech-shell-') && k !== CACHE_NAME).map(k => caches.delete(k)))).then(() => self.clients.claim())));
+self.addEventListener('fetch', e => {
+  const req = e.request, url = new URL(req.url);
+  const same = url.origin === self.location.origin;
+  if (req.method !== 'GET' || !same || url.pathname.endsWith('.apk')) return;
+  const network = fetch(req).then(async res => {
+    if (res.ok) { const copy = res.clone(); await (await caches.open(CACHE_NAME)).put(req, copy); }
+    return res;
+  });
+  e.waitUntil(network.catch(() => {}));
+  if (req.mode === 'navigate') {
+    e.respondWith(network.catch(async () => (await caches.match(req)) || caches.match('./index.html')));
+  } else {
+    e.respondWith(caches.match(req).then(hit => hit || network));
   }
-  event.respondWith(caches.match(request).then(cached => cached || fetch(request).then(response => {
-    if (response.ok) { const copy = response.clone(); caches.open(CACHE_NAME).then(cache => cache.put(request, copy)); }
-    return response;
-  })));
 });

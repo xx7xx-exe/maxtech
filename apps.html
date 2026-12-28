@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MAX TECH | تطبيقات مفيدة.</title>
-  <meta name="description" content="تصفّح تطبيقات MAX TECH، أدوات وتطبيقات من تطوير حسام المقدم.">
+  <title>MAX SCORE - حاسبة طرنيب وتريكس | تطبيقات MAX TECH</title>
+  <meta name="description" content="حمّل MAX SCORE مجاناً للأندرويد: تطبيق تسجيل وحساب نقاط الطرنيب والتريكس لأربعة لاعبين، مع سجل المباريات والتسجيل بالصوت. من MAX TECH.">
   <meta name="keywords" content="MAX TECH, تطبيقات MAX TECH, تطبيقاتي, تحميل تطبيقات مجانية, تطبيقات أندرويد, تطبيقات من تطوير MAX TECH, MAX SCORE, حساب نتائج الطرنيب, حساب نتائج التريكس">
   <meta name="author" content="MAX TECH - Hussam Al-Mokadam">
   <meta name="developer" content="MAX TECH - Hussam Al-Mokadam">
   <meta name="designer" content="MAX TECH - Hussam Al-Mokadam">
   <meta name="application-name" content="MAX TECH">
   <meta name="robots" content="index,follow,max-image-preview:large">
-  <meta property="og:title" content="MAX TECH | تطبيقات مفيدة.">
-  <meta property="og:description" content="تصفّح تطبيقات MAX TECH، واكتشف MAX SCORE لتسجيل نتائج الطرنيب والتريكس، مع دعم أنظمة الطرنيب 41 و51 والمفتوح، وسجل للمباريات، والعمل دون إنترنت.">
+  <meta property="og:title" content="MAX SCORE - حاسبة طرنيب وتريكس | تطبيقات MAX TECH">
+  <meta property="og:description" content="حمّل MAX SCORE مجاناً للأندرويد: تطبيق تسجيل وحساب نقاط الطرنيب والتريكس لأربعة لاعبين، مع سجل المباريات والتسجيل بالصوت. من MAX TECH.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://xx7xx-exe.github.io/maxtech/apps.html">
   <meta property="og:site_name" content="MAX TECH | تطبيقاتي">
@@ -23,8 +23,8 @@
   <meta property="og:image:height" content="675">
   <meta property="og:image:alt" content="معاينة تطبيقات من تطوير MAX TECH">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="MAX TECH | تطبيقات مفيدة.">
-  <meta name="twitter:description" content="تصفّح تطبيقات MAX TECH، واكتشف MAX SCORE لتسجيل نتائج الطرنيب والتريكس، مع دعم أنظمة الطرنيب 41 و51 والمفتوح، وسجل للمباريات، والعمل دون إنترنت.">
+  <meta name="twitter:title" content="MAX SCORE - حاسبة طرنيب وتريكس | تطبيقات MAX TECH">
+  <meta name="twitter:description" content="حمّل MAX SCORE مجاناً للأندرويد: تطبيق تسجيل وحساب نقاط الطرنيب والتريكس لأربعة لاعبين، مع سجل المباريات والتسجيل بالصوت. من MAX TECH.">
   <meta name="twitter:image" content="https://xx7xx-exe.github.io/maxtech/assets/apps-preview.jpg">
   <meta name="twitter:image:alt" content="معاينة تطبيقات من تطوير MAX TECH">
   <link rel="canonical" href="https://xx7xx-exe.github.io/maxtech/apps.html">
@@ -33,273 +33,18 @@
     try { if (localStorage.getItem("theme") === "light") { document.documentElement.classList.remove("dark"); document.documentElement.classList.add("light"); } } catch (e) {}
   </script>
 
-  <link rel="icon" href="favicon.ico?v=6" sizes="any">
-  <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=6">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
-  <link rel="manifest" href="manifest.json?v=3">
+  <link rel="icon" href="favicon.ico?v=8" sizes="any">
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=8">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=8">
+  <link rel="manifest" href="manifest.json?v=8">
   <meta name="theme-color" content="#060913">
   <meta name="color-scheme" content="dark light">
-
-  
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="vendor/fonts/fonts.css">
   
   
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  
-  
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="vendor/fa/css/all.min.css">
 
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"IBM Plex Sans Arabic"', '"Cairo"', 'sans-serif'],
-            display: ['"Cairo"', 'sans-serif'],
-            mono: ['"JetBrains Mono"', 'monospace'],
-          },
-          colors: {
-            cyber: {
-              bg: '#060913',
-              card: '#0c1222',
-              border: '#1a253c',
-              green: '#00ff9d',
-              cyan: '#38bdf8',
-              purple: '#a855f7',
-              danger: '#ff3b5c'
-            }
-          }
-        }
-      }
-    }
-  </script>
-
-  <style>
-    :root {
-      --cyber-green: #00ff9d;
-      --cyber-cyan: #38bdf8;
-      --cyber-bg: #060913;
-    }
-
-    body {
-      background-color: var(--cyber-bg);
-      color: #e2e8f0;
-      overflow-x: hidden;
-    }
-
-    
-    ::-webkit-scrollbar {
-      width: 8px;
-      height: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #060913;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #1e293b;
-      border-radius: 4px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #00ff9d;
-    }
-
-    
-    .cyber-grid {
-      background-size: 40px 40px;
-      background-image: 
-        linear-gradient(to right, rgba(0, 255, 157, 0.03) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(56, 189, 248, 0.03) 1px, transparent 1px);
-    }
-
-    
-    .glow-green {
-      box-shadow: 0 0 25px rgba(0, 255, 157, 0.15);
-    }
-    .glow-green-hover:hover {
-      box-shadow: 0 0 30px rgba(0, 255, 157, 0.25);
-      border-color: rgba(0, 255, 157, 0.5);
-    }
-    .text-glow {
-      text-shadow: 0 0 18px rgba(0, 255, 157, 0.45);
-    }
-
-    
-    .cursor-blink {
-      display: inline-block;
-      width: 8px;
-      height: 1.1em;
-      background-color: #00ff9d;
-      vertical-align: middle;
-      animation: blink 1s step-end infinite;
-    }
-
-    @keyframes blink {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0; }
-    }
-
-    
-    .scan-line {
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 2px;
-      background: linear-gradient(90deg, transparent, #00ff9d, transparent);
-      animation: scan 3.5s linear infinite;
-      pointer-events: none;
-    }
-
-    @keyframes scan {
-      0% { top: 0%; opacity: 0; }
-      15% { opacity: 0.9; }
-      85% { opacity: 0.9; }
-      100% { top: 100%; opacity: 0; }
-    }
-
-    
-    .glass-panel {
-      background: rgba(12, 18, 34, 0.78);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1px solid rgba(255, 255, 255, 0.07);
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { animation: none !important; transition: none !important; }
-    }
-
-    
-    html.light { color-scheme: light; }
-    html.light body { background-color: #f1f5f9; color: #1e293b; }
-    html.light .cyber-grid { background-image: linear-gradient(to right, rgba(15,23,42,0.045) 1px, transparent 1px), linear-gradient(to bottom, rgba(15,23,42,0.045) 1px, transparent 1px); }
-    html.light ::-webkit-scrollbar-track { background: #e2e8f0; }
-    html.light ::-webkit-scrollbar-thumb { background: #94a3b8; }
-    html.light ::-webkit-scrollbar-thumb:hover { background: #059669; }
-    html.light .glass-panel { background: rgba(255,255,255,0.82); border: 1px solid rgba(15,23,42,0.10); box-shadow: 0 1px 3px rgba(15,23,42,0.06); }
-    html.light .glow-green { box-shadow: 0 4px 24px rgba(5,150,105,0.12); }
-    html.light .glow-green-hover:hover { box-shadow: 0 6px 26px rgba(5,150,105,0.18); border-color: rgba(5,150,105,0.5); }
-    html.light .text-glow { text-shadow: none; }
-    html.light #matrixCanvas { opacity: 0.5; filter: brightness(0.5) saturate(1.6); }
-    html.light #cursorGlow { opacity: 0.12; }
-    html.light .cursor-blink { background-color: #059669; }
-    html.light .text-white { color: #0f172a; }
-    html.light .text-slate-100 { color: #0f172a; }
-    html.light .text-slate-200 { color: #1e293b; }
-    html.light .text-slate-300 { color: #334155; }
-    html.light .text-slate-400 { color: #475569; }
-    html.light .text-slate-500 { color: #64748b; }
-    html.light .text-slate-600 { color: #64748b; }
-    html.light .text-cyber-green { color: #047857; }
-    html.light .text-cyber-cyan { color: #0369a1; }
-    html.light .text-emerald-400 { color: #047857; }
-    html.light .text-rose-400 { color: #e11d48; }
-    html.light .text-rose-300 { color: #e11d48; }
-    html.light .text-amber-400 { color: #b45309; }
-    html.light .text-purple-400 { color: #7e22ce; }
-    html.light .text-blue-400 { color: #2563eb; }
-    html.light .text-blue-300 { color: #2563eb; }
-    html.light .text-pink-400 { color: #db2777; }
-    html.light .text-sky-400 { color: #0369a1; }
-    html.light .text-sky-300 { color: #0369a1; }
-    html.light .text-red-400 { color: #dc2626; }
-    html.light .text-orange-400 { color: #c2410c; }
-    html.light .text-orange-300 { color: #c2410c; }
-    html.light .text-cyan-400 { color: #0e7490; }
-    html.light .text-cyan-300 { color: #0e7490; }
-    html.light .bg-slate-900 { background-color: #eef2f7; }
-    html.light .bg-slate-800 { background-color: #e2e8f0; }
-    html.light .bg-slate-900\/95 { background-color: rgba(238,242,247,.95); }
-    html.light .bg-slate-900\/90 { background-color: rgba(238,242,247,.9); }
-    html.light .bg-slate-900\/80 { background-color: rgba(238,242,247,.9); }
-    html.light .bg-slate-900\/50 { background-color: rgba(238,242,247,.7); }
-    html.light .bg-slate-800\/90 { background-color: rgba(226,232,240,.95); }
-    html.light .bg-slate-800\/80 { background-color: rgba(226,232,240,.9); }
-    html.light .bg-slate-700\/30 { background-color: rgba(100,116,139,.12); }
-    html.light .bg-slate-950\/90 { background-color: rgba(255,255,255,.92); }
-    html.light .bg-slate-950\/75 { background-color: rgba(255,255,255,.85); }
-    html.light .bg-slate-950\/70 { background-color: rgba(248,250,252,.85); }
-    html.light .bg-cyber-card\/95 { background-color: rgba(255,255,255,.97); }
-    html.light .border-slate-700 { border-color: #cbd5e1; }
-    html.light .border-slate-800 { border-color: #e2e8f0; }
-    html.light .border-slate-700\/90 { border-color: rgba(203,213,225,.95); }
-    html.light .border-slate-700\/80 { border-color: rgba(203,213,225,.9); }
-    html.light .border-slate-800\/90 { border-color: rgba(226,232,240,.95); }
-    html.light .border-slate-800\/80 { border-color: rgba(226,232,240,.9); }
-    html.light .hover\:bg-slate-800\/60:hover { background-color: rgba(226,232,240,.85); }
-    html.light .hover\:bg-slate-700:hover, html.light .group:hover .group-hover\:bg-slate-700 { background-color: #cbd5e1; }
-    html.light .hover\:text-cyber-green:hover { color: #047857; }
-    html.light .hover\:text-cyber-bg:hover { color: #060913; }
-    html.light .hover\:text-white:hover { color: #0f172a; }
-    html.light .hover\:text-rose-400:hover { color: #e11d48; }
-    html.light .group:hover .group-hover\:text-white { color: #ffffff; }
-    html.light .group:hover .group-hover\:text-cyber-bg { color: #060913; }
-    html.light .group:hover .group-hover\:text-slate-950 { color: #020617; }
-    html.light .hover\:bg-cyber-green:hover, html.light .group:hover .group-hover\:bg-cyber-green { background-color: #00ff9d; }
-    html.light .hover\:bg-cyber-green:hover.text-cyber-green { color: #060913; }
-    
-    html.light .keep-dark { color-scheme: dark; }
-    html.light .keep-dark .text-white, html.light .keep-dark.text-white { color: #ffffff; }
-    html.light .keep-dark .text-slate-100, html.light .keep-dark.text-slate-100 { color: #f1f5f9; }
-    html.light .keep-dark .text-slate-200, html.light .keep-dark.text-slate-200 { color: #e2e8f0; }
-    html.light .keep-dark .text-slate-300, html.light .keep-dark.text-slate-300 { color: #cbd5e1; }
-    html.light .keep-dark .text-slate-400, html.light .keep-dark.text-slate-400 { color: #94a3b8; }
-    html.light .keep-dark .text-slate-500, html.light .keep-dark.text-slate-500 { color: #64748b; }
-    html.light .keep-dark .text-slate-600, html.light .keep-dark.text-slate-600 { color: #475569; }
-    html.light .keep-dark .text-cyber-green, html.light .keep-dark.text-cyber-green { color: #00ff9d; }
-    html.light .keep-dark .text-cyber-cyan, html.light .keep-dark.text-cyber-cyan { color: #38bdf8; }
-    html.light .keep-dark .text-emerald-400, html.light .keep-dark.text-emerald-400 { color: #34d399; }
-    html.light .keep-dark .text-rose-400, html.light .keep-dark.text-rose-400 { color: #fb7185; }
-    html.light .keep-dark .text-rose-300, html.light .keep-dark.text-rose-300 { color: #fda4af; }
-    html.light .keep-dark .text-amber-400, html.light .keep-dark.text-amber-400 { color: #fbbf24; }
-    html.light .keep-dark .text-purple-400, html.light .keep-dark.text-purple-400 { color: #c084fc; }
-    html.light .keep-dark .text-blue-400, html.light .keep-dark.text-blue-400 { color: #60a5fa; }
-    html.light .keep-dark .text-blue-300, html.light .keep-dark.text-blue-300 { color: #93c5fd; }
-    html.light .keep-dark .text-pink-400, html.light .keep-dark.text-pink-400 { color: #f472b6; }
-    html.light .keep-dark .text-sky-400, html.light .keep-dark.text-sky-400 { color: #38bdf8; }
-    html.light .keep-dark .text-sky-300, html.light .keep-dark.text-sky-300 { color: #7dd3fc; }
-    html.light .keep-dark .text-red-400, html.light .keep-dark.text-red-400 { color: #f87171; }
-    html.light .keep-dark .text-orange-400, html.light .keep-dark.text-orange-400 { color: #fb923c; }
-    html.light .keep-dark .text-orange-300, html.light .keep-dark.text-orange-300 { color: #fdba74; }
-    html.light .keep-dark .text-cyan-400, html.light .keep-dark.text-cyan-400 { color: #22d3ee; }
-    html.light .keep-dark .text-cyan-300, html.light .keep-dark.text-cyan-300 { color: #67e8f9; }
-    html.light .keep-dark .bg-slate-900, html.light .keep-dark.bg-slate-900 { background-color: #0f172a; }
-    html.light .keep-dark .bg-slate-800, html.light .keep-dark.bg-slate-800 { background-color: #1e293b; }
-    html.light .keep-dark .bg-slate-900\/95, html.light .keep-dark.bg-slate-900\/95 { background-color: rgba(15,23,42,.95); }
-    html.light .keep-dark .bg-slate-900\/90, html.light .keep-dark.bg-slate-900\/90 { background-color: rgba(15,23,42,.9); }
-    html.light .keep-dark .bg-slate-900\/80, html.light .keep-dark.bg-slate-900\/80 { background-color: rgba(15,23,42,.8); }
-    html.light .keep-dark .bg-slate-900\/50, html.light .keep-dark.bg-slate-900\/50 { background-color: rgba(15,23,42,.5); }
-    html.light .keep-dark .bg-slate-800\/90, html.light .keep-dark.bg-slate-800\/90 { background-color: rgba(30,41,59,.9); }
-    html.light .keep-dark .bg-slate-800\/80, html.light .keep-dark.bg-slate-800\/80 { background-color: rgba(30,41,59,.8); }
-    html.light .keep-dark .bg-slate-700\/30, html.light .keep-dark.bg-slate-700\/30 { background-color: rgba(51,65,85,.3); }
-    html.light .keep-dark .bg-slate-950\/90, html.light .keep-dark.bg-slate-950\/90 { background-color: rgba(2,6,23,.9); }
-    html.light .keep-dark .bg-slate-950\/75, html.light .keep-dark.bg-slate-950\/75 { background-color: rgba(2,6,23,.75); }
-    html.light .keep-dark .bg-slate-950\/70, html.light .keep-dark.bg-slate-950\/70 { background-color: rgba(2,6,23,.7); }
-    html.light .keep-dark .bg-cyber-card\/95, html.light .keep-dark.bg-cyber-card\/95 { background-color: rgba(12,18,34,.95); }
-    html.light .keep-dark .border-slate-700, html.light .keep-dark.border-slate-700 { border-color: #334155; }
-    html.light .keep-dark .border-slate-800, html.light .keep-dark.border-slate-800 { border-color: #1e293b; }
-    html.light .keep-dark .border-slate-700\/90, html.light .keep-dark.border-slate-700\/90 { border-color: rgba(51,65,85,.9); }
-    html.light .keep-dark .border-slate-700\/80, html.light .keep-dark.border-slate-700\/80 { border-color: rgba(51,65,85,.8); }
-    html.light .keep-dark .border-slate-800\/90, html.light .keep-dark.border-slate-800\/90 { border-color: rgba(30,41,59,.9); }
-    html.light .keep-dark .border-slate-800\/80, html.light .keep-dark.border-slate-800\/80 { border-color: rgba(30,41,59,.8); }
-    html.light .keep-dark .hover\:text-cyber-green:hover { color: #00ff9d; }
-    html.light .keep-dark .hover\:text-white:hover { color: #ffffff; }
-    html.light .keep-dark .glass-panel { background: rgba(12,18,34,0.78); border: 1px solid rgba(255,255,255,0.07); }
-
-    
-    html.js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
-    html.js .reveal.in { opacity: 1; transform: none; }
-        @keyframes faqIn { from { opacity: 0; transform: translateY(10px) scale(.97); } to { opacity: 1; transform: none; } }
-    #faqModal.flex .faq-box { animation: faqIn .22s ease-out; }
-    @media (prefers-reduced-motion: reduce) { #faqModal.flex .faq-box { animation: none; } }
-    #faq .faq-card:focus-visible { outline: 2px solid #00ff9d; outline-offset: 2px; }
-    .faq summary::-webkit-details-marker { display: none; }
-    .faq[open] summary i { transform: rotate(180deg); }
-    .faq[open] { border-color: rgba(0,255,157,.35); }
-    html.light .pw-seg { background-color: #cbd5e1; }
-  </style>
+  <link rel="stylesheet" href="shared-3.css">
 <style id="light-pro">
 
 html.light body{background-color:#f4f7fb;color:#0f172a}
@@ -341,37 +86,8 @@ html.light .mute{color:#64748b}
 html.light main a{color:#0369a1}
 html.light #bar i{background:#dbe3ee}
 </style>
-<style>
-#catWrap{--bg:#0f172a;--fg:#e2e8f0;--line:rgba(51,65,85,.8);--ac:#00ff9d;--hi:rgba(0,255,157,.13)}
-html.light #catWrap{--bg:#f8fafc;--fg:#1e293b;--line:#cdd7e4;--ac:#047857;--hi:rgba(4,120,87,.11)}
-#ddBtn,#ddList [role=option]{display:flex;align-items:center;gap:10px;width:100%;text-align:start;font-size:14px;color:var(--fg)}
-#ddBtn{padding:12px 14px;border-radius:12px;background:var(--bg);border:1px solid var(--line);transition:border-color .2s,box-shadow .2s}
-#ddBtn span{flex:1}
-#catWrap i{width:16px;text-align:center;color:var(--ac)}
-#ddBtn[aria-expanded=true],#ddBtn:focus-visible{outline:none;border-color:var(--ac);box-shadow:0 0 0 3px var(--hi)}
-#catWrap .dd-arrow{transition:transform .3s}
-#ddBtn[aria-expanded=true] .dd-arrow{transform:rotate(180deg)}
-#ddList{position:absolute;z-index:40;inset-inline:0;top:calc(100% + 6px);max-height:280px;overflow-y:auto;padding:6px;border-radius:14px;background:var(--bg);border:1px solid var(--ac);box-shadow:0 18px 40px rgba(0,0,0,.35);opacity:0;visibility:hidden;transform:translateY(-10px) scale(.97);transform-origin:top;transition:opacity .22s,transform .28s cubic-bezier(.2,.9,.3,1.3),visibility .28s}
-#ddList.open{opacity:1;visibility:visible;transform:none}
-#ddList [role=option]{padding:10px;border-radius:9px;cursor:pointer}
-#ddList.open [role=option]{animation:ddIn .3s both;animation-delay:calc(var(--n)*30ms)}
-#ddList [role=option]:hover,#ddList [role=option]:focus{background:var(--hi);outline:none}
-#ddList [aria-selected=true]{background:var(--hi);font-weight:700}
-@keyframes ddIn{from{opacity:0;transform:translateY(-6px)}}
-@media (prefers-reduced-motion:reduce){#catWrap *{transition:none!important;animation:none!important}}
-</style>
-<style>
-main section[id]{padding-top:1.5rem;padding-bottom:1.5rem}
-main section[id] h2{font-size:1.25rem;line-height:1.75rem}
-main section[id] h3{font-size:.95rem;line-height:1.4rem}
-main section[id] p{font-size:.75rem;line-height:1.25rem}
-main section[id] :is(.mb-8,.mb-6){margin-bottom:1rem}
-main section[id] .grid:is(.gap-4,.gap-5,.gap-6,.gap-8){gap:.75rem}
-main section[id] :is(.glass-panel,details):is(.p-5,.p-6,.p-7,.p-8,.sm\:p-5,.sm\:p-6,.sm\:p-8){padding:1rem}
-main section[id] :is(.w-11,.w-12,.w-14,.w-16):is(.h-11,.h-12,.h-14,.h-16){width:2.25rem;height:2.25rem;font-size:.875rem}
-main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
-#contact{padding-bottom:4rem}
-</style>
+<link rel="stylesheet" href="shared-1.css">
+<link rel="stylesheet" href="shared-2.css">
 <style>main section[id] #aboutParagraphs p{font-size:.95rem;line-height:1.75rem}</style>
 
 <style id="cyber-menu-modern">
@@ -439,7 +155,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
         "url": "https://xx7xx-exe.github.io/maxtech/apps.html",
         "name": "تطبيقاتي | تطبيقات مجانية من تطوير MAX TECH",
         "description": "صفحة لاستعراض تطبيقات MAX TECH وتحميلها مجاناً، مع معلومات كل تطبيق ومميزاته وروابط تنزيله. تشمل التطبيقات المتاحة MAX SCORE لتسجيل وحساب نتائج الطرنيب والتريكس لأربعة لاعبين دون إنترنت.",
-        "dateModified": "2026-12-19",
+        "dateModified": "2026-12-28",
         "isPartOf": {"@id": "https://xx7xx-exe.github.io/maxtech/#website"},
         "about": {"@id": "https://xx7xx-exe.github.io/maxtech/#organization"},
         "mainEntity": {"@id": "https://xx7xx-exe.github.io/maxtech/apps.html#app-list"},
@@ -469,8 +185,8 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
         "applicationCategory": "UtilitiesApplication",
         "applicationSubCategory": "Card game scorekeeping",
         "operatingSystem": "Android 6.0 and up",
-        "softwareVersion": "1.3.1",
-        "fileSize": "2,509,860 bytes",
+        "softwareVersion": "1.3.3",
+        "fileSize": "3,223,397 bytes",
         "memoryRequirements": "Android API level 23 or later",
         "downloadUrl": "https://xx7xx-exe.github.io/maxtech/trexmax/MaxScore.apk",
         "url": "https://xx7xx-exe.github.io/maxtech/apps.html",
@@ -482,17 +198,17 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
         "isAccessibleForFree": true,
         "inLanguage": "ar",
         "screenshot": [
-          "https://xx7xx-exe.github.io/maxtech/trexmax/screen-1.jpg",
-          "https://xx7xx-exe.github.io/maxtech/trexmax/screen-2.jpg",
-          "https://xx7xx-exe.github.io/maxtech/trexmax/screen-3.jpg",
-          "https://xx7xx-exe.github.io/maxtech/trexmax/screen-4.jpg",
-          "https://xx7xx-exe.github.io/maxtech/trexmax/screen-5.jpg",
-          "https://xx7xx-exe.github.io/maxtech/trexmax/screen-6.jpg"
+          "https://xx7xx-exe.github.io/maxtech/trexmax/screen-v133-1.webp",
+          "https://xx7xx-exe.github.io/maxtech/trexmax/screen-v133-2.webp",
+          "https://xx7xx-exe.github.io/maxtech/trexmax/screen-v133-3.webp",
+          "https://xx7xx-exe.github.io/maxtech/trexmax/screen-v133-4.webp",
+          "https://xx7xx-exe.github.io/maxtech/trexmax/screen-v133-5.webp"
         ]
       }
     ]
   }
   </script>
+<link rel="stylesheet" href="tailwind.css">
 </head>
 <body class="cyber-grid min-h-screen relative selection:bg-cyber-green selection:text-cyber-bg">
   
@@ -530,9 +246,9 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       <style>
         #trexmax .trex-panel{background:linear-gradient(145deg,rgba(10,35,31,.96),rgba(8,19,25,.96));border:1px solid rgba(212,180,92,.28);box-shadow:0 12px 35px rgba(0,0,0,.18)}
         #trexmax .trex-gold{color:#e6c779}
-        #trexmax .trex-shot{display:block;flex:0 0 auto;width:clamp(76px,11vw,112px);overflow:hidden;border:1px solid rgba(212,180,92,.22);border-radius:.75rem;background:#0b1718;transition:transform .2s,border-color .2s}
+        #trexmax .trex-shot{display:block;flex:0 0 auto;width:clamp(140px,40vw,180px);align-self:flex-start;overflow:hidden;border:1px solid rgba(212,180,92,.22);border-radius:.75rem;background:#0b1718;transition:transform .2s,border-color .2s}
         #trexmax .trex-shot:hover{transform:translateY(-2px);border-color:#e6c779}
-        #trexmax .trex-shot img{width:100%;height:126px;display:block;object-fit:cover}
+        #trexmax .trex-shot img{width:100%;height:auto;display:block}
         #trexmax .trex-shot > span{display:flex;align-items:center;justify-content:center;min-height:44px;padding:.45rem .35rem;color:#cbd5e1;font-family:"IBM Plex Sans Arabic","Cairo",sans-serif;font-size:clamp(10px,1.05vw,12px);font-weight:600;line-height:1.55;text-align:center;white-space:normal;word-break:normal;overflow-wrap:break-word;text-wrap:balance}
         @media(max-width:640px){#trexmax .trex-shot > span{min-height:46px;font-size:10.5px;line-height:1.6}}
         #trexmax .trex-feature{border:1px solid rgba(148,163,184,.17);background:rgba(255,255,255,.035);border-radius:.8rem;padding:.65rem .75rem;min-width:0}
@@ -545,9 +261,9 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
         #trexmax-lightbox .trex-lb-next{right:8px;top:50%;transform:translateY(-50%)}
         #trexmax-lightbox .trex-lb-count{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);color:#fff;background:rgba(10,20,25,.78);border:1px solid rgba(230,199,121,.3);border-radius:20px;padding:5px 12px;font:12px monospace;direction:ltr}
         @media(max-width:480px){#trexmax-lightbox{padding:60px 48px 52px}#trexmax-lightbox img{max-width:calc(100vw - 96px);max-height:calc(100vh - 124px);max-height:calc(100dvh - 124px)}#trexmax-lightbox .trex-lb-control{width:40px;height:40px}#trexmax-lightbox .trex-lb-prev{left:4px}#trexmax-lightbox .trex-lb-next{right:4px}}
-        #trexmax .trex-icon{width:clamp(88px,11vw,128px);height:clamp(88px,11vw,128px);object-fit:cover;border-radius:50%;border:2px solid rgba(230,199,121,.7);box-shadow:0 5px 22px rgba(0,0,0,.4)}
+        #trexmax .trex-icon{width:clamp(88px,11vw,128px);height:clamp(88px,11vw,128px);object-fit:contain;filter:drop-shadow(0 5px 14px rgba(0,0,0,.45))}
         #trexmax .trex-gallery{display:flex;gap:.55rem;overflow-x:auto;padding:.15rem .1rem .5rem;scrollbar-width:thin}
-        @media(min-width:1024px){#trexmax .trex-gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));overflow:visible}#trexmax .trex-shot{width:100%}}
+        @media(min-width:1024px){#trexmax .trex-gallery{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible}#trexmax .trex-shot{width:100%}}
       </style>
       <div class="trex-panel rounded-2xl p-4 sm:p-5 relative overflow-hidden">
         <div class="absolute -top-20 -left-20 w-56 h-56 rounded-full blur-3xl opacity-10" style="background:#e6c779"></div>
@@ -558,15 +274,15 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           </div>
 
           <div class="flex flex-col sm:flex-row-reverse items-center sm:items-start gap-4 sm:gap-5">
-            <img class="trex-icon shrink-0" src="./trexmax/app-icon.png" alt="أيقونة تطبيق MAX SCORE" width="256" height="256">
+            <img class="trex-icon shrink-0" src="./trexmax/app-icon-v3.webp" alt="أيقونة تطبيق MAX SCORE" width="256" height="256">
             <div class="min-w-0 flex-1 text-center sm:text-right">
               <p class="trex-gold text-xs font-bold mb-1">تم التطوير بواسطة · حسام المقدم</p>
               <h2 class="font-display font-black text-2xl sm:text-3xl text-white tracking-wide" dir="ltr">MAX SCORE</h2>
               <p class="text-slate-200 text-base mt-1 leading-relaxed">تطبيق تسجيل وحساب نتائج الطرنيب والتريكس</p>
               <p class="text-slate-400 mt-1 leading-7 text-sm">نظّم جلسات اللعب لأربعة لاعبين، وسجّل نتائج جولات الطرنيب والتريكس واحسب النقاط وتابع نتائج اللاعبين والفرق، مع دعم أنظمة الطرنيب 41 و51 والمفتوح وإمكانية الرجوع إلى سجل المباريات السابقة. يوفّر التطبيق نظامين لاحتساب الطرنيب، ويتكيّف أداؤه تلقائياً مع قدرات الجهاز لتجربة أكثر سلاسة وخفة. التطبيق مخصص لتسجيل النتائج وإدارتها، وليس للعب الورق داخله.</p>
               <div class="flex flex-wrap justify-center sm:justify-start gap-2 mt-3 text-xs">
-                <span class="px-3 py-1 rounded-full bg-slate-900/70 border border-slate-700 text-slate-200">الإصدار 1.3.1 (Build 16)</span>
-                <span class="px-3 py-1 rounded-full bg-slate-900/70 border border-slate-700 text-slate-200">2.44 ميجابايت</span>
+                <span class="px-3 py-1 rounded-full bg-slate-900/70 border border-slate-700 text-slate-200">الإصدار 1.3.3 (Build 18)</span>
+                <span class="px-3 py-1 rounded-full bg-slate-900/70 border border-slate-700 text-slate-200">3.07 ميجابايت</span>
                 <span class="px-3 py-1 rounded-full bg-slate-900/70 border border-slate-700 text-slate-200">Android 6.0+</span>
                 <span class="px-3 py-1 rounded-full bg-slate-900/70 border border-slate-700 text-slate-200">مجاني بالكامل</span>
               </div>
@@ -599,7 +315,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           </div>
 
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-4">
-            <div class="trex-feature"><i class="fa-solid fa-wifi trex-gold text-base" aria-label="يعمل بدون إنترنت"></i><h3 class="text-white font-bold text-sm mt-1">بدون إنترنت</h3><p class="text-slate-400 text-xs mt-0.5">يعمل دون الحاجة إلى اتصال بالشبكة.</p></div>
+            <div class="trex-feature"><i class="fa-solid fa-wifi trex-gold text-base" aria-label="يعمل بدون إنترنت"></i><h3 class="text-white font-bold text-sm mt-1">بدون إنترنت</h3><p class="text-slate-400 text-xs mt-0.5">تسجيل النتائج دون اتصال بالشبكة.</p></div>
             <div class="trex-feature"><i class="fa-solid fa-users trex-gold text-base"></i><h3 class="text-white font-bold text-sm mt-1">أربعة لاعبين</h3><p class="text-slate-400 text-xs mt-0.5">تنظيم وتسجيل نتائج جلسات اللعب لأربعة لاعبين.</p></div>
             <div class="trex-feature"><i class="fa-solid fa-table-list trex-gold text-base"></i><h3 class="text-white font-bold text-sm mt-1">سجل النتائج</h3><p class="text-slate-400 text-xs mt-0.5">حفظ أسماء اللاعبين والتاريخ والنتائج السابقة.</p></div>
             <div class="trex-feature"><i class="fa-solid fa-moon trex-gold text-base"></i><h3 class="text-white font-bold text-sm mt-1">مظهران</h3><p class="text-slate-400 text-xs mt-0.5">اختر الوضع الفاتح أو الداكن.</p></div>
@@ -643,15 +359,14 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           <div class="mt-4">
             <div class="flex flex-wrap items-end justify-between gap-2 mb-2">
               <div><h3 class="text-white text-base sm:text-lg font-bold">لقطات من داخل التطبيق</h3><p class="text-slate-400 text-xs mt-0.5">اضغط على أي صورة لمشاهدتها بالحجم الكامل.</p></div>
-              <span class="text-xs trex-gold">MAX SCORE · v1.3.1</span>
+              <span class="text-xs trex-gold">MAX SCORE · v1.3.3</span>
             </div>
             <div class="trex-gallery">
-              <button type="button" class="trex-shot text-right" data-trex-image="./trexmax/screen-1.jpg" aria-label="عرض شاشة أسماء اللاعبين"><img src="./trexmax/screen-1.jpg" alt="شاشة إدخال أسماء اللاعبين وترتيب الجلوس" width="720" height="1612" loading="lazy"><span class="block p-1.5 text-[11px] text-slate-300">أسماء اللاعبين</span></button>
-              <button type="button" class="trex-shot text-right" data-trex-image="./trexmax/screen-2.jpg" aria-label="عرض شاشة اختيار اللعبة"><img src="./trexmax/screen-2.jpg" alt="شاشة اختيار لعبة تريكس شراكة" width="720" height="1612" loading="lazy"><span class="block p-1.5 text-[11px] text-slate-300">اختيار اللعبة</span></button>
-              <button type="button" class="trex-shot text-right" data-trex-image="./trexmax/screen-3.jpg" aria-label="عرض شاشة تسجيل الطرنيب"><img src="./trexmax/screen-3.jpg" alt="شاشة تحديد بداية التسجيل والفرق" width="720" height="1612" loading="lazy"><span class="block p-1.5 text-[11px] text-slate-300">تسجيل طرنيب</span></button>
-              <button type="button" class="trex-shot text-right" data-trex-image="./trexmax/screen-4.jpg" aria-label="عرض شاشة تسجيل التريكس"><img src="./trexmax/screen-4.jpg" alt="شاشة تسجيل نتائج جولات التريكس" width="720" height="1612" loading="lazy"><span class="block p-1.5 text-[11px] text-slate-300">تسجيل تريكس</span></button>
-              <button type="button" class="trex-shot text-right" data-trex-image="./trexmax/screen-5.jpg" aria-label="عرض جدول النتائج"><img src="./trexmax/screen-5.jpg" alt="جدول نتائج الجولات ومجموع النقاط" width="720" height="1612" loading="lazy"><span class="block p-1.5 text-[11px] text-slate-300">جدول النتائج</span></button>
-              <button type="button" class="trex-shot text-right" data-trex-image="./trexmax/screen-6.jpg" aria-label="عرض معلومات التطبيق"><img src="./trexmax/screen-6.jpg" alt="صفحة متجمات تطبيق MAX SCORE" width="720" height="1612" loading="lazy"><span class="block p-1.5 text-[11px] text-slate-300">معلومات التطبيق</span></button>
+              <button type="button" class="trex-shot text-right" data-trex-image="./trexmax/screen-v133-1.webp" aria-label="عرض شاشة اختيار اللعبة"><img src="./trexmax/screen-v133-1.webp" alt="شاشة اختيار اللعبة" width="720" height="1567" loading="lazy"><span class="block p-1.5 text-[11px] text-slate-300">اختيار اللعبة</span></button>
+              <button type="button" class="trex-shot text-right" data-trex-image="./trexmax/screen-v133-2.webp" aria-label="عرض شاشة أسماء اللاعبين وترتيب الجلوس"><img src="./trexmax/screen-v133-2.webp" alt="شاشة أسماء اللاعبين وترتيب الجلوس" width="720" height="1626" loading="lazy"><span class="block p-1.5 text-[11px] text-slate-300">اللاعبون</span></button>
+              <button type="button" class="trex-shot text-right" data-trex-image="./trexmax/screen-v133-3.webp" aria-label="عرض شاشة نوع الحساب واختيار من يبدأ"><img src="./trexmax/screen-v133-3.webp" alt="شاشة نوع الحساب واختيار من يبدأ" width="720" height="1565" loading="lazy"><span class="block p-1.5 text-[11px] text-slate-300">البداية</span></button>
+              <button type="button" class="trex-shot text-right" data-trex-image="./trexmax/screen-v133-4.webp" aria-label="عرض شاشة تسجيل الجولات والنقاط"><img src="./trexmax/screen-v133-4.webp" alt="شاشة تسجيل الجولات والنقاط" width="720" height="1542" loading="lazy"><span class="block p-1.5 text-[11px] text-slate-300">التسجيل</span></button>
+              <button type="button" class="trex-shot text-right" data-trex-image="./trexmax/screen-v133-5.webp" aria-label="عرض صفحة معلومات وميزات التطبيق"><img src="./trexmax/screen-v133-5.webp" alt="صفحة معلومات وميزات التطبيق" width="720" height="1531" loading="lazy"><span class="block p-1.5 text-[11px] text-slate-300">معلومات التطبيق</span></button>
             </div>
           </div>
         </div>
@@ -663,17 +378,24 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           </div>
           <div class="rounded-xl border border-amber-300/20 bg-slate-950/35 p-4">
             <h3 class="text-white font-bold text-base mb-2"><i class="fa-solid fa-list-check trex-gold ml-1"></i>أبرز المميزات</h3>
+            <details id="trexFeat"><summary class="cursor-pointer text-amber-200 text-sm font-bold">عرض كل المميزات</summary>
             <ul class="text-slate-300 text-sm leading-7 list-disc pr-5">
               <li>تسجيل نتائج الطرنيب والتريكس.</li>
               <li>تنظيم الجولات ومتابعة نقاط اللاعبين والفرق.</li>
-              <li>الرجوع إلى سجل المباريات السابقة.</li>
-              <li>واجهة استخدام بوضع فاتح أو داكن.</li>
-              <li>يعمل بالكامل دون إنترنت.</li>
               <li>لا يحتاج صلاحيات.</li>
               <li>نظامان لاحتساب نقاط الطرنيب، مع الاختيار قبل بدء اللعبة.</li>
               <li>تحسين ذكي للأداء يتكيّف مع قدرات الجهاز لتجربة أكثر سلاسة وخفة.</li>
               <li>خيارات مرنة لتخصيص مستوى الأداء من الإعدادات.</li>
-            </ul>
+              <li>تريكس شراكة أو تريكس فردي (كل لاعب لحاله).</li>
+              <li>التسجيل بالصوت عبر المايك (قد يحتاج اتصالاً بالإنترنت).</li>
+              <li>صور رمزية للاعبين وتحديد ترتيب الجلوس.</li>
+              <li>جدول النتائج وتحديد اللاعب المتقدم.</li>
+              <li>تعديل النتائج والتراجع عنها.</li>
+              <li>تكملة الألعاب من السجل.</li>
+              <li>مشاركة النتيجة.</li>
+              <li>أصوات يمكن تشغيلها أو إيقافها.</li>
+              <li>تخفيف الحركات: تلقائي أو خفيفة أو كاملة.</li>
+            </ul></details>
           </div>
         </div>
 
@@ -687,14 +409,14 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           </a>
         </div>
 
-        <details class="mt-3 rounded-xl border border-amber-300/20 bg-slate-950/35 p-4">
+        <details id="trexTech" class="mt-3 rounded-xl border border-amber-300/20 bg-slate-950/35 p-4">
           <summary class="cursor-pointer text-white font-bold">التفاصيل التقنية</summary>
           <div class="overflow-x-auto mt-3">
             <table class="w-full text-sm text-right text-slate-300">
               <tbody class="divide-y divide-slate-700/60">
                 <tr><th class="py-2 pl-3 text-slate-400 font-medium">اسم الحزمة</th><td class="py-2 font-mono" dir="ltr">com.maxtech.trexmax</td></tr>
-                <tr><th class="py-2 pl-3 text-slate-400 font-medium">الإصدار</th><td class="py-2">1.3.1 (رقم البناء 16)</td></tr>
-                <tr><th class="py-2 pl-3 text-slate-400 font-medium">حجم ملف APK</th><td class="py-2">2,509,860 بايت (2.51 MB)</td></tr>
+                <tr><th class="py-2 pl-3 text-slate-400 font-medium">الإصدار</th><td class="py-2">1.3.3 (رقم البناء 18)</td></tr>
+                <tr><th class="py-2 pl-3 text-slate-400 font-medium">حجم ملف APK</th><td class="py-2">3,223,397 بايت (3.22 MB)</td></tr>
                 <tr><th class="py-2 pl-3 text-slate-400 font-medium">نظام التشغيل</th><td class="py-2">Android 6.0 أو أحدث</td></tr>
                 <tr><th class="py-2 pl-3 text-slate-400 font-medium">Minimum SDK</th><td class="py-2">23</td></tr>
                 <tr><th class="py-2 pl-3 text-slate-400 font-medium">Target SDK / Compile SDK</th><td class="py-2">36 / 36</td></tr>
@@ -705,7 +427,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
                 <tr><th class="py-2 pl-3 text-slate-400 font-medium">قاعدة البيانات</th><td class="py-2">SQLite / Room</td></tr>
                 <tr><th class="py-2 pl-3 text-slate-400 font-medium">الترخيص والسعر</th><td class="py-2">مجاني بالكامل</td></tr>
                 <tr><th class="py-2 pl-3 text-slate-400 font-medium">صيغة الملف</th><td class="py-2">APK</td></tr>
-                <tr><th class="py-2 pl-3 text-slate-400 font-medium">SHA-256</th><td class="py-2 font-mono text-xs break-all" dir="ltr">aadbccf2f1f7970d8285ef45a431713893c33eb85ad0475c9e213ff7efcd99c7</td></tr>
+                <tr><th class="py-2 pl-3 text-slate-400 font-medium">SHA-256</th><td class="py-2 font-mono text-xs break-all" dir="ltr">13cdee710c7ab4c90ba328f897a481eae29513fde2a777ed826fbdfaf30daa18</td></tr>
               </tbody>
             </table>
           </div>
@@ -718,8 +440,8 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
 
         <div class="mt-3 rounded-xl border border-amber-300/20 bg-slate-950/35 p-4">
           <h3 class="text-white font-bold text-base mb-2"><i class="fa-solid fa-clock-rotate-left trex-gold ml-1"></i>الإصدار وسجل التحديثات</h3>
-          <p class="text-slate-300 text-sm leading-7">الإصدار الحالي المتاح للتنزيل: <strong class="text-white">1.3.1</strong> (رقم البناء 16).</p>
-          <p class="text-slate-300 text-sm leading-7">تاريخ آخر تحديث: <strong class="text-white">19 ديسمبر 2026</strong>.</p>
+          <p class="text-slate-300 text-sm leading-7">الإصدار الحالي المتاح للتنزيل: <strong class="text-white">1.3.3</strong> (رقم البناء 18).</p>
+          <p class="text-slate-300 text-sm leading-7">تاريخ آخر تحديث: <strong class="text-white">28 ديسمبر 2026</strong>.</p>
           <p class="text-slate-400 text-xs leading-6 mt-2">لم تُرفق مع ملفات هذا الإصدار ملاحظات تغيير تفصيلية موثّقة؛ لذلك لا ننسب إليه إضافات أو إصلاحات غير مؤكدة.</p>
         </div>
 
@@ -727,7 +449,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           <h3 class="text-white font-bold text-base mb-3"><i class="fa-solid fa-circle-question trex-gold ml-1"></i>الأسئلة الشائعة</h3>
           <div class="space-y-3 text-sm">
             <details><summary class="cursor-pointer text-white font-semibold">هل التطبيق مجاني؟</summary><p class="text-slate-300 leading-6 mt-2">نعم، MAX SCORE مجاني بالكامل.</p></details>
-            <details><summary class="cursor-pointer text-white font-semibold">هل يحتاج التطبيق إلى إنترنت؟</summary><p class="text-slate-300 leading-6 mt-2">لا، يعمل التطبيق بالكامل دون اتصال بالإنترنت.</p></details>
+            <details><summary class="cursor-pointer text-white font-semibold">هل يحتاج التطبيق إلى إنترنت؟</summary><p class="text-slate-300 leading-6 mt-2">تسجيل النتائج وحفظها لا يحتاج إلى إنترنت، أما التسجيل بالصوت فقد يحتاج اتصالاً.</p></details>
             <details><summary class="cursor-pointer text-white font-semibold">هل يمكن اللعب بالورق داخل التطبيق؟</summary><p class="text-slate-300 leading-6 mt-2">لا، التطبيق مخصص لتسجيل وحساب النتائج وتنظيم الجولات أثناء اللعب الفعلي لأربعة لاعبين.</p></details>
             <details><summary class="cursor-pointer text-white font-semibold">هل يدعم التطبيق أكثر من نظام لاحتساب الطرنيب؟</summary><p class="text-slate-300 leading-6 mt-2">نعم، يتضمن نظامين: الأول تبدأ فيه مضاعفة الطلبات من 7 فما فوق، والثاني تبدأ فيه المضاعفة من 5 فما فوق. يمكنك اختيار النظام المناسب قبل بدء لعبة الطرنيب.</p></details>
             <details><summary class="cursor-pointer text-white font-semibold">كيف يتكيّف التطبيق مع إمكانيات الجهاز؟</summary><p class="text-slate-300 leading-6 mt-2">يتعرّف التطبيق تلقائياً على قدرات الجهاز ويضبط مستوى المؤثرات والانتقالات بما يساعد على تقديم أداء أكثر سلاسة وخفة واستقراراً.</p></details>
@@ -858,15 +580,15 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
             ['#trexmax .trex-panel .relative > .flex.flex-col > div > p.trex-gold','Developed by MAX TECH · Hussam Al-Mokadam'],
             ['#trexmax .trex-panel .relative > .flex.flex-col > div > p.text-slate-200','Tarneeb & Trix scorekeeping app'],
             ['#trexmax .trex-panel .relative > .flex.flex-col > div > p.text-slate-400.leading-7','Organize games for four players, record Tarneeb and Trix round results, calculate scores, track players and teams, use Tarneeb 41, 51, and Open modes, and revisit match history. The app offers two Tarneeb scoring modes and automatically adapts performance to device capabilities for a smoother, lighter experience. It is designed to manage scores, not to provide in-app card gameplay.'],
-            ['#trexmax .trex-panel .relative > .flex.flex-col > div > div.flex.flex-wrap.justify-center span:nth-child(1)','Version 1.3.1 (Build 16)'],
-            ['#trexmax .trex-panel .relative > .flex.flex-col > div > div.flex.flex-wrap.justify-center span:nth-child(2)','2.51 MB'],
+            ['#trexmax .trex-panel .relative > .flex.flex-col > div > div.flex.flex-wrap.justify-center span:nth-child(1)','Version 1.3.3 (Build 18)'],
+            ['#trexmax .trex-panel .relative > .flex.flex-col > div > div.flex.flex-wrap.justify-center span:nth-child(2)','3.22 MB'],
             ['#trexmax .trex-panel .relative > .flex.flex-col > div > div.flex.flex-wrap.justify-center span:nth-child(4)','Completely free'],
             ['#trexmax .trex-panel .relative > .flex.flex-col > div > a span','Download APK'],
             ['#trexShareBtn span','Share app'],['#trexCopyLinkBtn span','Copy page link'],
             ['#trexActionFeedback',''],
-            ['#trexmax .trex-panel .relative > .flex.flex-col > div > p.text-slate-500.text-xs.mt-1.5','Direct APK from the official MAX TECH website. The app is completely free.'],
+            ['#trexmax .trex-panel .relative > .flex.flex-col > div > p.text-slate-500.text-xs.mt-1\\.5','Direct APK from the official MAX TECH website. The app is completely free.'],
             
-            ['#trexmax .trex-feature:nth-child(1) h3','Works Offline'],['#trexmax .trex-feature:nth-child(1) p','Works without an internet connection.'],
+            ['#trexmax .trex-feature:nth-child(1) h3','Works Offline'],['#trexmax .trex-feature:nth-child(1) p','Record scores without a connection.'],
             ['#trexmax .trex-feature:nth-child(2) h3','Four Players'],['#trexmax .trex-feature:nth-child(2) p','Organize and record game sessions for four players.'],
             ['#trexmax .trex-feature:nth-child(3) h3','Score History'],['#trexmax .trex-feature:nth-child(3) p','Save player names, dates, and previous results.'],
             ['#trexmax .trex-feature:nth-child(4) h3','Two Themes'],['#trexmax .trex-feature:nth-child(4) p','Choose between light and dark mode.'],
@@ -874,22 +596,23 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
             
             ['#trex-your-rating-label','Choose from one to five stars to rate the app.'],['#trex-rating-clear','Clear my rating'],
             ['#trexmax .mt-3.flex.flex-col.sm\\:flex-row .text-white.text-sm.font-bold','Designed for a wide range of devices'],
-            ['#trexmax .mt-3.flex.flex-col.sm\\:flex-row .text-slate-400.text-xs.mt-0.5','Compatible with Android 6.0 and above.'],
+            ['#trexmax .mt-3.flex.flex-col.sm\\:flex-row .text-slate-400.text-xs.mt-0\\.5','Compatible with Android 6.0 and above.'],
             ['#trexmax .flex.items-center.gap-2.text-sm.whitespace-nowrap .text-slate-400','Developer'],
             ['#trexmax .trex-gallery + *',''],
             ['#trexmax .trex-gallery',''],
-            ['#trexmax .trex-gallery button:nth-child(1) span','Player Names'],['#trexmax .trex-gallery button:nth-child(2) span','Game Selection'],['#trexmax .trex-gallery button:nth-child(3) span','Record Tarneeb'],['#trexmax .trex-gallery button:nth-child(4) span','Record Trix'],['#trexmax .trex-gallery button:nth-child(5) span','Scoreboard'],['#trexmax .trex-gallery button:nth-child(6) span','App Information'],
-            ['#trexmax .trex-gallery button:nth-child(1)','Show player names screen'],['#trexmax .trex-gallery button:nth-child(2)','Show game selection screen'],['#trexmax .trex-gallery button:nth-child(3)','Show Tarneeb scoring screen'],['#trexmax .trex-gallery button:nth-child(4)','Show Trix scoring screen'],['#trexmax .trex-gallery button:nth-child(5)','Show score table'],['#trexmax .trex-gallery button:nth-child(6)','Show app information'],
+            ['#trexmax .trex-gallery button:nth-child(1) span','Game Selection'],['#trexmax .trex-gallery button:nth-child(2) span','Players'],['#trexmax .trex-gallery button:nth-child(3) span','Game Setup'],['#trexmax .trex-gallery button:nth-child(4) span','Scoring'],['#trexmax .trex-gallery button:nth-child(5) span','App Info'],
+            ['#trexmax .trex-gallery button:nth-child(1)','Show game selection screen'],['#trexmax .trex-gallery button:nth-child(2)','Show player names and seating order screen'],['#trexmax .trex-gallery button:nth-child(3)','Show scoring type and starting player screen'],['#trexmax .trex-gallery button:nth-child(4)','Show round and score recording screen'],['#trexmax .trex-gallery button:nth-child(5)','Show app information and features screen'],
             ['#trexmax .mt-5 .grid > div:nth-child(1) h3','About the App'],['#trexmax .mt-5 .grid > div:nth-child(1) p','MAX SCORE is a free tool for recording Tarneeb and Trix scores for four players. It supports two Tarneeb scoring modes, keeps match history, and intelligently adapts performance to device capabilities for a smoother experience. It works offline and does not provide in-app card gameplay.'],
             ['#trexmax .mt-5 .grid > div:nth-child(2) h3','Key Features'],
-            ['#trexmax .mt-5 .grid > div:nth-child(2) li:nth-child(1)','Record Tarneeb and Trix scores.'],['#trexmax .mt-5 .grid > div:nth-child(2) li:nth-child(2)','Organize rounds and track player and team points.'],['#trexmax .mt-5 .grid > div:nth-child(2) li:nth-child(3)','Review previous match history.'],['#trexmax .mt-5 .grid > div:nth-child(2) li:nth-child(4)','Light and dark interface themes.'],['#trexmax .mt-5 .grid > div:nth-child(2) li:nth-child(5)','Works completely offline.'],['#trexmax .mt-5 .grid > div:nth-child(2) li:nth-child(6)','Completely free — no paid subscription required.'],['#trexmax .mt-5 .grid > div:nth-child(2) li:nth-child(7)','Two Tarneeb scoring modes, selectable before starting a game.'],['#trexmax .mt-5 .grid > div:nth-child(2) li:nth-child(8)','Smart performance optimization based on device capabilities.'],['#trexmax .mt-5 .grid > div:nth-child(2) li:nth-child(9)','Flexible performance settings: Automatic, Off, and Always On.'],
+            
+            
             ['#trexmax .mt-3.rounded-xl.flex.flex-col h3','Contact & Report an Issue'],['#trexmax .mt-3.rounded-xl.flex.flex-col p','For questions or to report an issue, contact the app developer directly via WhatsApp.'],['#trexmax .mt-3.rounded-xl.flex.flex-col a span','Contact the App Developer'],
-            ['#trexmax details summary','Technical Details'],
-            ['#trexmax table tr:nth-child(1) th','Package Name'],['#trexmax table tr:nth-child(2) th','Version'],['#trexmax table tr:nth-child(2) td','1.3.1 (Build 16)'],['#trexmax table tr:nth-child(3) th','APK File Size'],['#trexmax table tr:nth-child(3) td','2,509,860 bytes (2.51 MB)'],['#trexmax table tr:nth-child(4) th','Operating System'],['#trexmax table tr:nth-child(4) td','Android 6.0 or later'],['#trexmax table tr:nth-child(5) th','Minimum SDK'],['#trexmax table tr:nth-child(6) th','Target SDK / Compile SDK'],['#trexmax table tr:nth-child(7) th','Architecture'],['#trexmax table tr:nth-child(8) th','Developer'],['#trexmax table tr:nth-child(9) th','Programming Language'],['#trexmax table tr:nth-child(10) th','User Interface'],['#trexmax table tr:nth-child(11) th','Database'],['#trexmax table tr:nth-child(12) th','License & Price'],['#trexmax table tr:nth-child(12) td','Completely free'],['#trexmax table tr:nth-child(13) th','File Format'],['#trexmax table tr:nth-child(14) th','SHA-256'],
+            ['#trexTech summary','Technical Details'],['#trexFeat summary','Show all features'],['#trexFeat li:nth-child(1)','Record Tarneeb and Trix scores.'],['#trexFeat li:nth-child(2)','Organize rounds and track player and team points.'],['#trexFeat li:nth-child(3)','Completely free — no paid subscription required.'],['#trexFeat li:nth-child(4)','Two Tarneeb scoring modes, selectable before starting a game.'],['#trexFeat li:nth-child(5)','Smart performance optimization based on device capabilities.'],['#trexFeat li:nth-child(6)','Flexible performance settings: Automatic, Off, and Always On.'],['#trexFeat li:nth-child(7)','Trix in partnership or individual play.'],['#trexFeat li:nth-child(8)','Voice scoring with the microphone (may require an internet connection).'],['#trexFeat li:nth-child(9)','Player avatars and seating order.'],['#trexFeat li:nth-child(10)','Scoreboard showing who is in the lead.'],['#trexFeat li:nth-child(11)','Edit and undo score entries.'],['#trexFeat li:nth-child(12)','Resume games from history.'],['#trexFeat li:nth-child(13)','Share results.'],['#trexFeat li:nth-child(14)','Sounds that can be turned on or off.'],['#trexFeat li:nth-child(15)','Motion settings: automatic, light or full.'],
+            ['#trexmax table tr:nth-child(1) th','Package Name'],['#trexmax table tr:nth-child(2) th','Version'],['#trexmax table tr:nth-child(2) td','1.3.3 (Build 18)'],['#trexmax table tr:nth-child(3) th','APK File Size'],['#trexmax table tr:nth-child(3) td','3,223,397 bytes (3.22 MB)'],['#trexmax table tr:nth-child(4) th','Operating System'],['#trexmax table tr:nth-child(4) td','Android 6.0 or later'],['#trexmax table tr:nth-child(5) th','Minimum SDK'],['#trexmax table tr:nth-child(6) th','Target SDK / Compile SDK'],['#trexmax table tr:nth-child(7) th','Architecture'],['#trexmax table tr:nth-child(8) th','Developer'],['#trexmax table tr:nth-child(9) th','Programming Language'],['#trexmax table tr:nth-child(10) th','User Interface'],['#trexmax table tr:nth-child(11) th','Database'],['#trexmax table tr:nth-child(12) th','License & Price'],['#trexmax table tr:nth-child(12) td','Completely free'],['#trexmax table tr:nth-child(13) th','File Format'],['#trexmax table tr:nth-child(14) th','SHA-256'],
             ['#trexmax .mt-3.text-center p:first-child','Developer: '],['#trexmax .mt-3.text-center a','Official Website'],['#trexmax .mt-3.text-center p:last-child','All rights reserved © MAX TECH']
           ],
           attrs:[
-            ['#trexmax .trex-icon','alt','MAX SCORE app icon'],['#trexmax .trex-gallery button:nth-child(1) img','alt','Player names and seating order screen'],['#trexmax .trex-gallery button:nth-child(2) img','alt','Trix partnership game selection screen'],['#trexmax .trex-gallery button:nth-child(3) img','alt','Scoring setup and teams screen'],['#trexmax .trex-gallery button:nth-child(4) img','alt','Trix round score entry screen'],['#trexmax .trex-gallery button:nth-child(5) img','alt','Round score table and total points'],['#trexmax .trex-gallery button:nth-child(6) img','alt','MAX SCORE app information page'],['#trexmax-lightbox','aria-label','MAX SCORE image preview'],['#trexmax-lightbox-close','aria-label','Close'],['#trexmax-lightbox-prev','aria-label','Previous image'],['#trexmax-lightbox-next','aria-label','Next image'],['#trexmax .trex-rating-star','aria-label','Star rating']
+            ['#trexmax .trex-icon','alt','MAX SCORE app icon'],['#trexmax .trex-gallery button:nth-child(1) img','alt','Game selection screen'],['#trexmax .trex-gallery button:nth-child(2) img','alt','Player names and seating order screen'],['#trexmax .trex-gallery button:nth-child(3) img','alt','Scoring type and starting player screen'],['#trexmax .trex-gallery button:nth-child(4) img','alt','Round and score recording screen'],['#trexmax .trex-gallery button:nth-child(5) img','alt','App information and features screen'],['#trexmax-lightbox','aria-label','MAX SCORE image preview'],['#trexmax-lightbox-close','aria-label','Close'],['#trexmax-lightbox-prev','aria-label','Previous image'],['#trexmax-lightbox-next','aria-label','Next image'],['#trexmax .trex-rating-star','aria-label','Star rating']
           ]
         },
         ar:{title:'تطبيقات MAX TECH',subtitle:'اكتشف تطبيقاتنا وأدواتنا الرقمية، وحمّلها بسهولة.',credit:'برمجة وتطوير: حسام المقدم | MAX TECH',privacy:'سياسة الخصوصية',home:'الرئيسية',copy:'جميع الحقوق محفوظة © 2026 — حسام المقدم',toggle:'EN'}
@@ -903,7 +626,7 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
       function apply(next){
         lang=next;const t=next==='en'?translations.en:null,rtl=next==='ar';
         document.documentElement.lang=next;document.documentElement.dir=rtl?'rtl':'ltr';
-        document.title=rtl?'MAX TECH | تطبيقات مفيدة.':'MAX TECH | Useful Apps';
+        document.title=rtl?'MAX SCORE - حاسبة طرنيب وتريكس | تطبيقات MAX TECH':'MAX SCORE - Tarneeb & Trix Score Calculator | MAX TECH';
         label.textContent=rtl?'EN':'AR';
         document.getElementById('appsPageTitle').textContent=rtl?'تطبيقات MAX TECH':'MAX TECH Applications';
         document.getElementById('appsPageSubtitle').textContent=rtl?'اكتشف تطبيقاتنا وأدواتنا الرقمية، وحمّلها بسهولة.':'Explore our apps and digital tools, and download them with ease.';
@@ -927,9 +650,9 @@ main section[id] :is(.w-11,.w-12,.w-14,.w-16) i{font-size:.875rem}
           const privacyIcon=document.querySelector('#trexmax .fa-shield-halved');
           if(privacyIcon?.parentElement){privacyIcon.parentElement.lastChild.textContent='Privacy & Security';const card=privacyIcon.closest('div.rounded-xl');const para=card?.querySelector('p');if(para)para.textContent='Based on an inspection of the supplied app package, it does not appear to declare permissions for internet access, camera, microphone, location, or contacts. This describes the permissions declared in the installation file and is not, by itself, a comprehensive guarantee about all forms of data processing.';}
           const historyIcon=document.querySelector('#trexmax .fa-clock-rotate-left');
-          if(historyIcon?.parentElement){historyIcon.parentElement.lastChild.textContent='Version & Release Notes';const card=historyIcon.closest('div.rounded-xl');const para=card?.querySelector('p');if(para){para.innerHTML='Current version available for download: <strong class="text-white">1.3.1</strong> (Build 16).';}const note=card?.querySelector('p.text-slate-400');if(note)note.textContent='Detailed, verified release notes were not included with the supplied build files.';}
+          if(historyIcon?.parentElement){historyIcon.parentElement.lastChild.textContent='Version & Release Notes';const card=historyIcon.closest('div.rounded-xl');const para=card?.querySelector('p');if(para){const ld=[...document.querySelectorAll('script[type="application/ld+json"]')].map(s=>s.textContent.match(/"softwareVersion":\s*"([^"]+)"/)).find(Boolean);para.innerHTML='Current version available for download: <strong class="text-white">'+(ld?ld[1]:'')+'</strong> (Build 18).';}const note=card?.querySelector('p.text-slate-400');if(note)note.textContent='Detailed, verified release notes were not included with the supplied build files.';}
           const faqIcon=document.querySelector('#trexmax .fa-circle-question');
-          if(faqIcon?.parentElement){faqIcon.parentElement.lastChild.textContent='Frequently Asked Questions';const card=faqIcon.closest('div.rounded-xl');const qa=[['Is the app free?','Yes, MAX SCORE is completely free.'],['Does the app require an internet connection?','No, the app works entirely offline.'],['Can I play card games inside the app?','No. The app is designed to record and calculate scores and organize rounds during an actual game for four players.'],['Does the app support different Tarneeb scoring systems?','Yes. It offers two modes: one doubles bids from 7 and above, while the other starts doubling from 5 and above. Choose your preferred mode before starting a Tarneeb game.'],['How does the app adapt to my device?','It automatically detects device capabilities and adjusts visual effects and transitions to help deliver smoother, lighter, and more stable performance.'],['Can I customize performance settings?','Yes. Choose Automatic, Off, or Always On in the app settings.'],['Which Android versions are supported?','Android 6.0 and above.'],['How do I install the app?','Tap the Download APK button, open the downloaded file, and follow the installation instructions on your device. Depending on your device settings, Android may ask you to allow installation from an external source.']];card?.querySelectorAll('details').forEach((d,i)=>{if(qa[i]){d.querySelector('summary').textContent=qa[i][0];d.querySelector('p').textContent=qa[i][1];}});}
+          if(faqIcon?.parentElement){faqIcon.parentElement.lastChild.textContent='Frequently Asked Questions';const card=faqIcon.closest('div.rounded-xl');const qa=[['Is the app free?','Yes, MAX SCORE is completely free.'],['Does the app require an internet connection?','Recording and saving scores works offline. Voice scoring may require a connection.'],['Can I play card games inside the app?','No. The app is designed to record and calculate scores and organize rounds during an actual game for four players.'],['Does the app support different Tarneeb scoring systems?','Yes. It offers two modes: one doubles bids from 7 and above, while the other starts doubling from 5 and above. Choose your preferred mode before starting a Tarneeb game.'],['How does the app adapt to my device?','It automatically detects device capabilities and adjusts visual effects and transitions to help deliver smoother, lighter, and more stable performance.'],['Can I customize performance settings?','Yes. Choose Automatic, Off, or Always On in the app settings.'],['Which Android versions are supported?','Android 6.0 and above.'],['How do I install the app?','Tap the Download APK button, open the downloaded file, and follow the installation instructions on your device. Depending on your device settings, Android may ask you to allow installation from an external source.']];card?.querySelectorAll('details').forEach((d,i)=>{if(qa[i]){d.querySelector('summary').textContent=qa[i][0];d.querySelector('p').textContent=qa[i][1];}});}
           document.querySelectorAll('#trexmax .trex-rating-star').forEach((el,i)=>el.setAttribute('aria-label',['One star','Two stars','Three stars','Four stars','Five stars'][i]));
           const ratingGroup=document.querySelector('#trex-rating [role="group"]');if(ratingGroup)ratingGroup.setAttribute('aria-label','Choose a rating from one to five stars');
           const home=document.querySelector('header .brand-link');if(home)home.setAttribute('aria-label','Back to MAX TECH');
