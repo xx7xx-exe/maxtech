@@ -27,9 +27,9 @@
     try { if (localStorage.getItem("theme") === "light") { document.documentElement.classList.remove("dark"); document.documentElement.classList.add("light"); } } catch (e) {}
   </script>
 
-  <link rel="icon" href="favicon.ico?v=8" sizes="any">
-  <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=8">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=8">
+  <link rel="icon" href="favicon.ico?v=9" sizes="any">
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=9">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=9">
   <link rel="manifest" href="manifest.json?v=8">
   <meta name="theme-color" content="#060913">
   <meta name="color-scheme" content="dark light">
@@ -150,6 +150,7 @@ main section:not(:first-of-type){padding-top:1.25rem;padding-bottom:1.25rem}
  #terminalOutput{height:12rem}
 }
 </style>
+<style>*,*::before,*::after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}@media(pointer:coarse),(max-width:768px){body{background-attachment:scroll!important}html:not(.light) .glass-panel{background-color:rgba(12,18,34,.96)}}</style>
 </head>
 <body class="cyber-grid min-h-screen relative selection:bg-cyber-green selection:text-cyber-bg">
 
@@ -1714,8 +1715,12 @@ main section:not(:first-of-type){padding-top:1.25rem;padding-bottom:1.25rem}
       initScene();
       window.addEventListener('resize', initScene);
 
+      window.addEventListener('scroll', () => { window.meshScroll = performance.now(); }, { passive: true });
+
       function drawCyberMesh() {
-        if (document.hidden) { requestAnimationFrame(drawCyberMesh); return; }
+        const now = performance.now();
+        if (document.hidden || (width <= 768 && (now - (window.meshLast || 0) < 32 || now - (window.meshScroll || 0) < 150))) { requestAnimationFrame(drawCyberMesh); return; }
+        window.meshLast = now;
         ctx.clearRect(0, 0, width, height);
 
         const maxLinkDist = width < 640 ? 115 : 155;
@@ -1901,11 +1906,12 @@ main section:not(:first-of-type){padding-top:1.25rem;padding-bottom:1.25rem}
 
       const fmt = (el, v) => { el.textContent = Math.round(v); };
       const co = new IntersectionObserver(es => es.forEach(e => {
-        if (!e.isIntersecting) return; co.unobserve(e.target);
-        const target = +e.target.dataset.count;
-        if (reduce) { fmt(e.target, target); return; }
-        const t0 = performance.now(), dur = 1600;
-        (function step(now) { const p = Math.min((now - t0) / dur, 1); fmt(e.target, target * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); })(t0);
+        const el = e.target, target = +el.dataset.count;
+        cancelAnimationFrame(el.raf);
+        if (reduce) { fmt(el, target); return; }
+        if (!e.isIntersecting) { fmt(el, 0); return; }
+        const t0 = performance.now(), dur = 2000;
+        (function step(now) { const p = Math.max(0, Math.min((now - t0) / dur, 1)); fmt(el, target * (1 - Math.pow(1 - p, 3))); if (p < 1) el.raf = requestAnimationFrame(step); })(t0);
       }), { threshold: 0.5 });
       document.querySelectorAll('.counter').forEach(c => co.observe(c));
 

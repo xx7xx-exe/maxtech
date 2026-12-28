@@ -33,9 +33,9 @@
     try { if (localStorage.getItem("theme") === "light") { document.documentElement.classList.remove("dark"); document.documentElement.classList.add("light"); } } catch (e) {}
   </script>
 
-  <link rel="icon" href="favicon.ico?v=8" sizes="any">
-  <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=8">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=8">
+  <link rel="icon" href="favicon.ico?v=9" sizes="any">
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=9">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=9">
   <link rel="manifest" href="manifest.json?v=8">
   <meta name="theme-color" content="#060913">
   <meta name="color-scheme" content="dark light">
@@ -209,6 +209,7 @@ html.light #bar i{background:#dbe3ee}
   }
   </script>
 <link rel="stylesheet" href="tailwind.css">
+<style>*,*::before,*::after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}@media(pointer:coarse),(max-width:768px){body{background-attachment:scroll!important}html:not(.light) .glass-panel{background-color:rgba(12,18,34,.96)}}</style>
 </head>
 <body class="cyber-grid min-h-screen relative selection:bg-cyber-green selection:text-cyber-bg">
   
@@ -779,8 +780,12 @@ html.light #bar i{background:#dbe3ee}
       initScene();
       window.addEventListener('resize', initScene);
 
+      window.addEventListener('scroll', () => { window.meshScroll = performance.now(); }, { passive: true });
+
       function drawCyberMesh() {
-        if (document.hidden) { requestAnimationFrame(drawCyberMesh); return; }
+        const now = performance.now();
+        if (document.hidden || (width <= 768 && (now - (window.meshLast || 0) < 32 || now - (window.meshScroll || 0) < 150))) { requestAnimationFrame(drawCyberMesh); return; }
+        window.meshLast = now;
         ctx.clearRect(0, 0, width, height);
 
         const maxLinkDist = width < 640 ? 115 : 155;
