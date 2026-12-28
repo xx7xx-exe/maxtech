@@ -1,0 +1,24 @@
+name: unzip
+on:
+  workflow_dispatch:
+  push:
+    paths: ['*.zip', '.github/workflows/unzip.yml']
+permissions:
+  contents: write
+  pages: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o maxtech-green-ring-v15.zip
+          rm maxtech-green-ring-v15.zip
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -m "v15"
+          git push
+          gh api -X POST repos/$GITHUB_REPOSITORY/pages/builds
+        env:
+          GH_TOKEN: ${{ github.token }}
